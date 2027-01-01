@@ -1,0 +1,89 @@
+{
+  "summary": {
+    "mediaStats": {
+      "photoImgCount": 23,
+      "uniqueCount": 23,
+      "duplicates": [],
+      "broken": [],
+      "transferKB": 10212
+    },
+    "springLink": "/packages?month=April",
+    "footerLinksOk": {
+      "colCount": 4,
+      "privacyHref": "/privacy",
+      "genericSocials": 0
+    },
+    "viewportsChecked": 11,
+    "overflows": 0,
+    "consoleErrors": 0,
+    "pageErrors": 0
+  },
+  "matrix": [
+    {
+      "width": 320,
+      "overflowX": false,
+      "scrollW": 320,
+      "innerW": 320
+    },
+    {
+      "width": 360,
+      "overflowX": false,
+      "scrollW": 360,
+      "innerW": 360
+    },
+    {
+      "width": 375,
+      "overflowX": false,
+      "scrollW": 375,
+      "innerW": 375
+    },
+    {
+      "width": 390,
+      "overflowX": false,
+      "scrollW": 390,
+      "innerW": 390
+    },
+    {
+      "width": 414,
+      "overflowX": false,
+      "scrollW": 414,
+      "innerW": 414
+    },
+    {
+      "width": 768,
+      "overflowX": false,
+      "scrollW": 768,
+      "innerW": 768
+    },
+    {
+      "width": 1024,
+      "overflowX": false,
+      "scrollW": 1024,
+      "innerW": 1024
+    },
+    {
+      "width": 1280,
+      "overflowX": false,
+      "scrollW": 1280,
+      "innerW": 1280
+    },
+    {
+      "width": 1440,
+      "overflowX": false,
+      "scrollW": 1440,
+      "innerW": 1440
+    },
+    {
+      "width": 1920,
+      "overflowX": false,
+      "scrollW": 1920,
+      "innerW": 1920
+    },
+    {
+      "width": 2560,
+      "overflowX": false,
+      "scrollW": 2560,
+      "innerW": 2560
+    }
+  ]
+}

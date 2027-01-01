@@ -1,0 +1,28 @@
+{
+  "seedIdempotent": true,
+  "seedCounts": {
+    "destinations": 18,
+    "travel_packages": 18,
+    "travel_categories": 8,
+    "journal_articles": 6,
+    "business_settings": 5,
+    "media_assets": 18
+  },
+  "publicCatalog": {
+    "destinations": 18,
+    "india": 6,
+    "packages": 18,
+    "categories": 8,
+    "journal": 6
+  },
+  "enquiryRefCreated": "AJ-270101-7FF158BC",
+  "unauthorizedBlocked401": true,
+  "rbacForbiddenBlocked403": true,
+  "draftIsolationVerified": true,
+  "mediaValidationVerified": true,
+  "noPasswordHashLeak": true,
+  "newsletterLifecycleVerified": true,
+  "openApiDisabledInProd": true,
+  "auditLogCount": 7,
+  "logoutRevocationVerified": true
+}

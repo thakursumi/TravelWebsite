@@ -1,0 +1,281 @@
+{
+  "condition": "Local Express production build, Chromium headless, unthrottled loopback (lab data, NOT real-user CrUX field data)",
+  "routes": {
+    "/": {
+      "ttfbMs": 3,
+      "fcpMs": 324,
+      "lcpMs": 444,
+      "cls": 0.0007,
+      "requests": 22,
+      "jsBytes": 399418,
+      "cssBytes": 173682,
+      "imgBytes": 1906391
+    },
+    "/destinations": {
+      "ttfbMs": 3,
+      "fcpMs": 60,
+      "lcpMs": 120,
+      "cls": 0,
+      "requests": 33,
+      "jsBytes": 381480,
+      "cssBytes": 173382,
+      "imgBytes": 2537108
+    },
+    "/destinations/bali": {
+      "ttfbMs": 1,
+      "fcpMs": 48,
+      "lcpMs": 84,
+      "cls": 0,
+      "requests": 26,
+      "jsBytes": 565551,
+      "cssBytes": 173382,
+      "imgBytes": 551546
+    },
+    "/packages": {
+      "ttfbMs": 2,
+      "fcpMs": 56,
+      "lcpMs": 56,
+      "cls": 0,
+      "requests": 32,
+      "jsBytes": 410100,
+      "cssBytes": 173382,
+      "imgBytes": 2220011
+    },
+    "/packages/bali-romantic-escape": {
+      "ttfbMs": 1,
+      "fcpMs": 48,
+      "lcpMs": 48,
+      "cls": 0,
+      "requests": 22,
+      "jsBytes": 597906,
+      "cssBytes": 173382,
+      "imgBytes": 1306
+    },
+    "/plan-your-trip": {
+      "ttfbMs": 2,
+      "fcpMs": 40,
+      "lcpMs": 244,
+      "cls": 0,
+      "requests": 32,
+      "jsBytes": 399243,
+      "cssBytes": 173382,
+      "imgBytes": 2220011
+    },
+    "/journal": {
+      "ttfbMs": 1,
+      "fcpMs": 60,
+      "lcpMs": 60,
+      "cls": 0,
+      "requests": 25,
+      "jsBytes": 526565,
+      "cssBytes": 173382,
+      "imgBytes": 598908
+    },
+    "/contact": {
+      "ttfbMs": 1,
+      "fcpMs": 48,
+      "lcpMs": 80,
+      "cls": 0,
+      "requests": 16,
+      "jsBytes": 475663,
+      "cssBytes": 173382,
+      "imgBytes": 101161
+    }
+  },
+  "apis": {
+    "/api/health": {
+      "medianMs": 1.07,
+      "maxMs": 3.01,
+      "cacheControl": "none"
+    },
+    "/api/destinations": {
+      "medianMs": 2.05,
+      "maxMs": 3.52,
+      "cacheControl": "none"
+    },
+    "/api/packages": {
+      "medianMs": 1.42,
+      "maxMs": 2.21,
+      "cacheControl": "none"
+    },
+    "/api/categories": {
+      "medianMs": 0.7,
+      "maxMs": 1.02,
+      "cacheControl": "none"
+    },
+    "/api/journal": {
+      "medianMs": 0.57,
+      "maxMs": 0.98,
+      "cacheControl": "none"
+    },
+    "/api/settings/public": {
+      "medianMs": 0.51,
+      "maxMs": 0.66,
+      "cacheControl": "none"
+    }
+  },
+  "a11y": {
+    "/": {
+      "h1Count": 1,
+      "hasMain": true,
+      "hasSkipLink": false,
+      "imgsMissingAlt": 0,
+      "buttonsMissingName": 0,
+      "inputsMissingLabel": 0
+    },
+    "/destinations": {
+      "h1Count": 1,
+      "hasMain": true,
+      "hasSkipLink": false,
+      "imgsMissingAlt": 0,
+      "buttonsMissingName": 0,
+      "inputsMissingLabel": 0
+    },
+    "/destinations/bali": {
+      "h1Count": 1,
+      "hasMain": true,
+      "hasSkipLink": false,
+      "imgsMissingAlt": 0,
+      "buttonsMissingName": 0,
+      "inputsMissingLabel": 0
+    },
+    "/packages": {
+      "h1Count": 1,
+      "hasMain": true,
+      "hasSkipLink": false,
+      "imgsMissingAlt": 0,
+      "buttonsMissingName": 0,
+      "inputsMissingLabel": 0
+    },
+    "/packages/bali-romantic-escape": {
+      "h1Count": 1,
+      "hasMain": true,
+      "hasSkipLink": false,
+      "imgsMissingAlt": 0,
+      "buttonsMissingName": 0,
+      "inputsMissingLabel": 0
+    },
+    "/plan-your-trip": {
+      "h1Count": 1,
+      "hasMain": true,
+      "hasSkipLink": false,
+      "imgsMissingAlt": 0,
+      "buttonsMissingName": 0,
+      "inputsMissingLabel": 0
+    },
+    "/journal": {
+      "h1Count": 1,
+      "hasMain": true,
+      "hasSkipLink": false,
+      "imgsMissingAlt": 0,
+      "buttonsMissingName": 0,
+      "inputsMissingLabel": 0
+    },
+    "/contact": {
+      "h1Count": 1,
+      "hasMain": true,
+      "hasSkipLink": false,
+      "imgsMissingAlt": 0,
+      "buttonsMissingName": 0,
+      "inputsMissingLabel": 0
+    }
+  },
+  "viewports16": [
+    {
+      "width": 320,
+      "overflowX": false,
+      "scrollW": 320,
+      "innerW": 320
+    },
+    {
+      "width": 360,
+      "overflowX": false,
+      "scrollW": 360,
+      "innerW": 360
+    },
+    {
+      "width": 375,
+      "overflowX": false,
+      "scrollW": 375,
+      "innerW": 375
+    },
+    {
+      "width": 390,
+      "overflowX": false,
+      "scrollW": 390,
+      "innerW": 390
+    },
+    {
+      "width": 414,
+      "overflowX": false,
+      "scrollW": 414,
+      "innerW": 414
+    },
+    {
+      "width": 480,
+      "overflowX": false,
+      "scrollW": 480,
+      "innerW": 480
+    },
+    {
+      "width": 540,
+      "overflowX": false,
+      "scrollW": 540,
+      "innerW": 540
+    },
+    {
+      "width": 600,
+      "overflowX": false,
+      "scrollW": 600,
+      "innerW": 600
+    },
+    {
+      "width": 768,
+      "overflowX": false,
+      "scrollW": 768,
+      "innerW": 768
+    },
+    {
+      "width": 820,
+      "overflowX": false,
+      "scrollW": 820,
+      "innerW": 820
+    },
+    {
+      "width": 1024,
+      "overflowX": false,
+      "scrollW": 1024,
+      "innerW": 1024
+    },
+    {
+      "width": 1280,
+      "overflowX": false,
+      "scrollW": 1280,
+      "innerW": 1280
+    },
+    {
+      "width": 1440,
+      "overflowX": false,
+      "scrollW": 1440,
+      "innerW": 1440
+    },
+    {
+      "width": 1600,
+      "overflowX": false,
+      "scrollW": 1600,
+      "innerW": 1600
+    },
+    {
+      "width": 1920,
+      "overflowX": false,
+      "scrollW": 1920,
+      "innerW": 1920
+    },
+    {
+      "width": 2560,
+      "overflowX": false,
+      "scrollW": 2560,
+      "innerW": 2560
+    }
+  ]
+}

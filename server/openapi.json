@@ -1,0 +1,64 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Aurelia Journeys API",
+    "version": "1.0.0",
+    "description": "Public travel catalog, customer enquiry, newsletter, authentication, and RBAC-protected administrative APIs backed by SQLite (WAL mode)."
+  },
+  "servers": [{ "url": "http://localhost:3001" }],
+  "components": {
+    "securitySchemes": {
+      "cookieAuth": { "type": "apiKey", "in": "cookie", "name": "aurelia_session" },
+      "bearerAuth": { "type": "http", "scheme": "bearer" }
+    }
+  },
+  "paths": {
+    "/api/health": { "get": { "summary": "API & DB readiness probe", "responses": { "200": { "description": "Healthy" }, "503": { "description": "Database degraded" } } } },
+    "/api/destinations": {
+      "get": {
+        "summary": "List published destinations",
+        "parameters": [
+          { "name": "q", "in": "query", "schema": { "type": "string" } },
+          { "name": "type", "in": "query", "schema": { "type": "string", "enum": ["India", "International"] } },
+          { "name": "region", "in": "query", "schema": { "type": "string" } },
+          { "name": "style", "in": "query", "schema": { "type": "string" } },
+          { "name": "month", "in": "query", "schema": { "type": "string" } },
+          { "name": "limit", "in": "query", "schema": { "type": "integer", "default": 50 } },
+          { "name": "offset", "in": "query", "schema": { "type": "integer", "default": 0 } }
+        ],
+        "responses": { "200": { "description": "Paginated destination list" } }
+      }
+    },
+    "/api/destinations/{slug}": { "get": { "summary": "Get published destination and linked packages", "responses": { "200": { "description": "Found" }, "404": { "description": "Not found" } } } },
+    "/api/packages": { "get": { "summary": "List, search, filter, and sort published packages", "responses": { "200": { "description": "Paginated packages" } } } },
+    "/api/packages/{slug}": { "get": { "summary": "Get published package with destination and recommendations", "responses": { "200": { "description": "Found" }, "404": { "description": "Not found" } } } },
+    "/api/categories": { "get": { "summary": "List published travel style categories", "responses": { "200": { "description": "Categories" } } } },
+    "/api/journal": { "get": { "summary": "List published journal articles", "responses": { "200": { "description": "Articles" } } } },
+    "/api/journal/{slug}": { "get": { "summary": "Get published journal article", "responses": { "200": { "description": "Found" }, "404": { "description": "Not found" } } } },
+    "/api/settings/public": { "get": { "summary": "Public non-sensitive business settings", "responses": { "200": { "description": "Settings object" } } } },
+    "/api/enquiries": { "post": { "summary": "Submit package/contact/callback enquiry (rate-limited)", "responses": { "201": { "description": "Stored with AJ-* reference" }, "400": { "description": "Validation error" }, "429": { "description": "Rate limited" } } } },
+    "/api/itinerary-requests": { "post": { "summary": "Submit 8-step trip planner request atomically", "responses": { "201": { "description": "Stored with AJ-* reference" }, "400": { "description": "Validation error" } } } },
+    "/api/newsletter": { "post": { "summary": "Subscribe email with explicit consent", "responses": { "201": { "description": "Subscribed" }, "200": { "description": "Already subscribed or resubscribed" }, "400": { "description": "Validation error" } } } },
+    "/api/newsletter/unsubscribe": { "post": { "summary": "Unsubscribe email address", "responses": { "200": { "description": "Unsubscribed" } } } },
+    "/api/auth/login": { "post": { "summary": "Authenticate staff user and set HttpOnly session cookie", "responses": { "200": { "description": "Authenticated" }, "401": { "description": "Invalid credentials" } } } },
+    "/api/auth/logout": { "post": { "summary": "Revoke active session", "security": [{ "cookieAuth": [] }, { "bearerAuth": [] }], "responses": { "200": { "description": "Logged out" } } } },
+    "/api/auth/me": { "get": { "summary": "Return authenticated staff profile", "security": [{ "cookieAuth": [] }, { "bearerAuth": [] }], "responses": { "200": { "description": "Profile" }, "401": { "description": "Unauthenticated" } } } },
+    "/api/admin/overview": { "get": { "summary": "Dashboard summary counts (enquiries:read)", "security": [{ "cookieAuth": [] }, { "bearerAuth": [] }], "responses": { "200": { "description": "Counts" }, "403": { "description": "Forbidden" } } } },
+    "/api/admin/enquiries": { "get": { "summary": "List enquiries paginated (enquiries:read)", "security": [{ "cookieAuth": [] }, { "bearerAuth": [] }], "responses": { "200": { "description": "Enquiries list" } } } },
+    "/api/admin/enquiries/{ref}": { "get": { "summary": "Read enquiry and itinerary (enquiries:read)", "responses": { "200": { "description": "Found" } } }, "patch": { "summary": "Update enquiry status (enquiries:write)", "responses": { "200": { "description": "Updated" } } } },
+    "/api/admin/customers": { "get": { "summary": "List/search customers (customers:read)" }, "post": { "summary": "Create customer (customers:write)" } },
+    "/api/admin/destinations": { "get": { "summary": "List all destinations including drafts (destinations:read)" }, "post": { "summary": "Create destination (destinations:write)" } },
+    "/api/admin/destinations/{id}/status": { "patch": { "summary": "Publish/draft/archive destination (destinations:write)" } },
+    "/api/admin/destinations/{id}": { "delete": { "summary": "Archive destination safely if unreferenced (destinations:write)" } },
+    "/api/admin/packages": { "get": { "summary": "List all packages (packages:read)" }, "post": { "summary": "Create package validating itinerary length (packages:write)" } },
+    "/api/admin/packages/{id}/status": { "patch": { "summary": "Publish/draft/archive package (packages:write)" } },
+    "/api/admin/packages/{id}": { "delete": { "summary": "Archive package (packages:write)" } },
+    "/api/admin/journal": { "get": { "summary": "List all journal articles (journal:read)" } },
+    "/api/admin/newsletter": { "get": { "summary": "List newsletter subscriptions (newsletter:read)" } },
+    "/api/admin/media": { "get": { "summary": "List media metadata (media:read)" }, "post": { "summary": "Register validated media metadata (media:write)" } },
+    "/api/admin/settings": { "get": { "summary": "Read business settings (settings:read)" } },
+    "/api/admin/settings/{key}": { "patch": { "summary": "Update allowed business setting (settings:write)" } },
+    "/api/admin/staff": { "get": { "summary": "List staff accounts without hashes (staff:manage)" } },
+    "/api/admin/audit-logs": { "get": { "summary": "List paginated admin audit logs (audit:read)" } }
+  }
+}

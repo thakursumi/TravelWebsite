@@ -9,6 +9,16 @@ Generated with the built-in image-generation tool for this Aurelia Journeys demo
 - `hero/swiss-alps.png` — Swiss alpine lake, mountain peaks and scenic red railway; authentic mountain landscape.
 - `hero/maldives-overwater.png` — Maldives overwater villas above a turquoise atoll lagoon at sunrise.
 
+### Phase 04 editorial photography (`public/images/editorial/`)
+
+Generated with the built-in image-generation tool for editorial mood and destination storytelling. Not represented as verified photographs of specific commercial hotels or properties.
+
+- `editorial/ubud-terraces.jpg` — Misty golden-hour Ubud rice terraces, Bali, Indonesia (1344×756).
+- `editorial/kyoto-courtyard.jpg` — Serene traditional Japanese wooden ryokan courtyard and stone lantern walkway, Kyoto (1344×756).
+- `editorial/swiss-valley.jpg` — Lauterbrunnen alpine valley, cliffs, waterfalls and wooden chalet at dusk, Switzerland (1344×756).
+- `editorial/tokyo-evening.jpg` — Calm twilight blue-hour historic Japanese lantern lane (1344×756).
+- `editorial/bali-morning.jpg` — Quiet open-air teak pavilion plunge pool overlooking misty jungle ravine at sunrise (1344×756).
+
 ## Downloaded Unsplash photographs
 
 Downloaded under the [Unsplash License](https://unsplash.com/license) or [Pexels License](https://www.pexels.com/license/). Files are stored in the project; runtime rendering is local. The same source photo ID is used for a few related experience crops where noted.

@@ -1,0 +1,195 @@
+{
+  "checks": {
+    "enquiryCreated": true,
+    "workflowEEnabled": true,
+    "invalidDiscountRejected": true,
+    "quotationCreated": true,
+    "quotationRevisedToV2": true,
+    "oldPortalLinkRevoked": true,
+    "workflowETaskCreated": true,
+    "unauthorizedPortalRejected": true,
+    "viewDoesNotAutoAccept": true,
+    "noSecretsInPortalPayload": true,
+    "wrongVersionAcceptRejected": true,
+    "customerAcceptedCreatesBooking": true,
+    "serverEnforcesDepositAmount": true,
+    "duplicateOrderReused": true,
+    "invalidPaymentSigRejected": true,
+    "depositVerified": true,
+    "duplicateVerifyIdempotent": true,
+    "supplierGateBlocksPrematureConfirm": true,
+    "balanceOrderExact": true,
+    "invalidRzpWebhookRejected": true,
+    "rzpWebhookProcessedAndDeduped": true,
+    "allThreePdfsValid": true,
+    "overRefundBlocked": true,
+    "partialRefundAndIdempotency": true,
+    "currencySeparatedNoMixing": true
+  },
+  "revenueAnalytics": {
+    "totals": {
+      "quotationsTotal": 2,
+      "quotationsAccepted": 1,
+      "quotationsPending": 0,
+      "bookingsTotal": 1,
+      "bookingsConfirmed": 0,
+      "paymentsFailed": 0,
+      "acceptanceRatePct": 50
+    },
+    "quotedByCurrency": [
+      {
+        "currency": "INR",
+        "count": 1,
+        "quoted_minor": 10000000
+      },
+      {
+        "currency": "USD",
+        "count": 1,
+        "quoted_minor": 500000
+      }
+    ],
+    "bookedByCurrency": [
+      {
+        "currency": "INR",
+        "count": 1,
+        "booked_minor": 10000000,
+        "collected_minor": 10000000,
+        "refunded_minor": 1000000,
+        "outstanding_minor": 0,
+        "net_minor": 9000000
+      }
+    ],
+    "razorpay": {
+      "provider": "razorpay",
+      "status": "connected",
+      "mode": "dry_run",
+      "keyIdConfigured": false,
+      "webhookConfigured": true,
+      "requiredEnv": [
+        "RAZORPAY_KEY_ID",
+        "RAZORPAY_KEY_SECRET",
+        "RAZORPAY_WEBHOOK_SECRET"
+      ],
+      "note": "Authorized QA dry-run mode (no real money charged)."
+    }
+  },
+  "portalViewports": [
+    {
+      "width": 320,
+      "overflowX": false,
+      "scrollW": 320,
+      "innerW": 320
+    },
+    {
+      "width": 360,
+      "overflowX": false,
+      "scrollW": 360,
+      "innerW": 360
+    },
+    {
+      "width": 375,
+      "overflowX": false,
+      "scrollW": 375,
+      "innerW": 375
+    },
+    {
+      "width": 390,
+      "overflowX": false,
+      "scrollW": 390,
+      "innerW": 390
+    },
+    {
+      "width": 414,
+      "overflowX": false,
+      "scrollW": 414,
+      "innerW": 414
+    },
+    {
+      "width": 768,
+      "overflowX": false,
+      "scrollW": 768,
+      "innerW": 768
+    },
+    {
+      "width": 1024,
+      "overflowX": false,
+      "scrollW": 1024,
+      "innerW": 1024
+    },
+    {
+      "width": 1280,
+      "overflowX": false,
+      "scrollW": 1280,
+      "innerW": 1280
+    },
+    {
+      "width": 1440,
+      "overflowX": false,
+      "scrollW": 1440,
+      "innerW": 1440
+    },
+    {
+      "width": 1920,
+      "overflowX": false,
+      "scrollW": 1920,
+      "innerW": 1920
+    }
+  ],
+  "adminViewports": [
+    {
+      "width": 360,
+      "overflowX": false,
+      "scrollW": 360,
+      "innerW": 360
+    },
+    {
+      "width": 390,
+      "overflowX": false,
+      "scrollW": 390,
+      "innerW": 390
+    },
+    {
+      "width": 768,
+      "overflowX": false,
+      "scrollW": 768,
+      "innerW": 768
+    },
+    {
+      "width": 1024,
+      "overflowX": false,
+      "scrollW": 1024,
+      "innerW": 1024
+    },
+    {
+      "width": 1280,
+      "overflowX": false,
+      "scrollW": 1280,
+      "innerW": 1280
+    },
+    {
+      "width": 1440,
+      "overflowX": false,
+      "scrollW": 1440,
+      "innerW": 1440
+    },
+    {
+      "width": 1920,
+      "overflowX": false,
+      "scrollW": 1920,
+      "innerW": 1920
+    },
+    {
+      "width": 2560,
+      "overflowX": false,
+      "scrollW": 2560,
+      "innerW": 2560
+    }
+  ],
+  "pageErrors": [],
+  "expectedSecurityResponses": [
+    "410 revoked v1 quotation portal link after v2 revision",
+    "401 tampered payment signature",
+    "409 confirming booking before supplier confirmation",
+    "401 invalid Razorpay webhook signature"
+  ]
+}

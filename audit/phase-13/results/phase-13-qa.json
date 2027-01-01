@@ -1,0 +1,106 @@
+{
+  "checks": {
+    "ogImageServed": true,
+    "zeroBrokenImages": true,
+    "srcsetActiveAcrossSite": true,
+    "mobileServes640wVariant": true,
+    "mobileNoOverflow": true,
+    "mediaLibraryExpanded": true
+  },
+  "routes": {
+    "/": {
+      "total": 23,
+      "broken": [],
+      "withSrcset": 22
+    },
+    "/destinations": {
+      "total": 20,
+      "broken": [],
+      "withSrcset": 20
+    },
+    "/destinations/kashmir": {
+      "total": 8,
+      "broken": [],
+      "withSrcset": 8
+    },
+    "/destinations/kerala": {
+      "total": 8,
+      "broken": [],
+      "withSrcset": 8
+    },
+    "/destinations/rajasthan": {
+      "total": 8,
+      "broken": [],
+      "withSrcset": 8
+    },
+    "/destinations/france": {
+      "total": 8,
+      "broken": [],
+      "withSrcset": 8
+    },
+    "/destinations/dubai": {
+      "total": 8,
+      "broken": [],
+      "withSrcset": 8
+    },
+    "/destinations/vietnam": {
+      "total": 8,
+      "broken": [],
+      "withSrcset": 8
+    },
+    "/destinations/thailand": {
+      "total": 8,
+      "broken": [],
+      "withSrcset": 8
+    },
+    "/destinations/singapore": {
+      "total": 8,
+      "broken": [],
+      "withSrcset": 8
+    },
+    "/destinations/goa": {
+      "total": 8,
+      "broken": [],
+      "withSrcset": 8
+    },
+    "/destinations/ladakh": {
+      "total": 8,
+      "broken": [],
+      "withSrcset": 8
+    },
+    "/destinations/andaman": {
+      "total": 8,
+      "broken": [],
+      "withSrcset": 8
+    },
+    "/destinations/new-zealand": {
+      "total": 8,
+      "broken": [],
+      "withSrcset": 8
+    },
+    "/packages": {
+      "total": 20,
+      "broken": [],
+      "withSrcset": 20
+    },
+    "/about": {
+      "total": 2,
+      "broken": [],
+      "withSrcset": 2
+    },
+    "/journal": {
+      "total": 7,
+      "broken": [],
+      "withSrcset": 7
+    },
+    "/contact": {
+      "total": 1,
+      "broken": [],
+      "withSrcset": 1
+    }
+  },
+  "mobileHeroPick": "http://127.0.0.1:3109/images/responsive/hero-amalfi-coast-640.jpg",
+  "desktopHeroPick": "http://127.0.0.1:3109/images/hero/amalfi-coast.jpg",
+  "mediaCount": 44,
+  "pageErrors": []
+}

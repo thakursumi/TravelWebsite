@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+dist-ssr/
+*.local
+
+# Environment files & secrets
+.env
+.env.*
+!.env.example
+
+# Local SQLite database & WAL files (never commit customer data)
+server/data/*.sqlite
+server/data/*.sqlite-wal
+server/data/*.sqlite-shm
+server/data/*.db
+server/data/*.db-wal
+server/data/*.db-shm
+
+# Tooling & test artifacts
+coverage/
+.vercel/
+.cache/
+*.tsbuildinfo
+*.log
+npm-debug.log*
+.DS_Store

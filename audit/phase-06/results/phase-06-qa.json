@@ -1,0 +1,188 @@
+{
+  "summary": {
+    "totalPackagesVerified": 18,
+    "detailRoutesVerified": 18,
+    "brokenDetailImages": 0,
+    "searchFuzzyPass": true,
+    "autocompletePass": true,
+    "sortOrdersVerified": 6,
+    "rangeFilterCount100to140k": 5,
+    "emptyRecoveryPass": true,
+    "comparePass": true,
+    "compareRowsAll": 14,
+    "compareRowsDiffOnly": 7,
+    "wishlistSyncPass": true,
+    "mobileSheetPass": true,
+    "viewportChecks": 22,
+    "overflows": 0,
+    "consoleErrors": 0,
+    "pageErrors": 0
+  },
+  "seo": {
+    "cleanSeo": {
+      "title": "Curated journeys | Aurelia Journeys",
+      "ogImage": "http://127.0.0.1:3093/images/hero/maldives-overwater.jpg",
+      "robots": "index, follow",
+      "ldCount": 1
+    },
+    "filteredRobots": "noindex, follow"
+  },
+  "matrix": [
+    {
+      "route": "/packages",
+      "width": 320,
+      "overflowX": false,
+      "scrollW": 320,
+      "innerW": 320
+    },
+    {
+      "route": "/packages?destination=bali",
+      "width": 320,
+      "overflowX": false,
+      "scrollW": 320,
+      "innerW": 320
+    },
+    {
+      "route": "/packages",
+      "width": 360,
+      "overflowX": false,
+      "scrollW": 360,
+      "innerW": 360
+    },
+    {
+      "route": "/packages?destination=bali",
+      "width": 360,
+      "overflowX": false,
+      "scrollW": 360,
+      "innerW": 360
+    },
+    {
+      "route": "/packages",
+      "width": 375,
+      "overflowX": false,
+      "scrollW": 375,
+      "innerW": 375
+    },
+    {
+      "route": "/packages?destination=bali",
+      "width": 375,
+      "overflowX": false,
+      "scrollW": 375,
+      "innerW": 375
+    },
+    {
+      "route": "/packages",
+      "width": 390,
+      "overflowX": false,
+      "scrollW": 390,
+      "innerW": 390
+    },
+    {
+      "route": "/packages?destination=bali",
+      "width": 390,
+      "overflowX": false,
+      "scrollW": 390,
+      "innerW": 390
+    },
+    {
+      "route": "/packages",
+      "width": 414,
+      "overflowX": false,
+      "scrollW": 414,
+      "innerW": 414
+    },
+    {
+      "route": "/packages?destination=bali",
+      "width": 414,
+      "overflowX": false,
+      "scrollW": 414,
+      "innerW": 414
+    },
+    {
+      "route": "/packages",
+      "width": 768,
+      "overflowX": false,
+      "scrollW": 768,
+      "innerW": 768
+    },
+    {
+      "route": "/packages?destination=bali",
+      "width": 768,
+      "overflowX": false,
+      "scrollW": 768,
+      "innerW": 768
+    },
+    {
+      "route": "/packages",
+      "width": 1024,
+      "overflowX": false,
+      "scrollW": 1024,
+      "innerW": 1024
+    },
+    {
+      "route": "/packages?destination=bali",
+      "width": 1024,
+      "overflowX": false,
+      "scrollW": 1024,
+      "innerW": 1024
+    },
+    {
+      "route": "/packages",
+      "width": 1280,
+      "overflowX": false,
+      "scrollW": 1280,
+      "innerW": 1280
+    },
+    {
+      "route": "/packages?destination=bali",
+      "width": 1280,
+      "overflowX": false,
+      "scrollW": 1280,
+      "innerW": 1280
+    },
+    {
+      "route": "/packages",
+      "width": 1440,
+      "overflowX": false,
+      "scrollW": 1440,
+      "innerW": 1440
+    },
+    {
+      "route": "/packages?destination=bali",
+      "width": 1440,
+      "overflowX": false,
+      "scrollW": 1440,
+      "innerW": 1440
+    },
+    {
+      "route": "/packages",
+      "width": 1920,
+      "overflowX": false,
+      "scrollW": 1920,
+      "innerW": 1920
+    },
+    {
+      "route": "/packages?destination=bali",
+      "width": 1920,
+      "overflowX": false,
+      "scrollW": 1920,
+      "innerW": 1920
+    },
+    {
+      "route": "/packages",
+      "width": 2560,
+      "overflowX": false,
+      "scrollW": 2560,
+      "innerW": 2560
+    },
+    {
+      "route": "/packages?destination=bali",
+      "width": 2560,
+      "overflowX": false,
+      "scrollW": 2560,
+      "innerW": 2560
+    }
+  ],
+  "consoleErrors": [],
+  "pageErrors": []
+}

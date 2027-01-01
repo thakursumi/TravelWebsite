@@ -1,0 +1,616 @@
+{
+  "summary": {
+    "totalDestinationsVerified": 18,
+    "catalogueFiltersPass": true,
+    "mobileFilterSheetPass": true,
+    "lightboxPass": true,
+    "viewportChecks": 33,
+    "overflows": 0,
+    "consoleErrors": 0,
+    "pageErrors": 0
+  },
+  "destResults": [
+    {
+      "slug": "bali",
+      "h1": "Bali.",
+      "ogImg": "http://127.0.0.1:3089/images/hero/bali-resort.jpg",
+      "twImg": "http://127.0.0.1:3089/images/hero/bali-resort.jpg",
+      "jsonLdCount": 3,
+      "monthPills": 12,
+      "bestMonths": 7,
+      "galleryTiles": 3,
+      "practicalCards": 4,
+      "relatedDests": 3,
+      "brokenImgs": [],
+      "breadcrumb": true,
+      "styleHrefs": [
+        "/packages?destination=bali&style=Honeymoon",
+        "/packages?destination=bali&style=Luxury",
+        "/packages?destination=bali&style=Wellness",
+        "/packages?destination=bali&style=Culture"
+      ],
+      "planHref": "/plan-your-trip?destination=bali"
+    },
+    {
+      "slug": "maldives",
+      "h1": "Maldives.",
+      "ogImg": "http://127.0.0.1:3089/images/hero/maldives-overwater.jpg",
+      "twImg": "http://127.0.0.1:3089/images/hero/maldives-overwater.jpg",
+      "jsonLdCount": 3,
+      "monthPills": 12,
+      "bestMonths": 6,
+      "galleryTiles": 3,
+      "practicalCards": 4,
+      "relatedDests": 3,
+      "brokenImgs": [],
+      "breadcrumb": true,
+      "styleHrefs": [
+        "/packages?destination=maldives&style=Honeymoon",
+        "/packages?destination=maldives&style=Luxury",
+        "/packages?destination=maldives&style=Wellness"
+      ],
+      "planHref": "/plan-your-trip?destination=maldives"
+    },
+    {
+      "slug": "japan",
+      "h1": "Japan.",
+      "ogImg": "http://127.0.0.1:3089/images/destinations/kyoto.jpg",
+      "twImg": "http://127.0.0.1:3089/images/destinations/kyoto.jpg",
+      "jsonLdCount": 3,
+      "monthPills": 12,
+      "bestMonths": 5,
+      "galleryTiles": 3,
+      "practicalCards": 4,
+      "relatedDests": 3,
+      "brokenImgs": [],
+      "breadcrumb": true,
+      "styleHrefs": [
+        "/packages?destination=japan&style=Culture",
+        "/packages?destination=japan&style=Family",
+        "/packages?destination=japan&style=Group",
+        "/packages?destination=japan&style=Honeymoon"
+      ],
+      "planHref": "/plan-your-trip?destination=japan"
+    },
+    {
+      "slug": "switzerland",
+      "h1": "Switzerland.",
+      "ogImg": "http://127.0.0.1:3089/images/hero/swiss-alps.jpg",
+      "twImg": "http://127.0.0.1:3089/images/hero/swiss-alps.jpg",
+      "jsonLdCount": 3,
+      "monthPills": 12,
+      "bestMonths": 8,
+      "galleryTiles": 3,
+      "practicalCards": 4,
+      "relatedDests": 3,
+      "brokenImgs": [],
+      "breadcrumb": true,
+      "styleHrefs": [
+        "/packages?destination=switzerland&style=Family",
+        "/packages?destination=switzerland&style=Luxury",
+        "/packages?destination=switzerland&style=Adventure",
+        "/packages?destination=switzerland&style=Honeymoon"
+      ],
+      "planHref": "/plan-your-trip?destination=switzerland"
+    },
+    {
+      "slug": "italy",
+      "h1": "Amalfi Coast.",
+      "ogImg": "http://127.0.0.1:3089/images/hero/amalfi-coast.jpg",
+      "twImg": "http://127.0.0.1:3089/images/hero/amalfi-coast.jpg",
+      "jsonLdCount": 3,
+      "monthPills": 12,
+      "bestMonths": 3,
+      "galleryTiles": 3,
+      "practicalCards": 4,
+      "relatedDests": 3,
+      "brokenImgs": [],
+      "breadcrumb": true,
+      "styleHrefs": [
+        "/packages?destination=italy&style=Honeymoon",
+        "/packages?destination=italy&style=Luxury",
+        "/packages?destination=italy&style=Culture"
+      ],
+      "planHref": "/plan-your-trip?destination=italy"
+    },
+    {
+      "slug": "france",
+      "h1": "France.",
+      "ogImg": "http://127.0.0.1:3089/images/destinations/paris.jpg",
+      "twImg": "http://127.0.0.1:3089/images/destinations/paris.jpg",
+      "jsonLdCount": 3,
+      "monthPills": 12,
+      "bestMonths": 5,
+      "galleryTiles": 3,
+      "practicalCards": 4,
+      "relatedDests": 3,
+      "brokenImgs": [],
+      "breadcrumb": true,
+      "styleHrefs": [
+        "/packages?destination=france&style=Culture",
+        "/packages?destination=france&style=Honeymoon",
+        "/packages?destination=france&style=Luxury"
+      ],
+      "planHref": "/plan-your-trip?destination=france"
+    },
+    {
+      "slug": "dubai",
+      "h1": "Dubai.",
+      "ogImg": "http://127.0.0.1:3089/images/destinations/dubai.jpg",
+      "twImg": "http://127.0.0.1:3089/images/destinations/dubai.jpg",
+      "jsonLdCount": 3,
+      "monthPills": 12,
+      "bestMonths": 5,
+      "galleryTiles": 3,
+      "practicalCards": 4,
+      "relatedDests": 3,
+      "brokenImgs": [],
+      "breadcrumb": true,
+      "styleHrefs": [
+        "/packages?destination=dubai&style=Family",
+        "/packages?destination=dubai&style=Luxury",
+        "/packages?destination=dubai&style=Group"
+      ],
+      "planHref": "/plan-your-trip?destination=dubai"
+    },
+    {
+      "slug": "thailand",
+      "h1": "Thailand.",
+      "ogImg": "http://127.0.0.1:3089/images/destinations/thailand.jpg",
+      "twImg": "http://127.0.0.1:3089/images/destinations/thailand.jpg",
+      "jsonLdCount": 3,
+      "monthPills": 12,
+      "bestMonths": 4,
+      "galleryTiles": 3,
+      "practicalCards": 4,
+      "relatedDests": 3,
+      "brokenImgs": [],
+      "breadcrumb": true,
+      "styleHrefs": [
+        "/packages?destination=thailand&style=Family",
+        "/packages?destination=thailand&style=Adventure",
+        "/packages?destination=thailand&style=Group",
+        "/packages?destination=thailand&style=Honeymoon"
+      ],
+      "planHref": "/plan-your-trip?destination=thailand"
+    },
+    {
+      "slug": "vietnam",
+      "h1": "Vietnam.",
+      "ogImg": "http://127.0.0.1:3089/images/destinations/vietnam.jpg",
+      "twImg": "http://127.0.0.1:3089/images/destinations/vietnam.jpg",
+      "jsonLdCount": 3,
+      "monthPills": 12,
+      "bestMonths": 6,
+      "galleryTiles": 3,
+      "practicalCards": 4,
+      "relatedDests": 3,
+      "brokenImgs": [],
+      "breadcrumb": true,
+      "styleHrefs": [
+        "/packages?destination=vietnam&style=Culture",
+        "/packages?destination=vietnam&style=Adventure",
+        "/packages?destination=vietnam&style=Group"
+      ],
+      "planHref": "/plan-your-trip?destination=vietnam"
+    },
+    {
+      "slug": "singapore",
+      "h1": "Singapore.",
+      "ogImg": "http://127.0.0.1:3089/images/destinations/singapore.jpg",
+      "twImg": "http://127.0.0.1:3089/images/destinations/singapore.jpg",
+      "jsonLdCount": 3,
+      "monthPills": 12,
+      "bestMonths": 3,
+      "galleryTiles": 3,
+      "practicalCards": 4,
+      "relatedDests": 3,
+      "brokenImgs": [],
+      "breadcrumb": true,
+      "styleHrefs": [
+        "/packages?destination=singapore&style=Family",
+        "/packages?destination=singapore&style=Luxury",
+        "/packages?destination=singapore&style=Culture"
+      ],
+      "planHref": "/plan-your-trip?destination=singapore"
+    },
+    {
+      "slug": "kashmir",
+      "h1": "Kashmir.",
+      "ogImg": "http://127.0.0.1:3089/images/destinations/kashmir.jpg",
+      "twImg": "http://127.0.0.1:3089/images/destinations/kashmir.jpg",
+      "jsonLdCount": 3,
+      "monthPills": 12,
+      "bestMonths": 8,
+      "galleryTiles": 3,
+      "practicalCards": 4,
+      "relatedDests": 3,
+      "brokenImgs": [],
+      "breadcrumb": true,
+      "styleHrefs": [
+        "/packages?destination=kashmir&style=Family",
+        "/packages?destination=kashmir&style=Honeymoon",
+        "/packages?destination=kashmir&style=Adventure",
+        "/packages?destination=kashmir&style=Culture"
+      ],
+      "planHref": "/plan-your-trip?destination=kashmir"
+    },
+    {
+      "slug": "kerala",
+      "h1": "Kerala.",
+      "ogImg": "http://127.0.0.1:3089/images/destinations/kerala.jpg",
+      "twImg": "http://127.0.0.1:3089/images/destinations/kerala.jpg",
+      "jsonLdCount": 3,
+      "monthPills": 12,
+      "bestMonths": 6,
+      "galleryTiles": 3,
+      "practicalCards": 4,
+      "relatedDests": 3,
+      "brokenImgs": [],
+      "breadcrumb": true,
+      "styleHrefs": [
+        "/packages?destination=kerala&style=Wellness",
+        "/packages?destination=kerala&style=Family",
+        "/packages?destination=kerala&style=Honeymoon",
+        "/packages?destination=kerala&style=Culture"
+      ],
+      "planHref": "/plan-your-trip?destination=kerala"
+    },
+    {
+      "slug": "rajasthan",
+      "h1": "Rajasthan.",
+      "ogImg": "http://127.0.0.1:3089/images/destinations/rajasthan.jpg",
+      "twImg": "http://127.0.0.1:3089/images/destinations/rajasthan.jpg",
+      "jsonLdCount": 3,
+      "monthPills": 12,
+      "bestMonths": 6,
+      "galleryTiles": 3,
+      "practicalCards": 4,
+      "relatedDests": 3,
+      "brokenImgs": [],
+      "breadcrumb": true,
+      "styleHrefs": [
+        "/packages?destination=rajasthan&style=Culture",
+        "/packages?destination=rajasthan&style=Luxury",
+        "/packages?destination=rajasthan&style=Family",
+        "/packages?destination=rajasthan&style=Group"
+      ],
+      "planHref": "/plan-your-trip?destination=rajasthan"
+    },
+    {
+      "slug": "goa",
+      "h1": "Goa.",
+      "ogImg": "http://127.0.0.1:3089/images/destinations/goa.jpg",
+      "twImg": "http://127.0.0.1:3089/images/destinations/goa.jpg",
+      "jsonLdCount": 3,
+      "monthPills": 12,
+      "bestMonths": 4,
+      "galleryTiles": 3,
+      "practicalCards": 4,
+      "relatedDests": 3,
+      "brokenImgs": [],
+      "breadcrumb": true,
+      "styleHrefs": [
+        "/packages?destination=goa&style=Family",
+        "/packages?destination=goa&style=Honeymoon",
+        "/packages?destination=goa&style=Wellness"
+      ],
+      "planHref": "/plan-your-trip?destination=goa"
+    },
+    {
+      "slug": "ladakh",
+      "h1": "Ladakh.",
+      "ogImg": "http://127.0.0.1:3089/images/destinations/ladakh.jpg",
+      "twImg": "http://127.0.0.1:3089/images/destinations/ladakh.jpg",
+      "jsonLdCount": 3,
+      "monthPills": 12,
+      "bestMonths": 4,
+      "galleryTiles": 3,
+      "practicalCards": 4,
+      "relatedDests": 3,
+      "brokenImgs": [],
+      "breadcrumb": true,
+      "styleHrefs": [
+        "/packages?destination=ladakh&style=Adventure",
+        "/packages?destination=ladakh&style=Culture",
+        "/packages?destination=ladakh&style=Group"
+      ],
+      "planHref": "/plan-your-trip?destination=ladakh"
+    },
+    {
+      "slug": "andaman",
+      "h1": "Andaman Islands.",
+      "ogImg": "http://127.0.0.1:3089/images/destinations/andaman.jpg",
+      "twImg": "http://127.0.0.1:3089/images/destinations/andaman.jpg",
+      "jsonLdCount": 3,
+      "monthPills": 12,
+      "bestMonths": 8,
+      "galleryTiles": 3,
+      "practicalCards": 4,
+      "relatedDests": 3,
+      "brokenImgs": [],
+      "breadcrumb": true,
+      "styleHrefs": [
+        "/packages?destination=andaman&style=Honeymoon",
+        "/packages?destination=andaman&style=Adventure",
+        "/packages?destination=andaman&style=Family",
+        "/packages?destination=andaman&style=Wellness"
+      ],
+      "planHref": "/plan-your-trip?destination=andaman"
+    },
+    {
+      "slug": "new-zealand",
+      "h1": "New Zealand.",
+      "ogImg": "http://127.0.0.1:3089/images/destinations/new-zealand.jpg",
+      "twImg": "http://127.0.0.1:3089/images/destinations/new-zealand.jpg",
+      "jsonLdCount": 3,
+      "monthPills": 12,
+      "bestMonths": 4,
+      "galleryTiles": 3,
+      "practicalCards": 4,
+      "relatedDests": 3,
+      "brokenImgs": [],
+      "breadcrumb": true,
+      "styleHrefs": [
+        "/packages?destination=new-zealand&style=Adventure",
+        "/packages?destination=new-zealand&style=Family",
+        "/packages?destination=new-zealand&style=Group",
+        "/packages?destination=new-zealand&style=Wellness"
+      ],
+      "planHref": "/plan-your-trip?destination=new-zealand"
+    },
+    {
+      "slug": "santorini",
+      "h1": "Santorini.",
+      "ogImg": "http://127.0.0.1:3089/images/destinations/santorini.jpg",
+      "twImg": "http://127.0.0.1:3089/images/destinations/santorini.jpg",
+      "jsonLdCount": 3,
+      "monthPills": 12,
+      "bestMonths": 4,
+      "galleryTiles": 3,
+      "practicalCards": 4,
+      "relatedDests": 3,
+      "brokenImgs": [],
+      "breadcrumb": true,
+      "styleHrefs": [
+        "/packages?destination=santorini&style=Honeymoon",
+        "/packages?destination=santorini&style=Luxury",
+        "/packages?destination=santorini&style=Culture"
+      ],
+      "planHref": "/plan-your-trip?destination=santorini"
+    }
+  ],
+  "matrix": [
+    {
+      "width": 320,
+      "route": "/destinations",
+      "overflowX": false,
+      "scrollW": 320,
+      "innerW": 320
+    },
+    {
+      "width": 320,
+      "route": "/destinations/bali",
+      "overflowX": false,
+      "scrollW": 320,
+      "innerW": 320
+    },
+    {
+      "width": 320,
+      "route": "/destinations/santorini",
+      "overflowX": false,
+      "scrollW": 320,
+      "innerW": 320
+    },
+    {
+      "width": 360,
+      "route": "/destinations",
+      "overflowX": false,
+      "scrollW": 360,
+      "innerW": 360
+    },
+    {
+      "width": 360,
+      "route": "/destinations/bali",
+      "overflowX": false,
+      "scrollW": 360,
+      "innerW": 360
+    },
+    {
+      "width": 360,
+      "route": "/destinations/santorini",
+      "overflowX": false,
+      "scrollW": 360,
+      "innerW": 360
+    },
+    {
+      "width": 375,
+      "route": "/destinations",
+      "overflowX": false,
+      "scrollW": 375,
+      "innerW": 375
+    },
+    {
+      "width": 375,
+      "route": "/destinations/bali",
+      "overflowX": false,
+      "scrollW": 375,
+      "innerW": 375
+    },
+    {
+      "width": 375,
+      "route": "/destinations/santorini",
+      "overflowX": false,
+      "scrollW": 375,
+      "innerW": 375
+    },
+    {
+      "width": 390,
+      "route": "/destinations",
+      "overflowX": false,
+      "scrollW": 390,
+      "innerW": 390
+    },
+    {
+      "width": 390,
+      "route": "/destinations/bali",
+      "overflowX": false,
+      "scrollW": 390,
+      "innerW": 390
+    },
+    {
+      "width": 390,
+      "route": "/destinations/santorini",
+      "overflowX": false,
+      "scrollW": 390,
+      "innerW": 390
+    },
+    {
+      "width": 414,
+      "route": "/destinations",
+      "overflowX": false,
+      "scrollW": 414,
+      "innerW": 414
+    },
+    {
+      "width": 414,
+      "route": "/destinations/bali",
+      "overflowX": false,
+      "scrollW": 414,
+      "innerW": 414
+    },
+    {
+      "width": 414,
+      "route": "/destinations/santorini",
+      "overflowX": false,
+      "scrollW": 414,
+      "innerW": 414
+    },
+    {
+      "width": 768,
+      "route": "/destinations",
+      "overflowX": false,
+      "scrollW": 768,
+      "innerW": 768
+    },
+    {
+      "width": 768,
+      "route": "/destinations/bali",
+      "overflowX": false,
+      "scrollW": 768,
+      "innerW": 768
+    },
+    {
+      "width": 768,
+      "route": "/destinations/santorini",
+      "overflowX": false,
+      "scrollW": 768,
+      "innerW": 768
+    },
+    {
+      "width": 1024,
+      "route": "/destinations",
+      "overflowX": false,
+      "scrollW": 1024,
+      "innerW": 1024
+    },
+    {
+      "width": 1024,
+      "route": "/destinations/bali",
+      "overflowX": false,
+      "scrollW": 1024,
+      "innerW": 1024
+    },
+    {
+      "width": 1024,
+      "route": "/destinations/santorini",
+      "overflowX": false,
+      "scrollW": 1024,
+      "innerW": 1024
+    },
+    {
+      "width": 1280,
+      "route": "/destinations",
+      "overflowX": false,
+      "scrollW": 1280,
+      "innerW": 1280
+    },
+    {
+      "width": 1280,
+      "route": "/destinations/bali",
+      "overflowX": false,
+      "scrollW": 1280,
+      "innerW": 1280
+    },
+    {
+      "width": 1280,
+      "route": "/destinations/santorini",
+      "overflowX": false,
+      "scrollW": 1280,
+      "innerW": 1280
+    },
+    {
+      "width": 1440,
+      "route": "/destinations",
+      "overflowX": false,
+      "scrollW": 1440,
+      "innerW": 1440
+    },
+    {
+      "width": 1440,
+      "route": "/destinations/bali",
+      "overflowX": false,
+      "scrollW": 1440,
+      "innerW": 1440
+    },
+    {
+      "width": 1440,
+      "route": "/destinations/santorini",
+      "overflowX": false,
+      "scrollW": 1440,
+      "innerW": 1440
+    },
+    {
+      "width": 1920,
+      "route": "/destinations",
+      "overflowX": false,
+      "scrollW": 1920,
+      "innerW": 1920
+    },
+    {
+      "width": 1920,
+      "route": "/destinations/bali",
+      "overflowX": false,
+      "scrollW": 1920,
+      "innerW": 1920
+    },
+    {
+      "width": 1920,
+      "route": "/destinations/santorini",
+      "overflowX": false,
+      "scrollW": 1920,
+      "innerW": 1920
+    },
+    {
+      "width": 2560,
+      "route": "/destinations",
+      "overflowX": false,
+      "scrollW": 2560,
+      "innerW": 2560
+    },
+    {
+      "width": 2560,
+      "route": "/destinations/bali",
+      "overflowX": false,
+      "scrollW": 2560,
+      "innerW": 2560
+    },
+    {
+      "width": 2560,
+      "route": "/destinations/santorini",
+      "overflowX": false,
+      "scrollW": 2560,
+      "innerW": 2560
+    }
+  ]
+}

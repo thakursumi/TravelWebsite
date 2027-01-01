@@ -1,0 +1,620 @@
+{
+  "homeAudit": {
+    "title": "Beyond destinations. Into extraordinary. | Aurelia Journeys",
+    "domNodes": 772,
+    "ttfb": 6,
+    "dcl": 263,
+    "load": 266,
+    "perf": {
+      "lcp": {
+        "startTime": 448,
+        "size": 1286404,
+        "element": "IMG",
+        "url": "http://127.0.0.1:3098/images/hero/amalfi-coast.jpg"
+      },
+      "cls": 0.3829261569636676,
+      "fcp": 324
+    },
+    "totalResources": 23,
+    "totalTransferBytes": 7918687,
+    "totalDecodedBytes": 7929753,
+    "largestResources": [
+      {
+        "name": "/images/destinations/italy.jpg",
+        "type": "img",
+        "transferSize": 849022,
+        "decodedBodySize": 848722,
+        "duration": 33
+      },
+      {
+        "name": "/images/experiences/maldives-lagoon.jpg",
+        "type": "img",
+        "transferSize": 722433,
+        "decodedBodySize": 722133,
+        "duration": 32
+      },
+      {
+        "name": "/images/hero/swiss-alps.jpg",
+        "type": "img",
+        "transferSize": 691453,
+        "decodedBodySize": 691153,
+        "duration": 7
+      },
+      {
+        "name": "/images/hero/amalfi-coast.jpg",
+        "type": "link",
+        "transferSize": 660687,
+        "decodedBodySize": 660387,
+        "duration": 8
+      },
+      {
+        "name": "/images/hero/bali-resort.jpg",
+        "type": "img",
+        "transferSize": 563396,
+        "decodedBodySize": 563096,
+        "duration": 7
+      },
+      {
+        "name": "/images/hero/maldives-overwater.jpg",
+        "type": "img",
+        "transferSize": 549282,
+        "decodedBodySize": 548982,
+        "duration": 6
+      },
+      {
+        "name": "/images/destinations/kyoto.jpg",
+        "type": "img",
+        "transferSize": 440039,
+        "decodedBodySize": 439739,
+        "duration": 6
+      },
+      {
+        "name": "/images/destinations/ladakh.jpg",
+        "type": "img",
+        "transferSize": 439436,
+        "decodedBodySize": 439136,
+        "duration": 29
+      },
+      {
+        "name": "/images/experiences/romantic-dining.jpg",
+        "type": "img",
+        "transferSize": 421370,
+        "decodedBodySize": 421070,
+        "duration": 4
+      },
+      {
+        "name": "/images/experiences/beach-resort.jpg",
+        "type": "img",
+        "transferSize": 419871,
+        "decodedBodySize": 419571,
+        "duration": 5
+      },
+      {
+        "name": "/images/experiences/boutique-hotel.jpg",
+        "type": "img",
+        "transferSize": 419337,
+        "decodedBodySize": 419037,
+        "duration": 5
+      },
+      {
+        "name": "/images/experiences/travel-journal.jpg",
+        "type": "img",
+        "transferSize": 370763,
+        "decodedBodySize": 370463,
+        "duration": 10
+      }
+    ],
+    "imgCount": 31,
+    "brokenImgs": [],
+    "imgsWithSrcset": 0,
+    "emptyAltImgs": [
+      {
+        "src": "/images/experiences/romantic-dining.jpg",
+        "alt": "",
+        "hasSrcset": false,
+        "hasSizes": false,
+        "loading": "lazy",
+        "naturalW": 1600,
+        "naturalH": 1067,
+        "renderW": 306,
+        "renderH": 250,
+        "broken": false,
+        "natRatio": 1.5,
+        "renRatio": 1.22
+      },
+      {
+        "src": "/images/experiences/boutique-hotel.jpg",
+        "alt": "",
+        "hasSrcset": false,
+        "hasSizes": false,
+        "loading": "lazy",
+        "naturalW": 1600,
+        "naturalH": 1067,
+        "renderW": 306,
+        "renderH": 250,
+        "broken": false,
+        "natRatio": 1.5,
+        "renRatio": 1.22
+      },
+      {
+        "src": "/images/experiences/beach-resort.jpg",
+        "alt": "",
+        "hasSrcset": false,
+        "hasSizes": false,
+        "loading": "lazy",
+        "naturalW": 1600,
+        "naturalH": 1600,
+        "renderW": 306,
+        "renderH": 250,
+        "broken": false,
+        "natRatio": 1,
+        "renRatio": 1.22
+      },
+      {
+        "src": "/images/experiences/alpine-adventure.jpg",
+        "alt": "",
+        "hasSrcset": false,
+        "hasSizes": false,
+        "loading": "lazy",
+        "naturalW": 1600,
+        "naturalH": 1067,
+        "renderW": 306,
+        "renderH": 250,
+        "broken": false,
+        "natRatio": 1.5,
+        "renRatio": 1.22
+      },
+      {
+        "src": "/images/experiences/cultural-walk.jpg",
+        "alt": "",
+        "hasSrcset": false,
+        "hasSizes": false,
+        "loading": "lazy",
+        "naturalW": 1600,
+        "naturalH": 1067,
+        "renderW": 306,
+        "renderH": 250,
+        "broken": false,
+        "natRatio": 1.5,
+        "renRatio": 1.22
+      },
+      {
+        "src": "/images/experiences/luxury-couple.jpg",
+        "alt": "",
+        "hasSrcset": false,
+        "hasSizes": false,
+        "loading": "lazy",
+        "naturalW": 1600,
+        "naturalH": 1067,
+        "renderW": 306,
+        "renderH": 250,
+        "broken": false,
+        "natRatio": 1.5,
+        "renRatio": 1.22
+      },
+      {
+        "src": "/images/experiences/african-safari.jpg",
+        "alt": "",
+        "hasSrcset": false,
+        "hasSizes": false,
+        "loading": "lazy",
+        "naturalW": 1600,
+        "naturalH": 1070,
+        "renderW": 306,
+        "renderH": 250,
+        "broken": false,
+        "natRatio": 1.5,
+        "renRatio": 1.22
+      },
+      {
+        "src": "/images/experiences/travel-journal.jpg",
+        "alt": "",
+        "hasSrcset": false,
+        "hasSizes": false,
+        "loading": "lazy",
+        "naturalW": 1600,
+        "naturalH": 1067,
+        "renderW": 306,
+        "renderH": 250,
+        "broken": false,
+        "natRatio": 1.5,
+        "renRatio": 1.22
+      }
+    ],
+    "missingAltImgs": [],
+    "repeatedImgs": [
+      [
+        "/images/destinations/kyoto.jpg",
+        5
+      ],
+      [
+        "/images/hero/swiss-alps.jpg",
+        4
+      ],
+      [
+        "/icons/logo-light.svg",
+        2
+      ],
+      [
+        "/images/hero/amalfi-coast.jpg",
+        2
+      ],
+      [
+        "/images/hero/bali-resort.jpg",
+        2
+      ],
+      [
+        "/images/experiences/romantic-dining.jpg",
+        2
+      ],
+      [
+        "/images/experiences/boutique-hotel.jpg",
+        2
+      ],
+      [
+        "/images/experiences/beach-resort.jpg",
+        2
+      ],
+      [
+        "/images/experiences/african-safari.jpg",
+        2
+      ]
+    ],
+    "severeCropImgs": [
+      {
+        "src": "/images/hero/amalfi-coast.jpg",
+        "alt": "Amalfi Coast, Italy",
+        "hasSrcset": false,
+        "hasSizes": false,
+        "loading": "lazy",
+        "naturalW": 1672,
+        "naturalH": 941,
+        "renderW": 468,
+        "renderH": 537,
+        "broken": false,
+        "natRatio": 1.78,
+        "renRatio": 0.87
+      },
+      {
+        "src": "/images/destinations/kyoto.jpg",
+        "alt": "Japan, Japan",
+        "hasSrcset": false,
+        "hasSizes": false,
+        "loading": "lazy",
+        "naturalW": 1600,
+        "naturalH": 1068,
+        "renderW": 321,
+        "renderH": 122,
+        "broken": false,
+        "natRatio": 1.5,
+        "renRatio": 2.64
+      },
+      {
+        "src": "/images/destinations/kyoto.jpg",
+        "alt": "A quiet Kyoto lane",
+        "hasSrcset": false,
+        "hasSizes": false,
+        "loading": "lazy",
+        "naturalW": 1600,
+        "naturalH": 1068,
+        "renderW": 203,
+        "renderH": 236,
+        "broken": false,
+        "natRatio": 1.5,
+        "renRatio": 0.86
+      },
+      {
+        "src": "/images/destinations/ladakh.jpg",
+        "alt": "A road into the mountains",
+        "hasSrcset": false,
+        "hasSizes": false,
+        "loading": "lazy",
+        "naturalW": 1600,
+        "naturalH": 1067,
+        "renderW": 203,
+        "renderH": 236,
+        "broken": false,
+        "natRatio": 1.5,
+        "renRatio": 0.86
+      }
+    ],
+    "metas": {
+      "viewport": "width=device-width, initial-scale=1.0",
+      "theme-color": "#10272b",
+      "description": "Thoughtfully crafted journeys to remarkable places. Explore the world through experiences designed entirely around you.",
+      "og:title": "Beyond destinations. Into extraordinary. | Aurelia Journeys",
+      "og:description": "Thoughtfully crafted journeys to remarkable places. Explore the world through experiences designed entirely around you.",
+      "og:type": "website",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Beyond destinations. Into extraordinary. | Aurelia Journeys",
+      "twitter:description": "Thoughtfully crafted journeys to remarkable places. Explore the world through experiences designed entirely around you."
+    },
+    "canonical": "http://127.0.0.1:3098/",
+    "jsonLdCount": 0,
+    "headingSummary": {
+      "h1": 1,
+      "h2": 12,
+      "h3": 20,
+      "h4": 0,
+      "total": 33
+    },
+    "tinyTextCount": 120,
+    "smallestFontPx": 7,
+    "tinyTextSamples": [
+      {
+        "tag": "A",
+        "text": "Destinations",
+        "fontSize": 10
+      },
+      {
+        "tag": "A",
+        "text": "Journeys",
+        "fontSize": 10
+      },
+      {
+        "tag": "A",
+        "text": "Experiences",
+        "fontSize": 10
+      },
+      {
+        "tag": "A",
+        "text": "Our story",
+        "fontSize": 10
+      },
+      {
+        "tag": "A",
+        "text": "Journal",
+        "fontSize": 10
+      },
+      {
+        "tag": "SPAN",
+        "text": "THE ART OF EXTRAORDINARY TRAVEL",
+        "fontSize": 9
+      },
+      {
+        "tag": "SMALL",
+        "text": "NOW DISCOVERING",
+        "fontSize": 8
+      },
+      {
+        "tag": "SPAN",
+        "text": "ITALY · 40° 37′ N / 14° 36′ E",
+        "fontSize": 8
+      },
+      {
+        "tag": "SPAN",
+        "text": "SCROLL TO DISCOVER",
+        "fontSize": 8
+      },
+      {
+        "tag": "SPAN",
+        "text": "WHERE TO?",
+        "fontSize": 8
+      },
+      {
+        "tag": "SPAN",
+        "text": "WHEN?",
+        "fontSize": 8
+      },
+      {
+        "tag": "SPAN",
+        "text": "TRAVEL STYLE",
+        "fontSize": 8
+      },
+      {
+        "tag": "SPAN",
+        "text": "YOUR BUDGET",
+        "fontSize": 8
+      },
+      {
+        "tag": "SPAN",
+        "text": "—",
+        "fontSize": 8
+      },
+      {
+        "tag": "SPAN",
+        "text": "A WORLD BEYOND THE ORDINARY",
+        "fontSize": 9
+      }
+    ],
+    "externalLinks": [
+      {
+        "text": "ig",
+        "href": "https://www.instagram.com/",
+        "target": "_blank",
+        "rel": "noreferrer"
+      },
+      {
+        "text": "p",
+        "href": "https://www.pinterest.com/",
+        "target": "_blank",
+        "rel": "noreferrer"
+      }
+    ],
+    "plainAnchorInternalLinks": [
+      {
+        "text": "Privacy note",
+        "href": "/privacy",
+        "target": null,
+        "rel": null
+      }
+    ],
+    "duplicateDestOptions": [
+      "Maldives, Maldives",
+      "Japan, Japan",
+      "Switzerland, Switzerland",
+      "France, France",
+      "Thailand, Thailand",
+      "Vietnam, Vietnam",
+      "Singapore, Singapore",
+      "New Zealand, New Zealand"
+    ],
+    "worldCaption": "PLACES THAT STAY WITH YOU\n16 DESTINATIONS · ENDLESS WAYS TO SEE THEM",
+    "bespokeFine": "A real request is saved locally for this demonstration.",
+    "newsletterNote": "This demo stores your request on this device.",
+    "destCardsOnHome": 4,
+    "pkgCardsOnHome": 4,
+    "fontsLoaded": [
+      "Cormorant Garamond 400 italic",
+      "Cormorant Garamond 400 normal",
+      "Cormorant Garamond 500 normal",
+      "Manrope 400 normal",
+      "Manrope 400 normal",
+      "Manrope 600 normal",
+      "Manrope 600 normal",
+      "Manrope 700 normal",
+      "Manrope 700 normal"
+    ]
+  },
+  "rawSeoCheck": {
+    "hasCanonical": false,
+    "hasOgImage": false,
+    "hasOgTitle": false,
+    "hasTwitterCard": false,
+    "hasJsonLd": false,
+    "hasDescription": true,
+    "hasH1": false
+  },
+  "seoSnapshot": [
+    {
+      "route": "/",
+      "title": "Beyond destinations. Into extraordinary. | Aurelia Journeys",
+      "description": "Thoughtfully crafted journeys to remarkable places. Explore the world through experiences designed entirely around you.",
+      "canonical": "http://127.0.0.1:3098/",
+      "ogTitle": "Beyond destinations. Into extraordinary. | Aurelia Journeys",
+      "ogImage": null,
+      "twitterImage": null,
+      "jsonLd": 0,
+      "h1Count": 1
+    },
+    {
+      "route": "/destinations",
+      "title": "Explore destinations | Aurelia Journeys",
+      "description": "Find considered journeys across India and beyond. Explore the Aurelia Journeys destination collection.",
+      "canonical": "http://127.0.0.1:3098/destinations",
+      "ogTitle": "Explore destinations | Aurelia Journeys",
+      "ogImage": null,
+      "twitterImage": null,
+      "jsonLd": 0,
+      "h1Count": 1
+    },
+    {
+      "route": "/destinations/bali",
+      "title": "Bali journeys | Aurelia Journeys",
+      "description": "A gentle rhythm of emerald rice terraces, sacred temples and quiet coves gives Bali its rare ability to feel both restorative and alive.",
+      "canonical": "http://127.0.0.1:3098/destinations/bali",
+      "ogTitle": "Bali journeys | Aurelia Journeys",
+      "ogImage": null,
+      "twitterImage": null,
+      "jsonLd": 0,
+      "h1Count": 1
+    },
+    {
+      "route": "/packages",
+      "title": "Curated journeys | Aurelia Journeys",
+      "description": "Explore considered holidays, filter by destination, travel style, duration and indicative budget.",
+      "canonical": "http://127.0.0.1:3098/packages",
+      "ogTitle": "Curated journeys | Aurelia Journeys",
+      "ogImage": null,
+      "twitterImage": null,
+      "jsonLd": 0,
+      "h1Count": 1
+    },
+    {
+      "route": "/packages/romantic-bali-escape",
+      "title": "Romantic Bali Escape | Aurelia Journeys",
+      "description": "A private-villa stay paired with Ubud’s green heart and the coast at sunset.",
+      "canonical": "http://127.0.0.1:3098/packages/romantic-bali-escape",
+      "ogTitle": "Romantic Bali Escape | Aurelia Journeys",
+      "ogImage": null,
+      "twitterImage": null,
+      "jsonLd": 0,
+      "h1Count": 1
+    },
+    {
+      "route": "/experiences",
+      "title": "Travel experiences | Aurelia Journeys",
+      "description": "Choose a travel style and explore thoughtfully curated journeys.",
+      "canonical": "http://127.0.0.1:3098/experiences",
+      "ogTitle": "Travel experiences | Aurelia Journeys",
+      "ogImage": null,
+      "twitterImage": null,
+      "jsonLd": 0,
+      "h1Count": 1
+    },
+    {
+      "route": "/about",
+      "title": "Our story | Aurelia Journeys",
+      "description": "The Aurelia philosophy: personal, thoughtful travel, planned around you.",
+      "canonical": "http://127.0.0.1:3098/about",
+      "ogTitle": "Our story | Aurelia Journeys",
+      "ogImage": null,
+      "twitterImage": null,
+      "jsonLd": 0,
+      "h1Count": 1
+    },
+    {
+      "route": "/journal",
+      "title": "Travel journal | Aurelia Journeys",
+      "description": "Notes from the road: thoughtful travel stories, practical guides and destination inspiration.",
+      "canonical": "http://127.0.0.1:3098/journal",
+      "ogTitle": "Travel journal | Aurelia Journeys",
+      "ogImage": null,
+      "twitterImage": null,
+      "jsonLd": 0,
+      "h1Count": 1
+    },
+    {
+      "route": "/journal/slow-travel-bali",
+      "title": "The Art of Slow Travel in Bali | Aurelia Journeys",
+      "description": "A few thoughtful choices can turn a beautiful island into a place that feels like your own.",
+      "canonical": "http://127.0.0.1:3098/journal/slow-travel-bali",
+      "ogTitle": "The Art of Slow Travel in Bali | Aurelia Journeys",
+      "ogImage": null,
+      "twitterImage": null,
+      "jsonLd": 0,
+      "h1Count": 1
+    },
+    {
+      "route": "/plan-your-trip",
+      "title": "Design your journey | Aurelia Journeys",
+      "description": "Tell us what inspires you and start a thoughtful bespoke itinerary with Aurelia Journeys.",
+      "canonical": "http://127.0.0.1:3098/plan-your-trip",
+      "ogTitle": "Design your journey | Aurelia Journeys",
+      "ogImage": null,
+      "twitterImage": null,
+      "jsonLd": 0,
+      "h1Count": 1
+    },
+    {
+      "route": "/contact",
+      "title": "Contact and enquiries | Aurelia Journeys",
+      "description": "Start a conversation about your next journey with Aurelia Journeys.",
+      "canonical": "http://127.0.0.1:3098/contact",
+      "ogTitle": "Contact and enquiries | Aurelia Journeys",
+      "ogImage": null,
+      "twitterImage": null,
+      "jsonLd": 0,
+      "h1Count": 1
+    },
+    {
+      "route": "/privacy",
+      "title": "Privacy note | Aurelia Journeys",
+      "description": "How the Aurelia Journeys demonstration handles locally submitted enquiry data.",
+      "canonical": "http://127.0.0.1:3098/privacy",
+      "ogTitle": "Privacy note | Aurelia Journeys",
+      "ogImage": null,
+      "twitterImage": null,
+      "jsonLd": 0,
+      "h1Count": 1
+    }
+  ],
+  "consoleErrors": [
+    {
+      "url": "http://127.0.0.1:3098/plan-your-trip?destination=Bali",
+      "text": "Failed to load resource: the server responded with a status of 400 (Bad Request)"
+    }
+  ],
+  "pageErrors": [],
+  "failedRequests": []
+}

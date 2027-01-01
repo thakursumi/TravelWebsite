@@ -1,0 +1,397 @@
+{
+  "metadata": {
+    "info": 0,
+    "low": 0,
+    "moderate": 13,
+    "high": 3,
+    "critical": 4,
+    "total": 20
+  },
+  "vulnerabilities": [
+    {
+      "name": "@typescript-eslint/eslint-plugin",
+      "severity": "moderate",
+      "isDirect": false,
+      "range": "6.16.0 - 8.72.2",
+      "via": [
+        "@typescript-eslint/type-utils",
+        "@typescript-eslint/utils"
+      ],
+      "fixAvailable": true
+    },
+    {
+      "name": "@typescript-eslint/parser",
+      "severity": "moderate",
+      "isDirect": false,
+      "range": "6.16.0 - 8.72.2",
+      "via": [
+        "@typescript-eslint/typescript-estree"
+      ],
+      "fixAvailable": true
+    },
+    {
+      "name": "@typescript-eslint/type-utils",
+      "severity": "moderate",
+      "isDirect": false,
+      "range": "6.16.0 - 8.72.2",
+      "via": [
+        "@typescript-eslint/typescript-estree",
+        "@typescript-eslint/utils"
+      ],
+      "fixAvailable": true
+    },
+    {
+      "name": "@typescript-eslint/typescript-estree",
+      "severity": "moderate",
+      "isDirect": false,
+      "range": "6.16.0 - 8.72.2",
+      "via": [
+        "minimatch"
+      ],
+      "fixAvailable": true
+    },
+    {
+      "name": "@typescript-eslint/utils",
+      "severity": "moderate",
+      "isDirect": false,
+      "range": "6.16.0 - 8.72.2",
+      "via": [
+        "@typescript-eslint/typescript-estree"
+      ],
+      "fixAvailable": true
+    },
+    {
+      "name": "@vitest/mocker",
+      "severity": "moderate",
+      "isDirect": false,
+      "range": "<=4.1.11",
+      "via": [
+        {
+          "title": "Vitest: Path Traversal / Arbitrary File Read via @vitest/mocker Redirect Mock",
+          "url": "https://github.com/advisories/GHSA-82fw-gwwq-j7x9",
+          "severity": "moderate"
+        },
+        {
+          "title": "Vitest: Code injection via unauthenticated manual mock registration",
+          "url": "https://github.com/advisories/GHSA-qxg6-89mg-rqv8",
+          "severity": "moderate"
+        },
+        "vite"
+      ],
+      "fixAvailable": {
+        "name": "vitest",
+        "version": "4.1.12",
+        "isSemVerMajor": true
+      }
+    },
+    {
+      "name": "cross-spawn",
+      "severity": "critical",
+      "isDirect": false,
+      "range": "7.0.0 - 7.1.0",
+      "via": [
+        {
+          "title": "cross-spawn: Command injection on Windows when spawning batch files",
+          "url": "https://github.com/advisories/GHSA-ghv9-86vm-4v8m",
+          "severity": "critical"
+        },
+        {
+          "title": "cross-spawn: Argument injection on Windows via backslashes before a double quote",
+          "url": "https://github.com/advisories/GHSA-m6qr-m48x-3xhh",
+          "severity": "high"
+        },
+        {
+          "title": "cross-spawn: Command injection on Windows when the command is not a plain program name or path",
+          "url": "https://github.com/advisories/GHSA-w3gc-668g-rf8f",
+          "severity": "high"
+        }
+      ],
+      "fixAvailable": true
+    },
+    {
+      "name": "esbuild",
+      "severity": "moderate",
+      "isDirect": false,
+      "range": "<=0.24.2",
+      "via": [
+        {
+          "title": "esbuild enables any website to send any requests to the development server and read the response",
+          "url": "https://github.com/advisories/GHSA-67mh-4wv8-2f99",
+          "severity": "moderate"
+        }
+      ],
+      "fixAvailable": {
+        "name": "vite",
+        "version": "8.4.6",
+        "isSemVerMajor": true
+      }
+    },
+    {
+      "name": "js-yaml",
+      "severity": "high",
+      "isDirect": false,
+      "range": "4.0.0 - 4.3.2",
+      "via": [
+        {
+          "title": "js-yaml: Uncontrolled Resource Consumption",
+          "url": "https://github.com/advisories/GHSA-2xrw-5p2q-h55j",
+          "severity": "high"
+        }
+      ],
+      "fixAvailable": true
+    },
+    {
+      "name": "minimatch",
+      "severity": "moderate",
+      "isDirect": false,
+      "range": "7.0.0 - 11.0.7",
+      "via": [
+        {
+          "title": "minimatch has potential denial of service via globparts amplification",
+          "url": "https://github.com/advisories/GHSA-g3hv-75wg-m249",
+          "severity": "moderate"
+        },
+        {
+          "title": "minimatch: minimatch.escape() output matches more or less than the literal input",
+          "url": "https://github.com/advisories/GHSA-c859-jr93-m5j4",
+          "severity": "moderate"
+        }
+      ],
+      "fixAvailable": true
+    },
+    {
+      "name": "postcss-selector-parser",
+      "severity": "moderate",
+      "isDirect": false,
+      "range": "4.0.0-rc.0 - 6.1.5",
+      "via": [
+        {
+          "title": "postcss-selector-parser: Quadratic complexity in selector parsing allows CPU exhaustion",
+          "url": "https://github.com/advisories/GHSA-67xj-gfww-g738",
+          "severity": "moderate"
+        }
+      ],
+      "fixAvailable": true
+    },
+    {
+      "name": "react-router",
+      "severity": "high",
+      "isDirect": false,
+      "range": "6.0.0 - 7.18.2",
+      "via": [
+        {
+          "title": "React Router: Open redirect via backslash in <Link> and useNavigate (CVE-2025-68470 bypass)",
+          "url": "https://github.com/advisories/GHSA-wrjc-x8rr-h8h6",
+          "severity": "moderate"
+        },
+        {
+          "title": "React Router: Arbitrary Constructor Injection via deserializeErrors() in React Router SSR Hydration",
+          "url": "https://github.com/advisories/GHSA-337j-9hxr-rhxg",
+          "severity": "moderate"
+        },
+        {
+          "title": "React Router: Open redirect via tab character in redirect() paths — bypass of the CVE-2026-53669 / CVE-2026-40181 normalization",
+          "url": "https://github.com/advisories/GHSA-7m2v-44vx-v55w",
+          "severity": "moderate"
+        },
+        {
+          "title": "React Router: Polynomial-time ReDoS in matchPath and matchRoutes trailing-slash handling",
+          "url": "https://github.com/advisories/GHSA-x8j4-g9rr-8j87",
+          "severity": "high"
+        }
+      ],
+      "fixAvailable": {
+        "name": "react-router-dom",
+        "version": "7.18.8",
+        "isSemVerMajor": true
+      }
+    },
+    {
+      "name": "react-router-dom",
+      "severity": "moderate",
+      "isDirect": true,
+      "range": "6.0.0-alpha.0 - 7.17.0",
+      "via": [
+        "react-router"
+      ],
+      "fixAvailable": {
+        "name": "react-router-dom",
+        "version": "7.18.8",
+        "isSemVerMajor": true
+      }
+    },
+    {
+      "name": "semver",
+      "severity": "moderate",
+      "isDirect": false,
+      "range": "6.0.0 - 6.3.1 || 7.0.0 - 7.8.5",
+      "via": [
+        {
+          "title": "node-semver has Regular Expression Denial of Service (ReDoS) in range parsing",
+          "url": "https://github.com/advisories/GHSA-rfgr-cjwv-66j6",
+          "severity": "moderate"
+        },
+        {
+          "title": "node-semver has Regular Expression Denial of Service (ReDoS) in range parsing",
+          "url": "https://github.com/advisories/GHSA-rfgr-cjwv-66j6",
+          "severity": "moderate"
+        }
+      ],
+      "fixAvailable": true
+    },
+    {
+      "name": "tinypool",
+      "severity": "critical",
+      "isDirect": false,
+      "range": "<=2.1.1",
+      "via": [
+        {
+          "title": "Tinypool: Prototype Pollution gadget in worker options leads to Remote Code Execution",
+          "url": "https://github.com/advisories/GHSA-5gmw-xhrv-c9v3",
+          "severity": "critical"
+        },
+        {
+          "title": "Tinypool: Prototype Pollution Gadget to RCE in run() options",
+          "url": "https://github.com/advisories/GHSA-85c8-ppgw-ccpr",
+          "severity": "critical"
+        }
+      ],
+      "fixAvailable": {
+        "name": "vitest",
+        "version": "4.1.12",
+        "isSemVerMajor": true
+      }
+    },
+    {
+      "name": "typescript-eslint",
+      "severity": "moderate",
+      "isDirect": true,
+      "range": "<=8.72.2",
+      "via": [
+        "@typescript-eslint/eslint-plugin",
+        "@typescript-eslint/parser",
+        "@typescript-eslint/typescript-estree",
+        "@typescript-eslint/utils"
+      ],
+      "fixAvailable": true
+    },
+    {
+      "name": "vite",
+      "severity": "critical",
+      "isDirect": true,
+      "range": "<=6.4.5",
+      "via": [
+        {
+          "title": "Vite Vulnerable to Path Traversal in Optimized Deps `.map` Handling",
+          "url": "https://github.com/advisories/GHSA-4w7w-66w2-5vf9",
+          "severity": "moderate"
+        },
+        {
+          "title": "launch-editor: NTLMv2 hash disclosure via UNC path handling on Windows",
+          "url": "https://github.com/advisories/GHSA-v6wh-96g9-6wx3",
+          "severity": "moderate"
+        },
+        {
+          "title": "launch-editor: escapeCmdArgs() omits % escaping on Windows",
+          "url": "https://github.com/advisories/GHSA-698v-4r3x-3vcv",
+          "severity": "moderate"
+        },
+        {
+          "title": "launch-editor: Editor CLI flag misinterpretation causing arbitrary command execution for some editors",
+          "url": "https://github.com/advisories/GHSA-r825-w8mm-5pxw",
+          "severity": "moderate"
+        },
+        {
+          "title": "launch-editor: `fs.existsSync()` existence check can be bypassed on Windows",
+          "url": "https://github.com/advisories/GHSA-587h-7wmj-h5pm",
+          "severity": "high"
+        },
+        {
+          "title": "Vite: Cross origin script execution through Vite custom middleware",
+          "url": "https://github.com/advisories/GHSA-9jrq-w75r-8gcw",
+          "severity": "low"
+        },
+        {
+          "title": "Vite: Files outside `server.fs.allow` could be served when project paths match system paths on non-Windows machine",
+          "url": "https://github.com/advisories/GHSA-rq7h-c2jc-7f22",
+          "severity": "moderate"
+        },
+        {
+          "title": "vite: `server.fs.deny` bypass on Windows alternate paths",
+          "url": "https://github.com/advisories/GHSA-fx2h-pf6j-xcff",
+          "severity": "moderate"
+        },
+        {
+          "title": "Vite: Network-exposed development server permits remote code execution",
+          "url": "https://github.com/advisories/GHSA-p4f5-76q4-ffq7",
+          "severity": "critical"
+        },
+        "esbuild"
+      ],
+      "fixAvailable": {
+        "name": "vite",
+        "version": "8.4.6",
+        "isSemVerMajor": true
+      }
+    },
+    {
+      "name": "vite-node",
+      "severity": "moderate",
+      "isDirect": false,
+      "range": "<=2.2.0-beta.2",
+      "via": [
+        "vite"
+      ],
+      "fixAvailable": {
+        "name": "vitest",
+        "version": "4.1.12",
+        "isSemVerMajor": true
+      }
+    },
+    {
+      "name": "vitest",
+      "severity": "critical",
+      "isDirect": true,
+      "range": "<=4.1.10",
+      "via": [
+        "@vitest/mocker",
+        {
+          "title": "When Vitest UI server is listening, arbitrary file can be read and executed",
+          "url": "https://github.com/advisories/GHSA-5xrq-8626-4rwp",
+          "severity": "critical"
+        },
+        {
+          "title": "Vitest: Path Traversal / Arbitrary File Read via @vitest/mocker Redirect Mock",
+          "url": "https://github.com/advisories/GHSA-82fw-gwwq-j7x9",
+          "severity": "moderate"
+        },
+        "tinypool",
+        "vite",
+        "vite-node"
+      ],
+      "fixAvailable": {
+        "name": "vitest",
+        "version": "4.1.12",
+        "isSemVerMajor": true
+      }
+    },
+    {
+      "name": "zod",
+      "severity": "high",
+      "isDirect": true,
+      "range": "<4.6.6",
+      "via": [
+        {
+          "title": "Zod can exhaust memory while validating oversized constrained collections",
+          "url": "https://github.com/advisories/GHSA-mrhx-c7xc-m3w5",
+          "severity": "high"
+        }
+      ],
+      "fixAvailable": {
+        "name": "zod",
+        "version": "4.6.7",
+        "isSemVerMajor": true
+      }
+    }
+  ]
+}

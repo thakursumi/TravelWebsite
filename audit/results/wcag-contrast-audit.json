@@ -1,0 +1,227 @@
+[
+  {
+    "fg": "#8B7153",
+    "bg": "#F4EFE6",
+    "usage": ".eyebrow on ivory",
+    "size": "9px bold",
+    "ratio": 4.0,
+    "wcag_aa_normal": false,
+    "wcag_aa_large": true
+  },
+  {
+    "fg": "#9b805f",
+    "bg": "#F4EFE6",
+    "usage": "card/planner eyebrow on ivory",
+    "size": "8-9px",
+    "ratio": 3.25,
+    "wcag_aa_normal": false,
+    "wcag_aa_large": true
+  },
+  {
+    "fg": "#9e8161",
+    "bg": "#F4EFE6",
+    "usage": "italic h2 accent on ivory",
+    "size": "56-96px",
+    "ratio": 3.18,
+    "wcag_aa_normal": false,
+    "wcag_aa_large": true
+  },
+  {
+    "fg": "#a18463",
+    "bg": "#ece7dd",
+    "usage": "winter/diary italic h2 on warm bg",
+    "size": "49-78px",
+    "ratio": 2.84,
+    "wcag_aa_normal": false,
+    "wcag_aa_large": false
+  },
+  {
+    "fg": "#85827a",
+    "bg": "#F4EFE6",
+    "usage": ".pricing-note on ivory",
+    "size": "9px",
+    "ratio": 3.35,
+    "wcag_aa_normal": false,
+    "wcag_aa_large": true
+  },
+  {
+    "fg": "#88857e",
+    "bg": "#F4EFE6",
+    "usage": ".results-count on ivory",
+    "size": "10px",
+    "ratio": 3.22,
+    "wcag_aa_normal": false,
+    "wcag_aa_large": true
+  },
+  {
+    "fg": "#8e8d86",
+    "bg": "#FFFFFF",
+    "usage": ".form-note on white",
+    "size": "7px",
+    "ratio": 3.33,
+    "wcag_aa_normal": false,
+    "wcag_aa_large": true
+  },
+  {
+    "fg": "#a3a39b",
+    "bg": "#FFFFFF",
+    "usage": "input placeholder on white",
+    "size": "10px",
+    "ratio": 2.54,
+    "wcag_aa_normal": false,
+    "wcag_aa_large": false
+  },
+  {
+    "fg": "#72746E",
+    "bg": "#F4EFE6",
+    "usage": "--muted body copy on ivory",
+    "size": "13-14px",
+    "ratio": 4.13,
+    "wcag_aa_normal": false,
+    "wcag_aa_large": true
+  },
+  {
+    "fg": "#7e7e76",
+    "bg": "#FFFFFF",
+    "usage": ".package-place on white",
+    "size": "8px",
+    "ratio": 4.09,
+    "wcag_aa_normal": false,
+    "wcag_aa_large": true
+  },
+  {
+    "fg": "#82847d",
+    "bg": "#FFFFFF",
+    "usage": ".package-foot small on white",
+    "size": "7px",
+    "ratio": 3.79,
+    "wcag_aa_normal": false,
+    "wcag_aa_large": true
+  },
+  {
+    "fg": "#8b795f",
+    "bg": "#F4EFE6",
+    "usage": ".package-filters label on ivory",
+    "size": "7px",
+    "ratio": 3.67,
+    "wcag_aa_normal": false,
+    "wcag_aa_large": true
+  },
+  {
+    "fg": "#767870",
+    "bg": "#FFFFFF",
+    "usage": ".consent-check on white",
+    "size": "8px",
+    "ratio": 4.48,
+    "wcag_aa_normal": false,
+    "wcag_aa_large": true
+  },
+  {
+    "fg": "#686d65",
+    "bg": "#FFFFFF",
+    "usage": ".form-field label on white",
+    "size": "8px",
+    "ratio": 5.3,
+    "wcag_aa_normal": true,
+    "wcag_aa_large": true
+  },
+  {
+    "fg": "#a48662",
+    "bg": "#eae5dc",
+    "usage": ".pillar number on #eae5dc",
+    "size": "8px",
+    "ratio": 2.72,
+    "wcag_aa_normal": false,
+    "wcag_aa_large": false
+  },
+  {
+    "fg": "#8c795e",
+    "bg": "#F4EFE6",
+    "usage": ".journey-finder label on ivory",
+    "size": "8px",
+    "ratio": 3.66,
+    "wcag_aa_normal": false,
+    "wcag_aa_large": true
+  },
+  {
+    "fg": "#898982",
+    "bg": "#F4EFE6",
+    "usage": ".package-search placeholder on ivory",
+    "size": "10px",
+    "ratio": 3.07,
+    "wcag_aa_normal": false,
+    "wcag_aa_large": true
+  },
+  {
+    "fg": "#7d7e77",
+    "bg": "#F4EFE6",
+    "usage": ".article-sidebar small on ivory",
+    "size": "8px",
+    "ratio": 3.58,
+    "wcag_aa_normal": false,
+    "wcag_aa_large": true
+  },
+  {
+    "fg": "#888982",
+    "bg": "#ece7dd",
+    "usage": ".winter-place small on #ece7dd",
+    "size": "8px",
+    "ratio": 2.87,
+    "wcag_aa_normal": false,
+    "wcag_aa_large": false
+  },
+  {
+    "fg": "#a28562",
+    "bg": "#F4EFE6",
+    "usage": ".highlight-list number on ivory",
+    "size": "8px",
+    "ratio": 3.02,
+    "wcag_aa_normal": false,
+    "wcag_aa_large": true
+  },
+  {
+    "fg": "#C79D68",
+    "bg": "#10272B",
+    "usage": "gold on ocean",
+    "size": "various",
+    "ratio": 6.27,
+    "wcag_aa_normal": true,
+    "wcag_aa_large": true
+  },
+  {
+    "fg": "#d3b186",
+    "bg": "#0c2023",
+    "usage": "footer eyebrow on footer bg",
+    "size": "9px",
+    "ratio": 8.35,
+    "wcag_aa_normal": true,
+    "wcag_aa_large": true
+  },
+  {
+    "fg": "#d0b18a",
+    "bg": "#10272B",
+    "usage": ".style-intro em on ocean",
+    "size": "56-82px",
+    "ratio": 7.67,
+    "wcag_aa_normal": true,
+    "wcag_aa_large": true
+  },
+  {
+    "fg": "#986f40",
+    "bg": "#F4EFE6",
+    "usage": ".text-link:hover on ivory",
+    "size": "11px",
+    "ratio": 3.92,
+    "wcag_aa_normal": false,
+    "wcag_aa_large": true
+  },
+  {
+    "fg": "#72746E",
+    "bg": "#1E3136",
+    "usage": "hero subtitle bug (.hero-content>p inherits --muted) over dark hero overlay",
+    "size": "13px",
+    "ratio": 2.87,
+    "wcag_aa_normal": false,
+    "wcag_aa_large": false
+  }
+]

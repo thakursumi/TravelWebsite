@@ -1,0 +1,91 @@
+{
+  "checks": {
+    "enquirySaved": true,
+    "idempotencyDeduplicated": true,
+    "secondLeadCreated": true,
+    "autoAssigned": true,
+    "marketingConsentNotInferred": true,
+    "whatsappOptInFromPref": true,
+    "noWaOptInWhenEmailChosen": true,
+    "waConsentEnforced": true,
+    "jobQueueExecuted": true,
+    "waDryRunSent": true,
+    "workflowELocked": true,
+    "waWebhookChallengePass": true,
+    "invalidWebhookRejected": true,
+    "validMetaStatusWebhook": true,
+    "inboundWaCaptured": true,
+    "resendWebhookDelivered": true,
+    "overdueTaskNotificationFired": true,
+    "notificationsPersisted": true,
+    "noSecretsLeaked": true,
+    "analyticsReal": true,
+    "utcResponseTimeAccurate": true,
+    "stopKeywordOptOutEnforced": true
+  },
+  "metrics": {
+    "totalLeads": 2,
+    "assignedLeads": 2,
+    "unassignedLeads": 0,
+    "convertedLeads": 0,
+    "conversionRatePct": 0,
+    "avgFirstResponseMinutes": 0,
+    "pendingTasks": 1,
+    "overdueTasks": 1
+  },
+  "viewports": [
+    {
+      "width": 360,
+      "overflowX": false,
+      "scrollW": 360,
+      "innerW": 360
+    },
+    {
+      "width": 390,
+      "overflowX": false,
+      "scrollW": 390,
+      "innerW": 390
+    },
+    {
+      "width": 768,
+      "overflowX": false,
+      "scrollW": 768,
+      "innerW": 768
+    },
+    {
+      "width": 1024,
+      "overflowX": false,
+      "scrollW": 1024,
+      "innerW": 1024
+    },
+    {
+      "width": 1280,
+      "overflowX": false,
+      "scrollW": 1280,
+      "innerW": 1280
+    },
+    {
+      "width": 1440,
+      "overflowX": false,
+      "scrollW": 1440,
+      "innerW": 1440
+    },
+    {
+      "width": 1920,
+      "overflowX": false,
+      "scrollW": 1920,
+      "innerW": 1920
+    },
+    {
+      "width": 2560,
+      "overflowX": false,
+      "scrollW": 2560,
+      "innerW": 2560
+    }
+  ],
+  "pageErrors": [],
+  "expectedSecurityResponses": [
+    "409 enabling Workflow E before Quotations module exists",
+    "401 invalid Meta webhook signature"
+  ]
+}

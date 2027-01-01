@@ -1,0 +1,13 @@
+node_modules
+dist
+audit
+.git
+.env
+.env.*
+!.env.example
+server/data/*.sqlite*
+*.log
+.DS_Store
+coverage
+playwright-report
+test-results

@@ -1,0 +1,72 @@
+{
+  "summary": {
+    "loginPass": true,
+    "dashboardLiveMetricsPass": true,
+    "globalSearchPass": true,
+    "destinationCmsSyncPass": true,
+    "itineraryBuilderSynced7Days": true,
+    "kanbanPersistencePass": true,
+    "lastSuperAdminProtected": true,
+    "allModulesVisited": 10,
+    "logoutPass": true,
+    "viewportChecks": 8,
+    "overflows": 0,
+    "consoleErrors": 2,
+    "pageErrors": 0
+  },
+  "matrix": [
+    {
+      "width": 360,
+      "overflowX": false,
+      "scrollW": 360,
+      "innerW": 360
+    },
+    {
+      "width": 390,
+      "overflowX": false,
+      "scrollW": 390,
+      "innerW": 390
+    },
+    {
+      "width": 768,
+      "overflowX": false,
+      "scrollW": 768,
+      "innerW": 768
+    },
+    {
+      "width": 1024,
+      "overflowX": false,
+      "scrollW": 1024,
+      "innerW": 1024
+    },
+    {
+      "width": 1280,
+      "overflowX": false,
+      "scrollW": 1280,
+      "innerW": 1280
+    },
+    {
+      "width": 1440,
+      "overflowX": false,
+      "scrollW": 1440,
+      "innerW": 1440
+    },
+    {
+      "width": 1920,
+      "overflowX": false,
+      "scrollW": 1920,
+      "innerW": 1920
+    },
+    {
+      "width": 2560,
+      "overflowX": false,
+      "scrollW": 2560,
+      "innerW": 2560
+    }
+  ],
+  "consoleErrors": [
+    "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+    "Failed to load resource: the server responded with a status of 409 (Conflict)"
+  ],
+  "pageErrors": []
+}

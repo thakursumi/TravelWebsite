@@ -6,6 +6,19 @@ export interface Destination {
   experiences: string[]; tip: string; styles: TravelStyle[]; coordinates: string;
 }
 
+export interface DestinationPracticalInfo {
+  currency: string;
+  languages: string;
+  climateOverview: string;
+  transport: string;
+  etiquette: string;
+  entryGuidance: string;
+  accessibilityNote: string;
+  gallery: { src: string; alt: string }[];
+  faqs: { question: string; answer: string }[];
+  reviewedAt: string;
+}
+
 export interface DayPlan { day: number; title: string; description: string; }
 
 export interface TravelPackage {

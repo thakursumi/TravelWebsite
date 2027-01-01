@@ -1,0 +1,276 @@
+{
+  "routes": {
+    "/": {
+      "ttfbMs": 2,
+      "fcpMs": 288,
+      "lcpMs": 424,
+      "cls": 0.0215,
+      "requests": 24,
+      "jsBytes": 399798,
+      "cssBytes": 173985,
+      "imgBytes": 1906391
+    },
+    "/destinations": {
+      "ttfbMs": 2,
+      "fcpMs": 52,
+      "lcpMs": 96,
+      "cls": 0,
+      "requests": 35,
+      "jsBytes": 388436,
+      "cssBytes": 173685,
+      "imgBytes": 2537108
+    },
+    "/destinations/bali": {
+      "ttfbMs": 2,
+      "fcpMs": 44,
+      "lcpMs": 92,
+      "cls": 0,
+      "requests": 28,
+      "jsBytes": 572642,
+      "cssBytes": 173685,
+      "imgBytes": 551546
+    },
+    "/packages": {
+      "ttfbMs": 2,
+      "fcpMs": 48,
+      "lcpMs": 88,
+      "cls": 0,
+      "requests": 34,
+      "jsBytes": 417116,
+      "cssBytes": 173685,
+      "imgBytes": 2220011
+    },
+    "/packages/bali-romantic-escape": {
+      "ttfbMs": 2,
+      "fcpMs": 52,
+      "lcpMs": 52,
+      "cls": 0,
+      "requests": 24,
+      "jsBytes": 605060,
+      "cssBytes": 173685,
+      "imgBytes": 1306
+    },
+    "/plan-your-trip": {
+      "ttfbMs": 2,
+      "fcpMs": 64,
+      "lcpMs": 64,
+      "cls": 0,
+      "requests": 34,
+      "jsBytes": 406207,
+      "cssBytes": 173685,
+      "imgBytes": 2220011
+    },
+    "/journal": {
+      "ttfbMs": 2,
+      "fcpMs": 52,
+      "lcpMs": 76,
+      "cls": 0,
+      "requests": 27,
+      "jsBytes": 533586,
+      "cssBytes": 173685,
+      "imgBytes": 598908
+    },
+    "/contact": {
+      "ttfbMs": 1,
+      "fcpMs": 40,
+      "lcpMs": 76,
+      "cls": 0,
+      "requests": 18,
+      "jsBytes": 482707,
+      "cssBytes": 173685,
+      "imgBytes": 101161
+    }
+  },
+  "apis": {
+    "/api/destinations": {
+      "medianMs": 1.58,
+      "maxMs": 4.01,
+      "cacheControl": "public, max-age=60, stale-while-revalidate=300"
+    },
+    "/api/packages": {
+      "medianMs": 2.61,
+      "maxMs": 2.79,
+      "cacheControl": "public, max-age=60, stale-while-revalidate=300"
+    },
+    "/api/categories": {
+      "medianMs": 0.68,
+      "maxMs": 1.31,
+      "cacheControl": "public, max-age=60, stale-while-revalidate=300"
+    },
+    "/api/journal": {
+      "medianMs": 0.76,
+      "maxMs": 1.32,
+      "cacheControl": "public, max-age=60, stale-while-revalidate=300"
+    },
+    "/api/settings/public": {
+      "medianMs": 0.49,
+      "maxMs": 0.81,
+      "cacheControl": "public, max-age=60, stale-while-revalidate=300"
+    }
+  },
+  "privateCacheCheck": {
+    "/api/auth/me": "no-store",
+    "/api/admin/overview": "no-store",
+    "/api/portal/quotations/invalid_token_123456789012": "no-store"
+  },
+  "a11y": {
+    "/": {
+      "h1Count": 1,
+      "hasMain": true,
+      "hasSkipLink": true,
+      "imgsMissingAlt": 0,
+      "buttonsMissingName": 0,
+      "inputsMissingLabel": 0
+    },
+    "/destinations": {
+      "h1Count": 1,
+      "hasMain": true,
+      "hasSkipLink": true,
+      "imgsMissingAlt": 0,
+      "buttonsMissingName": 0,
+      "inputsMissingLabel": 0
+    },
+    "/destinations/bali": {
+      "h1Count": 1,
+      "hasMain": true,
+      "hasSkipLink": true,
+      "imgsMissingAlt": 0,
+      "buttonsMissingName": 0,
+      "inputsMissingLabel": 0
+    },
+    "/packages": {
+      "h1Count": 1,
+      "hasMain": true,
+      "hasSkipLink": true,
+      "imgsMissingAlt": 0,
+      "buttonsMissingName": 0,
+      "inputsMissingLabel": 0
+    },
+    "/packages/bali-romantic-escape": {
+      "h1Count": 1,
+      "hasMain": true,
+      "hasSkipLink": true,
+      "imgsMissingAlt": 0,
+      "buttonsMissingName": 0,
+      "inputsMissingLabel": 0
+    },
+    "/plan-your-trip": {
+      "h1Count": 1,
+      "hasMain": true,
+      "hasSkipLink": true,
+      "imgsMissingAlt": 0,
+      "buttonsMissingName": 0,
+      "inputsMissingLabel": 0
+    },
+    "/journal": {
+      "h1Count": 1,
+      "hasMain": true,
+      "hasSkipLink": true,
+      "imgsMissingAlt": 0,
+      "buttonsMissingName": 0,
+      "inputsMissingLabel": 0
+    },
+    "/contact": {
+      "h1Count": 1,
+      "hasMain": true,
+      "hasSkipLink": true,
+      "imgsMissingAlt": 0,
+      "buttonsMissingName": 0,
+      "inputsMissingLabel": 0
+    }
+  },
+  "crossBrowser": {
+    "chromium": {
+      "status": "PASS",
+      "home": {
+        "h1": "The world is yoursto discover.",
+        "overflowX": false,
+        "brokenImgs": 10
+      },
+      "pkgsCards": 358,
+      "pageErrors": []
+    },
+    "firefox": {
+      "status": "ERROR",
+      "message": "browserType.launch: Executable doesn't exist at /Users/sumitthakur/Library/Caches/ms-playwright/firefox-1555/firefox/Nightly.app/Contents/MacOS/firefox\n╔════════════════════════════════════════════════════════════╗\n║ Looks like Playwright was just installed or updated.       ║\n║ Please run the following command to download new browsers: ║\n║                                                            ║\n║     npx playwright install                                 ║\n║                                                            ║\n║ <3 Playwright Team                                         ║\n╚════════════════════════════════════════════════════════════╝"
+    },
+    "webkit": {
+      "status": "ERROR",
+      "message": "browserType.launch: Executable doesn't exist at /Users/sumitthakur/Library/Caches/ms-playwright/webkit-2370/pw_run.sh\n╔════════════════════════════════════════════════════════════╗\n║ Looks like Playwright was just installed or updated.       ║\n║ Please run the following command to download new browsers: ║\n║                                                            ║\n║     npx playwright install                                 ║\n║                                                            ║\n║ <3 Playwright Team                                         ║\n╚════════════════════════════════════════════════════════════╝"
+    }
+  },
+  "networkFailure": {
+    "enquiryAbortThrowsError": true,
+    "offlineFallbackNoFakeSuccess": true
+  },
+  "queryPlans": {
+    "publishedDestinations": [
+      {
+        "id": 4,
+        "parent": 0,
+        "notused": 61,
+        "detail": "SEARCH destinations USING INDEX idx_destinations_status_region (status=?)"
+      },
+      {
+        "id": 32,
+        "parent": 0,
+        "notused": 0,
+        "detail": "USE TEMP B-TREE FOR ORDER BY"
+      }
+    ],
+    "publishedPackagesByDest": [
+      {
+        "id": 3,
+        "parent": 0,
+        "notused": 61,
+        "detail": "SEARCH travel_packages USING INDEX idx_packages_status_dest (status=? AND destination_id=?)"
+      }
+    ],
+    "enquiriesByAssignee": [
+      {
+        "id": 3,
+        "parent": 0,
+        "notused": 60,
+        "detail": "SEARCH enquiries USING INDEX idx_enquiries_assigned (assigned_to_user_id=? AND status=?)"
+      }
+    ],
+    "tasksByAssigneeDue": [
+      {
+        "id": 3,
+        "parent": 0,
+        "notused": 53,
+        "detail": "SEARCH crm_tasks USING COVERING INDEX idx_tasks_assignee_status_due (assigned_to_user_id=? AND status=?)"
+      }
+    ],
+    "notificationsUnread": [
+      {
+        "id": 3,
+        "parent": 0,
+        "notused": 53,
+        "detail": "SEARCH notifications USING COVERING INDEX idx_notifications_user_read (user_id=? AND is_read=?)"
+      }
+    ],
+    "quotationByTokenHash": [
+      {
+        "id": 2,
+        "parent": 0,
+        "notused": 39,
+        "detail": "SEARCH quotations USING COVERING INDEX sqlite_autoindex_quotations_2 (access_token_hash=?)"
+      }
+    ],
+    "paymentsByOrder": [
+      {
+        "id": 2,
+        "parent": 0,
+        "notused": 39,
+        "detail": "SEARCH payments USING COVERING INDEX sqlite_autoindex_payments_2 (provider_order_id=?)"
+      }
+    ]
+  },
+  "staticImageCache": "public, max-age=2592000, stale-while-revalidate=604800",
+  "skipLinkFocus": {
+    "activeClass": "skip-link",
+    "activeText": "Skip to main content",
+    "topPx": -100
+  }
+}

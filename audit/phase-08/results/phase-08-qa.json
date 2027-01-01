@@ -1,0 +1,180 @@
+{
+  "summary": {
+    "corruptDraftRecoveryPass": true,
+    "packagePrefillPass": true,
+    "pastDateRejected": true,
+    "noPiiInLocalDraft": true,
+    "draftVersion": 2,
+    "plannerSubmissionPersisted": {
+      "package_id": "romantic-bali-escape",
+      "destinations": [
+        "Bali",
+        "Japan"
+      ]
+    },
+    "contactQuickSubmissionPersisted": true,
+    "draftClearedOnSuccess": true,
+    "viewportChecks": 22,
+    "overflows": 0,
+    "consoleErrors": 0,
+    "pageErrors": 0
+  },
+  "matrix": [
+    {
+      "width": 320,
+      "route": "/plan-your-trip",
+      "overflowX": false,
+      "scrollW": 320,
+      "innerW": 320
+    },
+    {
+      "width": 320,
+      "route": "/contact",
+      "overflowX": false,
+      "scrollW": 320,
+      "innerW": 320
+    },
+    {
+      "width": 360,
+      "route": "/plan-your-trip",
+      "overflowX": false,
+      "scrollW": 360,
+      "innerW": 360
+    },
+    {
+      "width": 360,
+      "route": "/contact",
+      "overflowX": false,
+      "scrollW": 360,
+      "innerW": 360
+    },
+    {
+      "width": 375,
+      "route": "/plan-your-trip",
+      "overflowX": false,
+      "scrollW": 375,
+      "innerW": 375
+    },
+    {
+      "width": 375,
+      "route": "/contact",
+      "overflowX": false,
+      "scrollW": 375,
+      "innerW": 375
+    },
+    {
+      "width": 390,
+      "route": "/plan-your-trip",
+      "overflowX": false,
+      "scrollW": 390,
+      "innerW": 390
+    },
+    {
+      "width": 390,
+      "route": "/contact",
+      "overflowX": false,
+      "scrollW": 390,
+      "innerW": 390
+    },
+    {
+      "width": 414,
+      "route": "/plan-your-trip",
+      "overflowX": false,
+      "scrollW": 414,
+      "innerW": 414
+    },
+    {
+      "width": 414,
+      "route": "/contact",
+      "overflowX": false,
+      "scrollW": 414,
+      "innerW": 414
+    },
+    {
+      "width": 768,
+      "route": "/plan-your-trip",
+      "overflowX": false,
+      "scrollW": 768,
+      "innerW": 768
+    },
+    {
+      "width": 768,
+      "route": "/contact",
+      "overflowX": false,
+      "scrollW": 768,
+      "innerW": 768
+    },
+    {
+      "width": 1024,
+      "route": "/plan-your-trip",
+      "overflowX": false,
+      "scrollW": 1024,
+      "innerW": 1024
+    },
+    {
+      "width": 1024,
+      "route": "/contact",
+      "overflowX": false,
+      "scrollW": 1024,
+      "innerW": 1024
+    },
+    {
+      "width": 1280,
+      "route": "/plan-your-trip",
+      "overflowX": false,
+      "scrollW": 1280,
+      "innerW": 1280
+    },
+    {
+      "width": 1280,
+      "route": "/contact",
+      "overflowX": false,
+      "scrollW": 1280,
+      "innerW": 1280
+    },
+    {
+      "width": 1440,
+      "route": "/plan-your-trip",
+      "overflowX": false,
+      "scrollW": 1440,
+      "innerW": 1440
+    },
+    {
+      "width": 1440,
+      "route": "/contact",
+      "overflowX": false,
+      "scrollW": 1440,
+      "innerW": 1440
+    },
+    {
+      "width": 1920,
+      "route": "/plan-your-trip",
+      "overflowX": false,
+      "scrollW": 1920,
+      "innerW": 1920
+    },
+    {
+      "width": 1920,
+      "route": "/contact",
+      "overflowX": false,
+      "scrollW": 1920,
+      "innerW": 1920
+    },
+    {
+      "width": 2560,
+      "route": "/plan-your-trip",
+      "overflowX": false,
+      "scrollW": 2560,
+      "innerW": 2560
+    },
+    {
+      "width": 2560,
+      "route": "/contact",
+      "overflowX": false,
+      "scrollW": 2560,
+      "innerW": 2560
+    }
+  ],
+  "consoleErrors": [],
+  "pageErrors": []
+}

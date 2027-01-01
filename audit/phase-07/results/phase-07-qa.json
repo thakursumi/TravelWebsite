@@ -1,0 +1,444 @@
+{
+  "summary": {
+    "totalPackagesVerified": 18,
+    "brokenImages": 0,
+    "lightboxPass": true,
+    "itineraryExpandCollapsePass": true,
+    "pdfDownloads": [
+      {
+        "slug": "romantic-bali-escape",
+        "filename": "aurelia-romantic-bali-escape-itinerary.pdf",
+        "bytes": 12136,
+        "pages": 2
+      },
+      {
+        "slug": "new-zealand-southern-light",
+        "filename": "aurelia-new-zealand-southern-light-itinerary.pdf",
+        "bytes": 14891,
+        "pages": 3
+      }
+    ],
+    "enquiryPersistenceVerified": {
+      "type": "package",
+      "destination": "Bali",
+      "package_id": "romantic-bali-escape"
+    },
+    "wishlistPass": true,
+    "viewportChecks": 22,
+    "overflows": 0,
+    "consoleErrors": 0,
+    "pageErrors": 0
+  },
+  "pkgResults": [
+    {
+      "slug": "romantic-bali-escape",
+      "h1": "Romantic Bali Escape",
+      "jsonLdCount": 3,
+      "ogImage": "http://127.0.0.1:3096/images/hero/bali-resort.jpg",
+      "twImage": "http://127.0.0.1:3096/images/hero/bali-resort.jpg",
+      "breadcrumb": true,
+      "dayCount": 6,
+      "routeStops": 4,
+      "faqCount": 4,
+      "relatedCount": 3,
+      "brokenImgs": [],
+      "planHref": "/plan-your-trip?destination=bali"
+    },
+    {
+      "slug": "swiss-alpine-discovery",
+      "h1": "Swiss Alpine Discovery",
+      "jsonLdCount": 3,
+      "ogImage": "http://127.0.0.1:3096/images/hero/swiss-alps.jpg",
+      "twImage": "http://127.0.0.1:3096/images/hero/swiss-alps.jpg",
+      "breadcrumb": true,
+      "dayCount": 8,
+      "routeStops": 4,
+      "faqCount": 4,
+      "relatedCount": 3,
+      "brokenImgs": [],
+      "planHref": "/plan-your-trip?destination=switzerland"
+    },
+    {
+      "slug": "japan-in-bloom",
+      "h1": "Japan in Bloom",
+      "jsonLdCount": 3,
+      "ogImage": "http://127.0.0.1:3096/images/destinations/kyoto.jpg",
+      "twImage": "http://127.0.0.1:3096/images/destinations/kyoto.jpg",
+      "breadcrumb": true,
+      "dayCount": 9,
+      "routeStops": 4,
+      "faqCount": 4,
+      "relatedCount": 3,
+      "brokenImgs": [],
+      "planHref": "/plan-your-trip?destination=japan"
+    },
+    {
+      "slug": "maldives-private-paradise",
+      "h1": "Maldives Private Paradise",
+      "jsonLdCount": 3,
+      "ogImage": "http://127.0.0.1:3096/images/hero/maldives-overwater.jpg",
+      "twImage": "http://127.0.0.1:3096/images/hero/maldives-overwater.jpg",
+      "breadcrumb": true,
+      "dayCount": 5,
+      "routeStops": 3,
+      "faqCount": 4,
+      "relatedCount": 3,
+      "brokenImgs": [],
+      "planHref": "/plan-your-trip?destination=maldives"
+    },
+    {
+      "slug": "royal-rajasthan-retreat",
+      "h1": "Royal Rajasthan Retreat",
+      "jsonLdCount": 3,
+      "ogImage": "http://127.0.0.1:3096/images/destinations/rajasthan.jpg",
+      "twImage": "http://127.0.0.1:3096/images/destinations/rajasthan.jpg",
+      "breadcrumb": true,
+      "dayCount": 8,
+      "routeStops": 3,
+      "faqCount": 4,
+      "relatedCount": 3,
+      "brokenImgs": [],
+      "planHref": "/plan-your-trip?destination=rajasthan"
+    },
+    {
+      "slug": "enchanting-kashmir",
+      "h1": "Enchanting Kashmir",
+      "jsonLdCount": 3,
+      "ogImage": "http://127.0.0.1:3096/images/destinations/kashmir.jpg",
+      "twImage": "http://127.0.0.1:3096/images/destinations/kashmir.jpg",
+      "breadcrumb": true,
+      "dayCount": 7,
+      "routeStops": 4,
+      "faqCount": 4,
+      "relatedCount": 3,
+      "brokenImgs": [],
+      "planHref": "/plan-your-trip?destination=kashmir"
+    },
+    {
+      "slug": "dubai-luxe-experience",
+      "h1": "Dubai Luxe Experience",
+      "jsonLdCount": 3,
+      "ogImage": "http://127.0.0.1:3096/images/destinations/dubai.jpg",
+      "twImage": "http://127.0.0.1:3096/images/destinations/dubai.jpg",
+      "breadcrumb": true,
+      "dayCount": 5,
+      "routeStops": 3,
+      "faqCount": 4,
+      "relatedCount": 3,
+      "brokenImgs": [],
+      "planHref": "/plan-your-trip?destination=dubai"
+    },
+    {
+      "slug": "kerala-slow-living",
+      "h1": "Kerala Slow Living",
+      "jsonLdCount": 3,
+      "ogImage": "http://127.0.0.1:3096/images/destinations/kerala.jpg",
+      "twImage": "http://127.0.0.1:3096/images/destinations/kerala.jpg",
+      "breadcrumb": true,
+      "dayCount": 7,
+      "routeStops": 4,
+      "faqCount": 4,
+      "relatedCount": 3,
+      "brokenImgs": [],
+      "planHref": "/plan-your-trip?destination=kerala"
+    },
+    {
+      "slug": "amalfi-by-the-sea",
+      "h1": "Amalfi by the Sea",
+      "jsonLdCount": 3,
+      "ogImage": "http://127.0.0.1:3096/images/hero/amalfi-coast.jpg",
+      "twImage": "http://127.0.0.1:3096/images/hero/amalfi-coast.jpg",
+      "breadcrumb": true,
+      "dayCount": 7,
+      "routeStops": 3,
+      "faqCount": 4,
+      "relatedCount": 3,
+      "brokenImgs": [],
+      "planHref": "/plan-your-trip?destination=italy"
+    },
+    {
+      "slug": "paris-at-your-pace",
+      "h1": "Paris at Your Pace",
+      "jsonLdCount": 3,
+      "ogImage": "http://127.0.0.1:3096/images/destinations/paris.jpg",
+      "twImage": "http://127.0.0.1:3096/images/destinations/paris.jpg",
+      "breadcrumb": true,
+      "dayCount": 5,
+      "routeStops": 3,
+      "faqCount": 4,
+      "relatedCount": 3,
+      "brokenImgs": [],
+      "planHref": "/plan-your-trip?destination=france"
+    },
+    {
+      "slug": "thailand-island-notes",
+      "h1": "Thailand Island Notes",
+      "jsonLdCount": 3,
+      "ogImage": "http://127.0.0.1:3096/images/destinations/thailand.jpg",
+      "twImage": "http://127.0.0.1:3096/images/destinations/thailand.jpg",
+      "breadcrumb": true,
+      "dayCount": 7,
+      "routeStops": 3,
+      "faqCount": 4,
+      "relatedCount": 3,
+      "brokenImgs": [],
+      "planHref": "/plan-your-trip?destination=thailand"
+    },
+    {
+      "slug": "vietnam-between-the-bays",
+      "h1": "Vietnam Between the Bays",
+      "jsonLdCount": 3,
+      "ogImage": "http://127.0.0.1:3096/images/destinations/vietnam.jpg",
+      "twImage": "http://127.0.0.1:3096/images/destinations/vietnam.jpg",
+      "breadcrumb": true,
+      "dayCount": 8,
+      "routeStops": 3,
+      "faqCount": 4,
+      "relatedCount": 3,
+      "brokenImgs": [],
+      "planHref": "/plan-your-trip?destination=vietnam"
+    },
+    {
+      "slug": "singapore-city-garden",
+      "h1": "Singapore, City & Garden",
+      "jsonLdCount": 3,
+      "ogImage": "http://127.0.0.1:3096/images/destinations/singapore.jpg",
+      "twImage": "http://127.0.0.1:3096/images/destinations/singapore.jpg",
+      "breadcrumb": true,
+      "dayCount": 4,
+      "routeStops": 2,
+      "faqCount": 4,
+      "relatedCount": 3,
+      "brokenImgs": [],
+      "planHref": "/plan-your-trip?destination=singapore"
+    },
+    {
+      "slug": "goa-slow-coast",
+      "h1": "Goa, Slow Coast",
+      "jsonLdCount": 3,
+      "ogImage": "http://127.0.0.1:3096/images/destinations/goa.jpg",
+      "twImage": "http://127.0.0.1:3096/images/destinations/goa.jpg",
+      "breadcrumb": true,
+      "dayCount": 5,
+      "routeStops": 2,
+      "faqCount": 4,
+      "relatedCount": 3,
+      "brokenImgs": [],
+      "planHref": "/plan-your-trip?destination=goa"
+    },
+    {
+      "slug": "ladakh-open-skies",
+      "h1": "Ladakh, Open Skies",
+      "jsonLdCount": 3,
+      "ogImage": "http://127.0.0.1:3096/images/destinations/ladakh.jpg",
+      "twImage": "http://127.0.0.1:3096/images/destinations/ladakh.jpg",
+      "breadcrumb": true,
+      "dayCount": 8,
+      "routeStops": 3,
+      "faqCount": 4,
+      "relatedCount": 3,
+      "brokenImgs": [],
+      "planHref": "/plan-your-trip?destination=ladakh"
+    },
+    {
+      "slug": "andaman-blue-hour",
+      "h1": "Andaman Blue Hour",
+      "jsonLdCount": 3,
+      "ogImage": "http://127.0.0.1:3096/images/destinations/andaman.jpg",
+      "twImage": "http://127.0.0.1:3096/images/destinations/andaman.jpg",
+      "breadcrumb": true,
+      "dayCount": 6,
+      "routeStops": 3,
+      "faqCount": 4,
+      "relatedCount": 3,
+      "brokenImgs": [],
+      "planHref": "/plan-your-trip?destination=andaman"
+    },
+    {
+      "slug": "santorini-white-and-blue",
+      "h1": "Santorini, White & Blue",
+      "jsonLdCount": 3,
+      "ogImage": "http://127.0.0.1:3096/images/destinations/santorini.jpg",
+      "twImage": "http://127.0.0.1:3096/images/destinations/santorini.jpg",
+      "breadcrumb": true,
+      "dayCount": 6,
+      "routeStops": 2,
+      "faqCount": 4,
+      "relatedCount": 3,
+      "brokenImgs": [],
+      "planHref": "/plan-your-trip?destination=santorini"
+    },
+    {
+      "slug": "new-zealand-southern-light",
+      "h1": "New Zealand, Southern Light",
+      "jsonLdCount": 3,
+      "ogImage": "http://127.0.0.1:3096/images/destinations/new-zealand.jpg",
+      "twImage": "http://127.0.0.1:3096/images/destinations/new-zealand.jpg",
+      "breadcrumb": true,
+      "dayCount": 10,
+      "routeStops": 5,
+      "faqCount": 4,
+      "relatedCount": 3,
+      "brokenImgs": [],
+      "planHref": "/plan-your-trip?destination=new-zealand"
+    }
+  ],
+  "matrix": [
+    {
+      "width": 320,
+      "slug": "romantic-bali-escape",
+      "overflowX": false,
+      "scrollW": 320,
+      "innerW": 320
+    },
+    {
+      "width": 320,
+      "slug": "new-zealand-southern-light",
+      "overflowX": false,
+      "scrollW": 320,
+      "innerW": 320
+    },
+    {
+      "width": 360,
+      "slug": "romantic-bali-escape",
+      "overflowX": false,
+      "scrollW": 360,
+      "innerW": 360
+    },
+    {
+      "width": 360,
+      "slug": "new-zealand-southern-light",
+      "overflowX": false,
+      "scrollW": 360,
+      "innerW": 360
+    },
+    {
+      "width": 375,
+      "slug": "romantic-bali-escape",
+      "overflowX": false,
+      "scrollW": 375,
+      "innerW": 375
+    },
+    {
+      "width": 375,
+      "slug": "new-zealand-southern-light",
+      "overflowX": false,
+      "scrollW": 375,
+      "innerW": 375
+    },
+    {
+      "width": 390,
+      "slug": "romantic-bali-escape",
+      "overflowX": false,
+      "scrollW": 390,
+      "innerW": 390
+    },
+    {
+      "width": 390,
+      "slug": "new-zealand-southern-light",
+      "overflowX": false,
+      "scrollW": 390,
+      "innerW": 390
+    },
+    {
+      "width": 414,
+      "slug": "romantic-bali-escape",
+      "overflowX": false,
+      "scrollW": 414,
+      "innerW": 414
+    },
+    {
+      "width": 414,
+      "slug": "new-zealand-southern-light",
+      "overflowX": false,
+      "scrollW": 414,
+      "innerW": 414
+    },
+    {
+      "width": 768,
+      "slug": "romantic-bali-escape",
+      "overflowX": false,
+      "scrollW": 768,
+      "innerW": 768
+    },
+    {
+      "width": 768,
+      "slug": "new-zealand-southern-light",
+      "overflowX": false,
+      "scrollW": 768,
+      "innerW": 768
+    },
+    {
+      "width": 1024,
+      "slug": "romantic-bali-escape",
+      "overflowX": false,
+      "scrollW": 1024,
+      "innerW": 1024
+    },
+    {
+      "width": 1024,
+      "slug": "new-zealand-southern-light",
+      "overflowX": false,
+      "scrollW": 1024,
+      "innerW": 1024
+    },
+    {
+      "width": 1280,
+      "slug": "romantic-bali-escape",
+      "overflowX": false,
+      "scrollW": 1280,
+      "innerW": 1280
+    },
+    {
+      "width": 1280,
+      "slug": "new-zealand-southern-light",
+      "overflowX": false,
+      "scrollW": 1280,
+      "innerW": 1280
+    },
+    {
+      "width": 1440,
+      "slug": "romantic-bali-escape",
+      "overflowX": false,
+      "scrollW": 1440,
+      "innerW": 1440
+    },
+    {
+      "width": 1440,
+      "slug": "new-zealand-southern-light",
+      "overflowX": false,
+      "scrollW": 1440,
+      "innerW": 1440
+    },
+    {
+      "width": 1920,
+      "slug": "romantic-bali-escape",
+      "overflowX": false,
+      "scrollW": 1920,
+      "innerW": 1920
+    },
+    {
+      "width": 1920,
+      "slug": "new-zealand-southern-light",
+      "overflowX": false,
+      "scrollW": 1920,
+      "innerW": 1920
+    },
+    {
+      "width": 2560,
+      "slug": "romantic-bali-escape",
+      "overflowX": false,
+      "scrollW": 2560,
+      "innerW": 2560
+    },
+    {
+      "width": 2560,
+      "slug": "new-zealand-southern-light",
+      "overflowX": false,
+      "scrollW": 2560,
+      "innerW": 2560
+    }
+  ],
+  "consoleErrors": [],
+  "pageErrors": []
+}

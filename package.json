@@ -3,6 +3,9 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
+  "engines": {
+    "node": ">=20.11.0"
+  },
   "scripts": {
     "dev": "concurrently -k \"npm:dev:api\" \"npm:dev:web\"",
     "dev:web": "vite --host 0.0.0.0",
@@ -14,7 +17,9 @@
     "lint": "eslint .",
     "test": "vitest run",
     "test:e2e": "node scripts/browser-smoke.mjs",
-    "check:assets": "tsx scripts/check-assets.ts"
+    "check:assets": "tsx scripts/check-assets.ts",
+    "db:seed": "tsx server/src/scripts/seed.ts",
+    "admin:create": "tsx server/src/scripts/create-admin.ts"
   },
   "dependencies": {
     "@hookform/resolvers": "^3.9.1",

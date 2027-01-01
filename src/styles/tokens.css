@@ -1,0 +1,138 @@
+/* ==========================================================================
+   Aurelia Journeys — Design System Tokens (Phase 03)
+   All light/dark text-on-surface pairs verified WCAG 2.2 AA (>= 4.5:1)
+   ========================================================================== */
+
+:root {
+  /* Brand Palette */
+  --color-primary: #10272b;          /* Deep ocean teal */
+  --color-primary-hover: #1a383d;    /* Forest teal */
+  --color-secondary: #1a383d;        /* Forest teal */
+  --color-accent: #c8a477;           /* Champagne gold (dark surfaces & button fills) */
+  --color-accent-hover: #d4b48c;
+  --color-accent-light: #ebd1ae;     /* High-contrast gold on dark overlays (10.59:1 on #10272b) */
+  --color-accent-ink: #6c5232;       /* Accessible bronze for light surfaces (6.57:1 on ivory) */
+  --color-accent-editorial: #7a5b36; /* Warm italic display accent (5.01:1 on cream) */
+  --color-mist: #d8e5e1;
+
+  /* Surfaces & Backgrounds */
+  --color-bg: #f7f3ec;               /* Warm ivory canvas */
+  --color-surface: #ede6da;          /* Soft cream alternating surface */
+  --color-surface-deep: #e6dfd2;     /* Subtle editorial tint */
+  --color-surface-elevated: #ffffff; /* Pure light cards, drawers & inputs */
+  --color-footer-bg: #0c1e21;        /* Midnight ocean footer */
+
+  /* Typography Colors */
+  --color-text-primary: #171e20;     /* 15.27:1 on ivory */
+  --color-text-secondary: #505b59;   /* 6.37:1 on ivory, 5.68:1 on cream */
+  --color-text-subtle: #5b6361;      /* 5.58:1 on ivory (placeholders & meta) */
+  --color-text-on-dark: #f7f3ec;     /* 14.09:1 on ocean */
+  --color-text-on-dark-muted: #d0d7d4; /* 11.73:1 on footer dark */
+  --color-text-on-accent: #10272b;   /* 6.70:1 on champagne gold */
+
+  /* Borders & Focus */
+  --color-border: #ddd5c8;
+  --color-border-strong: #b9ae9c;
+  --color-border-dark: rgba(247, 243, 236, 0.24);
+  --color-focus-ring: #b48449;
+
+  /* Status Colors (all >= 6:1 contrast on their respective soft surfaces) */
+  --color-success: #2b5b42;
+  --color-success-bg: #e3efe7;
+  --color-warning: #7a5116;
+  --color-warning-bg: #f7efe0;
+  --color-error: #8c2f27;
+  --color-error-bg: #f9e8e5;
+  --color-info: #1a4a57;
+  --color-info-bg: #e3eff2;
+  --color-disabled: #6e7573;
+
+  /* Curated Photographic Overlays */
+  --overlay-hero:
+    linear-gradient(180deg, rgba(10, 22, 25, 0.66) 0%, rgba(10, 22, 25, 0.22) 24%, transparent 42%),
+    linear-gradient(90deg, rgba(10, 22, 25, 0.80) 0%, rgba(10, 22, 25, 0.46) 50%, rgba(10, 22, 25, 0.08) 100%),
+    linear-gradient(0deg, rgba(10, 22, 25, 0.62) 0%, transparent 48%);
+  --overlay-card: linear-gradient(180deg, rgba(12, 22, 24, 0.12) 15%, rgba(12, 22, 24, 0.78) 100%);
+  --overlay-scrim: rgba(10, 20, 21, 0.64);
+
+  /* Typography Families */
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Manrope', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Responsive Typography Scale (strict >= 11px floor) */
+  --text-hero: clamp(2.75rem, 7.6vw, 7rem);
+  --text-page-title: clamp(2.75rem, 6.2vw, 6.25rem);
+  --text-section: clamp(2.35rem, 4.8vw, 4.5rem);
+  --text-subsection: clamp(1.75rem, 3vw, 2.75rem);
+  --text-card-title: clamp(1.4rem, 1.8vw, 1.85rem);
+  --text-lead: clamp(1.125rem, 1.6vw, 1.5rem);
+  --text-body: 0.9375rem;      /* 15px */
+  --text-body-sm: 0.875rem;    /* 14px */
+  --text-ui: 0.8125rem;        /* 13px */
+  --text-label: 0.75rem;       /* 12px */
+  --text-eyebrow: 0.6875rem;   /* 11px tracked uppercase floor */
+
+  /* Spacing Scale (8px editorial rhythm) */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+  --space-section: clamp(4rem, 7.5vw, 6.75rem);
+
+  /* Layout Containers & Gutters */
+  --container-wide: 1440px;
+  --container-editorial: 1280px;
+  --container-reading: 760px;
+  --gutter: clamp(1.25rem, 5.6vw, 5.5rem);
+
+  /* Radii (editorial sharpness with controlled softness on controls/chips) */
+  --radius-sharp: 0px;
+  --radius-editorial: 2px;
+  --radius-control: 3px;
+  --radius-pill: 999px;
+
+  /* Elevation */
+  --shadow-subtle: 0 4px 18px rgba(16, 39, 43, 0.05);
+  --shadow-card-hover: 0 18px 42px rgba(16, 39, 43, 0.12);
+  --shadow-floating: 0 22px 52px rgba(7, 17, 18, 0.24);
+  --shadow-toast: 0 12px 32px rgba(10, 22, 25, 0.28);
+
+  /* Aspect Ratios */
+  --ratio-hero: 16 / 9;
+  --ratio-card-landscape: 3 / 2;
+  --ratio-card-editorial: 4 / 3;
+  --ratio-card-portrait: 4 / 5;
+
+  /* Motion Tokens */
+  --ease-editorial: cubic-bezier(0.22, 0.8, 0.24, 1);
+  --duration-fast: 180ms;
+  --duration-base: 280ms;
+  --duration-slow: 520ms;
+
+  /* Z-Index Scale */
+  --z-sticky: 20;
+  --z-header: 80;
+  --z-mobile-nav: 110;
+  --z-overlay: 120;
+  --z-drawer: 130;
+  --z-lightbox: 150;
+  --z-toast: 170;
+
+  /* Legacy alias mappings so existing rules inherit refined tokens seamlessly */
+  --ocean: var(--color-primary);
+  --ivory: var(--color-bg);
+  --gold: var(--color-accent);
+  --ink: var(--color-text-primary);
+  --muted: var(--color-text-secondary);
+  --line: var(--color-border);
+  --serif: var(--font-display);
+  --sans: var(--font-sans);
+}

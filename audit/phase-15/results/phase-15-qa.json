@@ -1,0 +1,1095 @@
+{
+  "timestamp": "2027-01-01T09:07:17.473Z",
+  "checks": [
+    {
+      "group": "headers",
+      "name": "GET / HTTP 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "group": "headers",
+      "name": "CSP includes Razorpay",
+      "pass": true,
+      "detail": "default-src 'self';base-uri 'self';font-src 'self' https://fonts.gstatic.com;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self' https://checkout.razorpay.com;script-src-attr 'none';style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;upgrade-insecure-requests;connect-src 'self' https://api.razorpay.com http://localhost:5174;frame-src 'self' https://api.razorpay.com https://checkout.razorpay.com"
+    },
+    {
+      "group": "headers",
+      "name": "X-Content-Type-Options nosniff",
+      "pass": true,
+      "detail": "nosniff"
+    },
+    {
+      "group": "headers",
+      "name": "X-Frame-Options SAMEORIGIN",
+      "pass": true,
+      "detail": "SAMEORIGIN"
+    },
+    {
+      "group": "headers",
+      "name": "Referrer-Policy set",
+      "pass": true,
+      "detail": "strict-origin-when-cross-origin"
+    },
+    {
+      "group": "headers",
+      "name": "Permissions-Policy set",
+      "pass": true,
+      "detail": "camera=(), microphone=(), geolocation=()"
+    },
+    {
+      "group": "headers",
+      "name": "Static index.html has og:image",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "headers",
+      "name": "Static index.html has WebSite+Org JSON-LD",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "seo",
+      "name": "robots.txt 200 & disallows private paths",
+      "pass": true,
+      "detail": "User-agent: *\nAllow: /\nDisallow: /admin\nDisallow: /q/\nDisallow: /api/\nSitemap: https://travel-website-roan-seven.vercel.app/sitemap.xml"
+    },
+    {
+      "group": "seo",
+      "name": "sitemap.xml valid 51 URLs & excludes private paths",
+      "pass": true,
+      "detail": "count=51"
+    },
+    {
+      "group": "headers",
+      "name": "/admin has X-Robots-Tag noindex & no-store",
+      "pass": true,
+      "detail": "noindex, nofollow | no-store"
+    },
+    {
+      "group": "headers",
+      "name": "/q/:token has X-Robots-Tag noindex & no-store",
+      "pass": true,
+      "detail": "noindex, nofollow | no-store"
+    },
+    {
+      "group": "headers",
+      "name": "/api/health has X-Robots-Tag noindex",
+      "pass": true,
+      "detail": "noindex, nofollow"
+    },
+    {
+      "group": "headers",
+      "name": "/api/docs.json hidden in prod (404)",
+      "pass": true,
+      "detail": "404"
+    },
+    {
+      "group": "headers",
+      "name": "Rogue CORS OPTIONS rejected 403",
+      "pass": true,
+      "detail": "403"
+    },
+    {
+      "group": "auth",
+      "name": "Missing cookie returns 401",
+      "pass": true,
+      "detail": "401"
+    },
+    {
+      "group": "auth",
+      "name": "Invalid Bearer returns 401",
+      "pass": true,
+      "detail": "401"
+    },
+    {
+      "group": "auth",
+      "name": "Bad password returns 401",
+      "pass": true,
+      "detail": "401"
+    },
+    {
+      "group": "auth",
+      "name": "Cross-origin mutating auth request rejected 403",
+      "pass": true,
+      "detail": "403"
+    },
+    {
+      "group": "auth",
+      "name": "Valid login returns 200 with HttpOnly; SameSite=Lax; Secure",
+      "pass": true,
+      "detail": "aurelia_session=[REDACTED]; HttpOnly; SameSite=Lax; Path=/; Max-Age=43200; Secure"
+    },
+    {
+      "group": "auth",
+      "name": "CSRF rogue Origin on admin PATCH rejected 403",
+      "pass": true,
+      "detail": "403"
+    },
+    {
+      "group": "auth",
+      "name": "Create staff role admin",
+      "pass": true,
+      "detail": "201 "
+    },
+    {
+      "group": "auth",
+      "name": "Create staff role travel_consultant",
+      "pass": true,
+      "detail": "201 "
+    },
+    {
+      "group": "auth",
+      "name": "Create staff role content_manager",
+      "pass": true,
+      "detail": "201 "
+    },
+    {
+      "group": "auth",
+      "name": "Create staff role support_staff",
+      "pass": true,
+      "detail": "201 "
+    },
+    {
+      "group": "auth",
+      "name": "Create staff role analyst",
+      "pass": true,
+      "detail": "201 "
+    },
+    {
+      "group": "auth",
+      "name": "Logout revokes session immediately",
+      "pass": true,
+      "detail": "200/401"
+    },
+    {
+      "group": "auth",
+      "name": "Final active super_admin disable blocked 409",
+      "pass": true,
+      "detail": "409"
+    },
+    {
+      "group": "rbac",
+      "name": "6-role RBAC matrix (90/90)",
+      "pass": true,
+      "detail": "90/90"
+    },
+    {
+      "group": "security",
+      "name": "Media path traversal rejected 400",
+      "pass": true,
+      "detail": "400"
+    },
+    {
+      "group": "security",
+      "name": "Media HTML extension rejected 400",
+      "pass": true,
+      "detail": "400"
+    },
+    {
+      "group": "security",
+      "name": "javascript: image URL rejected 400",
+      "pass": true,
+      "detail": "400"
+    },
+    {
+      "group": "security",
+      "name": "javascript: social URL rejected 400",
+      "pass": true,
+      "detail": "400"
+    },
+    {
+      "group": "security",
+      "name": "Oversized setting (>10KB) rejected 400",
+      "pass": true,
+      "detail": "400"
+    },
+    {
+      "group": "security",
+      "name": "Oversized JSON (>64KB) rejected 413",
+      "pass": true,
+      "detail": "413"
+    },
+    {
+      "group": "security",
+      "name": "Malformed JSON rejected 400",
+      "pass": true,
+      "detail": "400"
+    },
+    {
+      "group": "security",
+      "name": "Honeypot spam rejected 400",
+      "pass": true,
+      "detail": "400"
+    },
+    {
+      "group": "security",
+      "name": "Non-existent task assignee rejected 400",
+      "pass": true,
+      "detail": "400"
+    },
+    {
+      "group": "security",
+      "name": "Invalid webhook signatures rejected 401",
+      "pass": true,
+      "detail": "401/401/401/401"
+    },
+    {
+      "group": "auth",
+      "name": "Disabling staff revokes session & blocks login",
+      "pass": true,
+      "detail": "200/200/401/401"
+    },
+    {
+      "group": "workflowA",
+      "name": "Planner submission persisted & idempotent",
+      "pass": true,
+      "detail": "AJ-270101-FBE70185 === AJ-270101-FBE70185"
+    },
+    {
+      "group": "workflowA",
+      "name": "CRM displays lead, customer, auto-assignee & activity",
+      "pass": true,
+      "detail": "assigned=1 acts=2"
+    },
+    {
+      "group": "recovery",
+      "name": "Invalid package slug returns 404",
+      "pass": true,
+      "detail": "404"
+    },
+    {
+      "group": "workflowB",
+      "name": "Server-side quotation pricing exact (180,000 INR)",
+      "pass": true,
+      "detail": "totalMinor=18000000"
+    },
+    {
+      "group": "workflowB",
+      "name": "Quotation PDF generated (%PDF-1.4)",
+      "pass": true,
+      "detail": "application/pdf"
+    },
+    {
+      "group": "workflowB",
+      "name": "Publish v1 returns one-time portal token",
+      "pass": true,
+      "detail": "len=43"
+    },
+    {
+      "group": "workflowB",
+      "name": "Revise revokes old portal token (410 Gone)",
+      "pass": true,
+      "detail": "200/410"
+    },
+    {
+      "group": "workflowB",
+      "name": "Portal GET marks viewed & hides keySecret",
+      "pass": true,
+      "detail": "viewed"
+    },
+    {
+      "group": "workflowB",
+      "name": "Acceptance creates booking awaiting_payment",
+      "pass": true,
+      "detail": "BK-270101-275CDE"
+    },
+    {
+      "group": "security",
+      "name": "Accepted quotation cannot be revised or declined (409)",
+      "pass": true,
+      "detail": "409/409"
+    },
+    {
+      "group": "workflowC",
+      "name": "Server derives order amount (ignores spoofed 100)",
+      "pass": true,
+      "detail": "amountMinor=17500000"
+    },
+    {
+      "group": "workflowC",
+      "name": "Tampered payment signature rejected 401",
+      "pass": true,
+      "detail": "401"
+    },
+    {
+      "group": "security",
+      "name": "Cross-booking payment order verification blocked 403",
+      "pass": true,
+      "detail": "403"
+    },
+    {
+      "group": "workflowC",
+      "name": "Payment verified, idempotent, supplier not auto-confirmed",
+      "pass": true,
+      "detail": "paid/supplier_confirmation_pending"
+    },
+    {
+      "group": "workflowC",
+      "name": "Payment receipt PDF generated",
+      "pass": true,
+      "detail": "application/pdf"
+    },
+    {
+      "group": "workflowC",
+      "name": "Refund RBAC (403), limit (409) & valid partial (201)",
+      "pass": true,
+      "detail": "403/409/201"
+    },
+    {
+      "group": "security",
+      "name": "Cancelled booking blocks reopen, offline pay & order (409)",
+      "pass": true,
+      "detail": "409/409/409"
+    },
+    {
+      "group": "workflowD",
+      "name": "CMS draft private (404) -> publish (200) -> archive (404)",
+      "pass": true,
+      "detail": "201/404/200/404"
+    },
+    {
+      "group": "workflowE",
+      "name": "Valid Meta webhook processed once & STOP recorded",
+      "pass": true,
+      "detail": "{\"received\":true,\"processed\":1,\"duplicates\":0} / {\"received\":true,\"processed\":0,\"duplicates\":1}"
+    },
+    {
+      "group": "workflowE",
+      "name": "Valid Razorpay webhook deduplicated",
+      "pass": true,
+      "detail": "{\"received\":true} / {\"received\":true,\"duplicate\":true}"
+    },
+    {
+      "group": "database",
+      "name": "SQLite integrity_check ok & 0 FK violations",
+      "pass": true,
+      "detail": "[{\"integrity_check\":\"ok\"}]"
+    },
+    {
+      "group": "database",
+      "name": "WhatsApp STOP opt-out persisted in customers table",
+      "pass": true,
+      "detail": "{\"whatsapp_opt_in\":0,\"whatsapp_opt_out_at\":\"2027-01-01T09:07:20.152Z\"}"
+    },
+    {
+      "group": "seo",
+      "name": "All 51 sitemap routes rendered & SEO-valid (51/51)",
+      "pass": true,
+      "detail": "0 failures"
+    },
+    {
+      "group": "seo",
+      "name": "Private & 404 routes emit meta robots noindex",
+      "pass": true,
+      "detail": "[{\"path\":\"/admin\",\"robots\":\"noindex, nofollow\",\"ok\":true},{\"path\":\"/q/invalid-token-placeholder\",\"robots\":\"noindex, nofollow\",\"ok\":true},{\"path\":\"/does-not-exist-404\",\"robots\":\"noindex, nofollow\",\"ok\":true}]"
+    },
+    {
+      "group": "responsive",
+      "name": "11 viewports × 6 routes zero horizontal overflow",
+      "pass": true,
+      "detail": "0 overflows"
+    },
+    {
+      "group": "auth",
+      "name": "Login rate limiter triggers 429 on brute force",
+      "pass": true,
+      "detail": "got429=true"
+    }
+  ],
+  "rbacMatrix": [
+    {
+      "endpoint": "GET /staff",
+      "super_admin": "200",
+      "admin": "403",
+      "travel_consultant": "403",
+      "content_manager": "403",
+      "support_staff": "403",
+      "analyst": "403"
+    },
+    {
+      "endpoint": "GET /settings",
+      "super_admin": "200",
+      "admin": "200",
+      "travel_consultant": "403",
+      "content_manager": "403",
+      "support_staff": "403",
+      "analyst": "403"
+    },
+    {
+      "endpoint": "GET /audit-logs",
+      "super_admin": "200",
+      "admin": "200",
+      "travel_consultant": "403",
+      "content_manager": "403",
+      "support_staff": "403",
+      "analyst": "200"
+    },
+    {
+      "endpoint": "GET /revenue/analytics",
+      "super_admin": "200",
+      "admin": "200",
+      "travel_consultant": "403",
+      "content_manager": "403",
+      "support_staff": "403",
+      "analyst": "200"
+    },
+    {
+      "endpoint": "GET /customers",
+      "super_admin": "200",
+      "admin": "200",
+      "travel_consultant": "200",
+      "content_manager": "403",
+      "support_staff": "200",
+      "analyst": "403"
+    },
+    {
+      "endpoint": "GET /enquiries",
+      "super_admin": "200",
+      "admin": "200",
+      "travel_consultant": "200",
+      "content_manager": "403",
+      "support_staff": "200",
+      "analyst": "200"
+    },
+    {
+      "endpoint": "GET /quotations",
+      "super_admin": "200",
+      "admin": "200",
+      "travel_consultant": "200",
+      "content_manager": "403",
+      "support_staff": "403",
+      "analyst": "403"
+    },
+    {
+      "endpoint": "GET /bookings",
+      "super_admin": "200",
+      "admin": "200",
+      "travel_consultant": "200",
+      "content_manager": "403",
+      "support_staff": "200",
+      "analyst": "403"
+    },
+    {
+      "endpoint": "GET /payments",
+      "super_admin": "200",
+      "admin": "200",
+      "travel_consultant": "200",
+      "content_manager": "403",
+      "support_staff": "403",
+      "analyst": "403"
+    },
+    {
+      "endpoint": "GET /refunds",
+      "super_admin": "200",
+      "admin": "200",
+      "travel_consultant": "403",
+      "content_manager": "403",
+      "support_staff": "403",
+      "analyst": "403"
+    },
+    {
+      "endpoint": "GET /automations",
+      "super_admin": "200",
+      "admin": "200",
+      "travel_consultant": "403",
+      "content_manager": "403",
+      "support_staff": "403",
+      "analyst": "403"
+    },
+    {
+      "endpoint": "GET /destinations",
+      "super_admin": "200",
+      "admin": "200",
+      "travel_consultant": "200",
+      "content_manager": "200",
+      "support_staff": "200",
+      "analyst": "200"
+    },
+    {
+      "endpoint": "GET /media",
+      "super_admin": "200",
+      "admin": "200",
+      "travel_consultant": "403",
+      "content_manager": "200",
+      "support_staff": "403",
+      "analyst": "403"
+    },
+    {
+      "endpoint": "GET /newsletter",
+      "super_admin": "200",
+      "admin": "200",
+      "travel_consultant": "403",
+      "content_manager": "403",
+      "support_staff": "403",
+      "analyst": "200"
+    },
+    {
+      "endpoint": "POST /media (SVG denied all)",
+      "super_admin": "400",
+      "admin": "400",
+      "travel_consultant": "403",
+      "content_manager": "400",
+      "support_staff": "403",
+      "analyst": "403"
+    }
+  ],
+  "sitemapAudit": {
+    "total": 51,
+    "passed": 51,
+    "failures": [],
+    "sampleTitles": [
+      {
+        "path": "/",
+        "title": "Beyond destinations. Into extraordinary. | Aurelia Journeys",
+        "h1Count": 1,
+        "ldCount": 2
+      },
+      {
+        "path": "/destinations",
+        "title": "Explore destinations | Aurelia Journeys",
+        "h1Count": 1,
+        "ldCount": 3
+      },
+      {
+        "path": "/packages",
+        "title": "Curated journeys | Aurelia Journeys",
+        "h1Count": 1,
+        "ldCount": 3
+      },
+      {
+        "path": "/experiences",
+        "title": "Travel experiences | Aurelia Journeys",
+        "h1Count": 1,
+        "ldCount": 2
+      },
+      {
+        "path": "/plan-your-trip",
+        "title": "Design your journey | Aurelia Journeys",
+        "h1Count": 1,
+        "ldCount": 2
+      },
+      {
+        "path": "/about",
+        "title": "Our story | Aurelia Journeys",
+        "h1Count": 1,
+        "ldCount": 2
+      },
+      {
+        "path": "/journal",
+        "title": "Travel journal | Aurelia Journeys",
+        "h1Count": 1,
+        "ldCount": 2
+      },
+      {
+        "path": "/contact",
+        "title": "Contact and enquiries | Aurelia Journeys",
+        "h1Count": 1,
+        "ldCount": 3
+      },
+      {
+        "path": "/privacy",
+        "title": "Privacy note | Aurelia Journeys",
+        "h1Count": 1,
+        "ldCount": 2
+      },
+      {
+        "path": "/destinations/bali",
+        "title": "Bali journeys | Aurelia Journeys",
+        "h1Count": 1,
+        "ldCount": 5
+      },
+      {
+        "path": "/destinations/santorini",
+        "title": "Santorini journeys | Aurelia Journeys",
+        "h1Count": 1,
+        "ldCount": 5
+      },
+      {
+        "path": "/packages/romantic-bali-escape",
+        "title": "Romantic Bali Escape | Aurelia Journeys",
+        "h1Count": 1,
+        "ldCount": 5
+      },
+      {
+        "path": "/journal/slow-travel-bali",
+        "title": "The Art of Slow Travel in Bali | Aurelia Journeys",
+        "h1Count": 1,
+        "ldCount": 4
+      }
+    ]
+  },
+  "noindexChecks": [
+    {
+      "path": "/admin",
+      "robots": "noindex, nofollow",
+      "ok": true
+    },
+    {
+      "path": "/q/invalid-token-placeholder",
+      "robots": "noindex, nofollow",
+      "ok": true
+    },
+    {
+      "path": "/does-not-exist-404",
+      "robots": "noindex, nofollow",
+      "ok": true
+    }
+  ],
+  "responsive": [
+    {
+      "width": 320,
+      "height": 740,
+      "route": "/",
+      "overflow": 0
+    },
+    {
+      "width": 320,
+      "height": 740,
+      "route": "/destinations",
+      "overflow": 0
+    },
+    {
+      "width": 320,
+      "height": 740,
+      "route": "/packages",
+      "overflow": 0
+    },
+    {
+      "width": 320,
+      "height": 740,
+      "route": "/packages/romantic-bali-escape",
+      "overflow": 0
+    },
+    {
+      "width": 320,
+      "height": 740,
+      "route": "/plan-your-trip",
+      "overflow": 0
+    },
+    {
+      "width": 320,
+      "height": 740,
+      "route": "/admin",
+      "overflow": 0
+    },
+    {
+      "width": 360,
+      "height": 780,
+      "route": "/",
+      "overflow": 0
+    },
+    {
+      "width": 360,
+      "height": 780,
+      "route": "/destinations",
+      "overflow": 0
+    },
+    {
+      "width": 360,
+      "height": 780,
+      "route": "/packages",
+      "overflow": 0
+    },
+    {
+      "width": 360,
+      "height": 780,
+      "route": "/packages/romantic-bali-escape",
+      "overflow": 0
+    },
+    {
+      "width": 360,
+      "height": 780,
+      "route": "/plan-your-trip",
+      "overflow": 0
+    },
+    {
+      "width": 360,
+      "height": 780,
+      "route": "/admin",
+      "overflow": 0
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "route": "/",
+      "overflow": 0
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "route": "/destinations",
+      "overflow": 0
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "route": "/packages",
+      "overflow": 0
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "route": "/packages/romantic-bali-escape",
+      "overflow": 0
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "route": "/plan-your-trip",
+      "overflow": 0
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "route": "/admin",
+      "overflow": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "route": "/",
+      "overflow": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "route": "/destinations",
+      "overflow": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "route": "/packages",
+      "overflow": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "route": "/packages/romantic-bali-escape",
+      "overflow": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "route": "/plan-your-trip",
+      "overflow": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "route": "/admin",
+      "overflow": 0
+    },
+    {
+      "width": 414,
+      "height": 896,
+      "route": "/",
+      "overflow": 0
+    },
+    {
+      "width": 414,
+      "height": 896,
+      "route": "/destinations",
+      "overflow": 0
+    },
+    {
+      "width": 414,
+      "height": 896,
+      "route": "/packages",
+      "overflow": 0
+    },
+    {
+      "width": 414,
+      "height": 896,
+      "route": "/packages/romantic-bali-escape",
+      "overflow": 0
+    },
+    {
+      "width": 414,
+      "height": 896,
+      "route": "/plan-your-trip",
+      "overflow": 0
+    },
+    {
+      "width": 414,
+      "height": 896,
+      "route": "/admin",
+      "overflow": 0
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "route": "/",
+      "overflow": 0
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "route": "/destinations",
+      "overflow": 0
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "route": "/packages",
+      "overflow": 0
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "route": "/packages/romantic-bali-escape",
+      "overflow": 0
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "route": "/plan-your-trip",
+      "overflow": 0
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "route": "/admin",
+      "overflow": 0
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "route": "/",
+      "overflow": 0
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "route": "/destinations",
+      "overflow": 0
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "route": "/packages",
+      "overflow": 0
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "route": "/packages/romantic-bali-escape",
+      "overflow": 0
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "route": "/plan-your-trip",
+      "overflow": 0
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "route": "/admin",
+      "overflow": 0
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "route": "/",
+      "overflow": 0
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "route": "/destinations",
+      "overflow": 0
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "route": "/packages",
+      "overflow": 0
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "route": "/packages/romantic-bali-escape",
+      "overflow": 0
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "route": "/plan-your-trip",
+      "overflow": 0
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "route": "/admin",
+      "overflow": 0
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "/",
+      "overflow": 0
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "/destinations",
+      "overflow": 0
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "/packages",
+      "overflow": 0
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "/packages/romantic-bali-escape",
+      "overflow": 0
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "/plan-your-trip",
+      "overflow": 0
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "/admin",
+      "overflow": 0
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "route": "/",
+      "overflow": 0
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "route": "/destinations",
+      "overflow": 0
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "route": "/packages",
+      "overflow": 0
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "route": "/packages/romantic-bali-escape",
+      "overflow": 0
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "route": "/plan-your-trip",
+      "overflow": 0
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "route": "/admin",
+      "overflow": 0
+    },
+    {
+      "width": 2560,
+      "height": 1440,
+      "route": "/",
+      "overflow": 0
+    },
+    {
+      "width": 2560,
+      "height": 1440,
+      "route": "/destinations",
+      "overflow": 0
+    },
+    {
+      "width": 2560,
+      "height": 1440,
+      "route": "/packages",
+      "overflow": 0
+    },
+    {
+      "width": 2560,
+      "height": 1440,
+      "route": "/packages/romantic-bali-escape",
+      "overflow": 0
+    },
+    {
+      "width": 2560,
+      "height": 1440,
+      "route": "/plan-your-trip",
+      "overflow": 0
+    },
+    {
+      "width": 2560,
+      "height": 1440,
+      "route": "/admin",
+      "overflow": 0
+    }
+  ],
+  "perf": {
+    "/": {
+      "ttfbMs": 0,
+      "fcpMs": 72,
+      "lcpMs": 72,
+      "cls": 0,
+      "domReadyMs": 7
+    },
+    "/packages": {
+      "ttfbMs": 1,
+      "fcpMs": 52,
+      "lcpMs": 88,
+      "cls": 0,
+      "domReadyMs": 24
+    }
+  },
+  "dbIntegrity": {
+    "integrity": [
+      {
+        "integrity_check": "ok"
+      }
+    ],
+    "fkViolationsCount": 0,
+    "tableCount": 27,
+    "indexCount": 34,
+    "tableCounts": {
+      "assignment_rules": 1,
+      "audit_logs": 27,
+      "automation_workflows": 6,
+      "background_jobs": 1,
+      "bookings": 2,
+      "business_settings": 6,
+      "crm_tasks": 2,
+      "customers": 1,
+      "destinations": 19,
+      "enquiries": 1,
+      "itinerary_requests": 1,
+      "journal_articles": 6,
+      "lead_activities": 8,
+      "media_assets": 44,
+      "messages": 1,
+      "newsletter_subscriptions": 0,
+      "notifications": 9,
+      "payment_schedules": 3,
+      "payments": 1,
+      "quotation_versions": 3,
+      "quotations": 2,
+      "refunds": 1,
+      "sessions": 7,
+      "staff_users": 6,
+      "travel_categories": 8,
+      "travel_packages": 18,
+      "webhook_events": 2
+    },
+    "stopOptOutPersisted": true
+  },
+  "errors": []
+}

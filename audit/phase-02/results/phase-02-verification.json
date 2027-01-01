@@ -1,0 +1,693 @@
+{
+  "summary": {
+    "vercelChecks": {
+      "rewritesPass": true,
+      "exclusionsPass": true,
+      "trailingSlash": false,
+      "headersCount": 3
+    },
+    "apiResults": [
+      {
+        "name": "GET /api/health returns DB connected + CSP + Permissions-Policy + X-Request-Id",
+        "status": "PASS",
+        "detail": {
+          "status": 200,
+          "body": {
+            "status": "ok",
+            "service": "aurelia-enquiries",
+            "database": "connected"
+          },
+          "csp": true,
+          "permissionsPolicy": true,
+          "referrerPolicy": "strict-origin-when-cross-origin"
+        }
+      },
+      {
+        "name": "POST /api/enquiries rejects malformed JSON with 400",
+        "status": "PASS",
+        "detail": {
+          "status": 400,
+          "body": {
+            "error": "Invalid JSON request body."
+          }
+        }
+      },
+      {
+        "name": "POST /api/enquiries rejects oversized payload >32KB with 413",
+        "status": "PASS",
+        "detail": {
+          "status": 413,
+          "body": {
+            "error": "Request payload is too large. Please shorten your message."
+          }
+        }
+      },
+      {
+        "name": "POST /api/enquiries rejects past travelDate (2020-01) with 400",
+        "status": "PASS",
+        "detail": {
+          "status": 400,
+          "body": {
+            "error": "Please review the highlighted details.",
+            "fields": {
+              "travelDate": [
+                "Please choose the current month or a future travel month."
+              ]
+            }
+          }
+        }
+      },
+      {
+        "name": "POST /api/enquiries rejects dash-only phone with 400",
+        "status": "PASS",
+        "detail": {
+          "status": 400,
+          "body": {
+            "error": "Please review the highlighted details.",
+            "fields": {
+              "phone": [
+                "Please enter a valid international phone number (7–15 digits)."
+              ]
+            }
+          }
+        }
+      },
+      {
+        "name": "POST /api/enquiries honeypot returns generic 400 without leaking website field",
+        "status": "PASS",
+        "detail": {
+          "status": 400,
+          "body": {
+            "error": "Unable to submit this request."
+          }
+        }
+      },
+      {
+        "name": "POST /api/enquiries valid future submission returns 201 w/ CSPRNG ref & no DB id",
+        "status": "PASS",
+        "detail": {
+          "status": 201,
+          "body": {
+            "received": true,
+            "referenceNumber": "AJ-270101-8AA3A94A"
+          }
+        }
+      },
+      {
+        "name": "POST /api/itinerary-requests accepts ALL 18 destinations (201)",
+        "status": "PASS",
+        "detail": {
+          "status": 201,
+          "body": {
+            "received": true,
+            "referenceNumber": "AJ-270101-C822321E"
+          }
+        }
+      }
+    ],
+    "homeChecks": {
+      "subColor": "rgb(244, 239, 230)",
+      "duplicateLabels": [],
+      "baliVal": "bali",
+      "stackFillsRight": true,
+      "worldCap": "PLACES THAT STAY WITH YOU18 DESTINATIONS · ENDLESS WAYS TO SEE THEM",
+      "genericSocials": 0,
+      "footerPrivacyIsRouter": true
+    },
+    "baliPkgState": {
+      "url": "http://127.0.0.1:3097/packages?destination=bali",
+      "selectVal": "bali",
+      "countText": "1 thoughtfully planned journey"
+    },
+    "santoriniFixed": {
+      "title": "Santorini, White & Blue",
+      "place": "GREECE · 5 NIGHTS / 6 DAYS"
+    },
+    "plannerVerified": {
+      "totalDestChoices": 18,
+      "minAttr": "2027-01",
+      "successRef": "AJ-270101-EA227B03",
+      "reviewRowsAllEditable": true
+    },
+    "responsive": {
+      "totalChecks": 55,
+      "overflows": 0,
+      "heroOverlaps": 0,
+      "ctaClips": 0
+    },
+    "consoleErrors": 0,
+    "pageErrors": 0
+  },
+  "matrix": [
+    {
+      "width": 320,
+      "height": 812,
+      "route": "/",
+      "overflowX": false,
+      "scrollW": 320,
+      "innerW": 320,
+      "heroOverlap": false,
+      "ctaClipped": false
+    },
+    {
+      "width": 320,
+      "height": 812,
+      "route": "/destinations",
+      "overflowX": false,
+      "scrollW": 320,
+      "innerW": 320,
+      "heroOverlap": false,
+      "ctaClipped": false
+    },
+    {
+      "width": 320,
+      "height": 812,
+      "route": "/packages",
+      "overflowX": false,
+      "scrollW": 320,
+      "innerW": 320,
+      "heroOverlap": false,
+      "ctaClipped": false
+    },
+    {
+      "width": 320,
+      "height": 812,
+      "route": "/packages/romantic-bali-escape",
+      "overflowX": false,
+      "scrollW": 320,
+      "innerW": 320,
+      "heroOverlap": false,
+      "ctaClipped": false
+    },
+    {
+      "width": 320,
+      "height": 812,
+      "route": "/plan-your-trip",
+      "overflowX": false,
+      "scrollW": 320,
+      "innerW": 320,
+      "heroOverlap": false,
+      "ctaClipped": false
+    },
+    {
+      "width": 360,
+      "height": 812,
+      "route": "/",
+      "overflowX": false,
+      "scrollW": 360,
+      "innerW": 360,
+      "heroOverlap": false,
+      "ctaClipped": false
+    },
+    {
+      "width": 360,
+      "height": 812,
+      "route": "/destinations",
+      "overflowX": false,
+      "scrollW": 360,
+      "innerW": 360,
+      "heroOverlap": false,
+      "ctaClipped": false
+    },
+    {
+      "width": 360,
+      "height": 812,
+      "route": "/packages",
+      "overflowX": false,
+      "scrollW": 360,
+      "innerW": 360,
+      "heroOverlap": false,
+      "ctaClipped": false
+    },
+    {
+      "width": 360,
+      "height": 812,
+      "route": "/packages/romantic-bali-escape",
+      "overflowX": false,
+      "scrollW": 360,
+      "innerW": 360,
+      "heroOverlap": false,
+      "ctaClipped": false
+    },
+    {
+      "width": 360,
+      "height": 812,
+      "route": "/plan-your-trip",
+      "overflowX": false,
+      "scrollW": 360,
+      "innerW": 360,
+      "heroOverlap": false,
+      "ctaClipped": false
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "route": "/",
+      "overflowX": false,
+      "scrollW": 375,
+      "innerW": 375,
+      "heroOverlap": false,
+      "ctaClipped": false
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "route": "/destinations",
+      "overflowX": false,
+      "scrollW": 375,
+      "innerW": 375,
+      "heroOverlap": false,
+      "ctaClipped": false
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "route": "/packages",
+      "overflowX": false,
+      "scrollW": 375,
+      "innerW": 375,
+      "heroOverlap": false,
+      "ctaClipped": false
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "route": "/packages/romantic-bali-escape",
+      "overflowX": false,
+      "scrollW": 375,
+      "innerW": 375,
+      "heroOverlap": false,
+      "ctaClipped": false
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "route": "/plan-your-trip",
+      "overflowX": false,
+      "scrollW": 375,
+      "innerW": 375,
+      "heroOverlap": false,
+      "ctaClipped": false
+    },
+    {
+      "width": 390,
+      "height": 812,
+      "route": "/",
+      "overflowX": false,
+      "scrollW": 390,
+      "innerW": 390,
+      "heroOverlap": false,
+      "ctaClipped": false
+    },
+    {
+      "width": 390,
+      "height": 812,
+      "route": "/destinations",
+      "overflowX": false,
+      "scrollW": 390,
+      "innerW": 390,
+      "heroOverlap": false,
+      "ctaClipped": false
+    },
+    {
+      "width": 390,
+      "height": 812,
+      "route": "/packages",
+      "overflowX": false,
+      "scrollW": 390,
+      "innerW": 390,
+      "heroOverlap": false,
+      "ctaClipped": false
+    },
+    {
+      "width": 390,
+      "height": 812,
+      "route": "/packages/romantic-bali-escape",
+      "overflowX": false,
+      "scrollW": 390,
+      "innerW": 390,
+      "heroOverlap": false,
+      "ctaClipped": false
+    },
+    {
+      "width": 390,
+      "height": 812,
+      "route": "/plan-your-trip",
+      "overflowX": false,
+      "scrollW": 390,
+      "innerW": 390,
+      "heroOverlap": false,
+      "ctaClipped": false
+    },
+    {
+      "width": 414,
+      "height": 812,
+      "route": "/",
+      "overflowX": false,
+      "scrollW": 414,
+      "innerW": 414,
+      "heroOverlap": false,
+      "ctaClipped": false
+    },
+    {
+      "width": 414,
+      "height": 812,
+      "route": "/destinations",
+      "overflowX": false,
+      "scrollW": 414,
+      "innerW": 414,
+      "heroOverlap": false,
+      "ctaClipped": false
+    },
+    {
+      "width": 414,
+      "height": 812,
+      "route": "/packages",
+      "overflowX": false,
+      "scrollW": 414,
+      "innerW": 414,
+      "heroOverlap": false,
+      "ctaClipped": false
+    },
+    {
+      "width": 414,
+      "height": 812,
+      "route": "/packages/romantic-bali-escape",
+      "overflowX": false,
+      "scrollW": 414,
+      "innerW": 414,
+      "heroOverlap": false,
+      "ctaClipped": false
+    },
+    {
+      "width": 414,
+      "height": 812,
+      "route": "/plan-your-trip",
+      "overflowX": false,
+      "scrollW": 414,
+      "innerW": 414,
+      "heroOverlap": false,
+      "ctaClipped": false
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "route": "/",
+      "overflowX": false,
+      "scrollW": 768,
+      "innerW": 768,
+      "heroOverlap": false,
+      "ctaClipped": false
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "route": "/destinations",
+      "overflowX": false,
+      "scrollW": 768,
+      "innerW": 768,
+      "heroOverlap": false,
+      "ctaClipped": false
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "route": "/packages",
+      "overflowX": false,
+      "scrollW": 768,
+      "innerW": 768,
+      "heroOverlap": false,
+      "ctaClipped": false
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "route": "/packages/romantic-bali-escape",
+      "overflowX": false,
+      "scrollW": 768,
+      "innerW": 768,
+      "heroOverlap": false,
+      "ctaClipped": false
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "route": "/plan-your-trip",
+      "overflowX": false,
+      "scrollW": 768,
+      "innerW": 768,
+      "heroOverlap": false,
+      "ctaClipped": false
+    },
+    {
+      "width": 1024,
+      "height": 900,
+      "route": "/",
+      "overflowX": false,
+      "scrollW": 1024,
+      "innerW": 1024,
+      "heroOverlap": false,
+      "ctaClipped": false
+    },
+    {
+      "width": 1024,
+      "height": 900,
+      "route": "/destinations",
+      "overflowX": false,
+      "scrollW": 1024,
+      "innerW": 1024,
+      "heroOverlap": false,
+      "ctaClipped": false
+    },
+    {
+      "width": 1024,
+      "height": 900,
+      "route": "/packages",
+      "overflowX": false,
+      "scrollW": 1024,
+      "innerW": 1024,
+      "heroOverlap": false,
+      "ctaClipped": false
+    },
+    {
+      "width": 1024,
+      "height": 900,
+      "route": "/packages/romantic-bali-escape",
+      "overflowX": false,
+      "scrollW": 1024,
+      "innerW": 1024,
+      "heroOverlap": false,
+      "ctaClipped": false
+    },
+    {
+      "width": 1024,
+      "height": 900,
+      "route": "/plan-your-trip",
+      "overflowX": false,
+      "scrollW": 1024,
+      "innerW": 1024,
+      "heroOverlap": false,
+      "ctaClipped": false
+    },
+    {
+      "width": 1280,
+      "height": 900,
+      "route": "/",
+      "overflowX": false,
+      "scrollW": 1280,
+      "innerW": 1280,
+      "heroOverlap": false,
+      "ctaClipped": false
+    },
+    {
+      "width": 1280,
+      "height": 900,
+      "route": "/destinations",
+      "overflowX": false,
+      "scrollW": 1280,
+      "innerW": 1280,
+      "heroOverlap": false,
+      "ctaClipped": false
+    },
+    {
+      "width": 1280,
+      "height": 900,
+      "route": "/packages",
+      "overflowX": false,
+      "scrollW": 1280,
+      "innerW": 1280,
+      "heroOverlap": false,
+      "ctaClipped": false
+    },
+    {
+      "width": 1280,
+      "height": 900,
+      "route": "/packages/romantic-bali-escape",
+      "overflowX": false,
+      "scrollW": 1280,
+      "innerW": 1280,
+      "heroOverlap": false,
+      "ctaClipped": false
+    },
+    {
+      "width": 1280,
+      "height": 900,
+      "route": "/plan-your-trip",
+      "overflowX": false,
+      "scrollW": 1280,
+      "innerW": 1280,
+      "heroOverlap": false,
+      "ctaClipped": false
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "/",
+      "overflowX": false,
+      "scrollW": 1440,
+      "innerW": 1440,
+      "heroOverlap": false,
+      "ctaClipped": false
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "/destinations",
+      "overflowX": false,
+      "scrollW": 1440,
+      "innerW": 1440,
+      "heroOverlap": false,
+      "ctaClipped": false
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "/packages",
+      "overflowX": false,
+      "scrollW": 1440,
+      "innerW": 1440,
+      "heroOverlap": false,
+      "ctaClipped": false
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "/packages/romantic-bali-escape",
+      "overflowX": false,
+      "scrollW": 1440,
+      "innerW": 1440,
+      "heroOverlap": false,
+      "ctaClipped": false
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "/plan-your-trip",
+      "overflowX": false,
+      "scrollW": 1440,
+      "innerW": 1440,
+      "heroOverlap": false,
+      "ctaClipped": false
+    },
+    {
+      "width": 1920,
+      "height": 900,
+      "route": "/",
+      "overflowX": false,
+      "scrollW": 1920,
+      "innerW": 1920,
+      "heroOverlap": false,
+      "ctaClipped": false
+    },
+    {
+      "width": 1920,
+      "height": 900,
+      "route": "/destinations",
+      "overflowX": false,
+      "scrollW": 1920,
+      "innerW": 1920,
+      "heroOverlap": false,
+      "ctaClipped": false
+    },
+    {
+      "width": 1920,
+      "height": 900,
+      "route": "/packages",
+      "overflowX": false,
+      "scrollW": 1920,
+      "innerW": 1920,
+      "heroOverlap": false,
+      "ctaClipped": false
+    },
+    {
+      "width": 1920,
+      "height": 900,
+      "route": "/packages/romantic-bali-escape",
+      "overflowX": false,
+      "scrollW": 1920,
+      "innerW": 1920,
+      "heroOverlap": false,
+      "ctaClipped": false
+    },
+    {
+      "width": 1920,
+      "height": 900,
+      "route": "/plan-your-trip",
+      "overflowX": false,
+      "scrollW": 1920,
+      "innerW": 1920,
+      "heroOverlap": false,
+      "ctaClipped": false
+    },
+    {
+      "width": 2560,
+      "height": 900,
+      "route": "/",
+      "overflowX": false,
+      "scrollW": 2560,
+      "innerW": 2560,
+      "heroOverlap": false,
+      "ctaClipped": false
+    },
+    {
+      "width": 2560,
+      "height": 900,
+      "route": "/destinations",
+      "overflowX": false,
+      "scrollW": 2560,
+      "innerW": 2560,
+      "heroOverlap": false,
+      "ctaClipped": false
+    },
+    {
+      "width": 2560,
+      "height": 900,
+      "route": "/packages",
+      "overflowX": false,
+      "scrollW": 2560,
+      "innerW": 2560,
+      "heroOverlap": false,
+      "ctaClipped": false
+    },
+    {
+      "width": 2560,
+      "height": 900,
+      "route": "/packages/romantic-bali-escape",
+      "overflowX": false,
+      "scrollW": 2560,
+      "innerW": 2560,
+      "heroOverlap": false,
+      "ctaClipped": false
+    },
+    {
+      "width": 2560,
+      "height": 900,
+      "route": "/plan-your-trip",
+      "overflowX": false,
+      "scrollW": 2560,
+      "innerW": 2560,
+      "heroOverlap": false,
+      "ctaClipped": false
+    }
+  ]
+}

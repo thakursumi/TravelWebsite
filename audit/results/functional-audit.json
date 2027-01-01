@@ -1,0 +1,121 @@
+{
+  "homeBaliFinder": {
+    "url": "http://127.0.0.1:3098/packages?destination=Bali",
+    "selectValueOnPackagesPage": "",
+    "selectedOptionText": "All destinations",
+    "resultCountText": "1 thoughtfully planned journeys",
+    "cardsCount": 1
+  },
+  "packagesAfterReset": {
+    "url": "http://127.0.0.1:3098/packages",
+    "countText": "18 thoughtfully planned journeys",
+    "cardsCount": 18
+  },
+  "packagesItalyFilter": {
+    "url": "http://127.0.0.1:3098/packages?destination=italy",
+    "titles": [
+      "Amalfi by the Sea",
+      "Santorini, White & Blue"
+    ]
+  },
+  "destinationsFilterPersistence": {
+    "urlWithFilter": "http://127.0.0.1:3098/destinations",
+    "countTextWhileFiltered": "1 places to explore · Curated for the curious",
+    "countTextAfterReload": "17 places to explore · Curated for the curious"
+  },
+  "destinationDetailLinks": {
+    "styleLinks": [
+      {
+        "text": "Honeymoon",
+        "href": "/packages?style=Honeymoon"
+      },
+      {
+        "text": "Luxury",
+        "href": "/packages?style=Luxury"
+      },
+      {
+        "text": "Wellness",
+        "href": "/packages?style=Wellness"
+      },
+      {
+        "text": "Culture",
+        "href": "/packages?style=Culture"
+      }
+    ],
+    "planLink": "/plan-your-trip?destination=Bali"
+  },
+  "maldivesPackageLabel": "Maldives, Maldives",
+  "packageGalleryDedupe": {
+    "gal1": "/images/hero/maldives-overwater.jpg",
+    "gal2": "/images/experiences/boutique-hotel.jpg",
+    "gal3": "/images/hero/maldives-overwater.jpg",
+    "firstEqualsThird": true
+  },
+  "itineraryAccordionDay2Expanded": "true",
+  "faqAccordion2Expanded": "true",
+  "planner": {
+    "prefilledFromQueryParam": [],
+    "totalSelectableDestinations": 17,
+    "monthMinAttr": null,
+    "pastDateAcceptedMovedTo": "STEP 03 OF 08",
+    "draftRestoredSelectedCount": 17,
+    "badPhonePassedStep6": "STEP 08 OF 08",
+    "reviewEditLabels": [
+      {
+        "label": "DESTINATIONS",
+        "hasEdit": true
+      },
+      {
+        "label": "WHEN",
+        "hasEdit": true
+      },
+      {
+        "label": "WHO",
+        "hasEdit": true
+      },
+      {
+        "label": "OCCASION",
+        "hasEdit": true
+      },
+      {
+        "label": "TRAVEL STYLE",
+        "hasEdit": true
+      },
+      {
+        "label": "BUDGET",
+        "hasEdit": true
+      },
+      {
+        "label": "YOUR NOTES",
+        "hasEdit": false
+      },
+      {
+        "label": "CONTACT",
+        "hasEdit": false
+      }
+    ],
+    "submit17DestinationsError": [
+      "Please review the trip details."
+    ]
+  },
+  "newsletter": {
+    "localStorageValue": "nl-audit@example.test",
+    "statusText": "Your update preference is saved on this device."
+  },
+  "searchOverlayBali": [
+    {
+      "text": "Bali | DESTINATION",
+      "href": "/destinations/bali"
+    },
+    {
+      "text": "Romantic Bali Escape | JOURNEY",
+      "href": "/packages/romantic-bali-escape"
+    },
+    {
+      "text": "The Art of Slow Travel in Bali | JOURNAL",
+      "href": "/journal/slow-travel-bali"
+    }
+  ],
+  "wishlistCountAfterAdd": 1,
+  "notFoundHeading": "This page took\nthe scenic way."
+}
