@@ -81,6 +81,8 @@ const TOUR_STEPS: Array<{ title: string; body: string; path: string }> = [
 ];
 
 export default function AdminApp({ demoMode = false }: { demoMode?: boolean }) {
+  // Set API routing mode synchronously so child effects never hit the wrong provider on cold load
+  setAdminApiPrefix(demoMode ? 'demo/' : '');
   const basePath = demoMode ? '/demo-admin' : '/admin';
   const navigate = useNavigate();
   const [user, setUser] = useState<AdminUser | null>(null);

@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useState } from 'react';
 import { Download, ExternalLink, Plus, X } from 'lucide-react';
-import { adminApiUrl, adminFetch, type AdminUser } from '../../lib/adminApi';
+import { adminApiUrl, adminFetch, isDemoApiMode, type AdminUser } from '../../lib/adminApi';
+import { downloadStandaloneDemoPdf } from '../../demo/standaloneDemoProvider';
 import { useToast } from '../../components/ui';
 
 const fmt = (minor: number, currency = 'INR') =>
@@ -116,7 +117,11 @@ export function QuotationsView({ user }: { user: AdminUser }) {
                 <td><span className={`adm-status is-${q.status}`}>{q.status.replaceAll('_', ' ')}</span></td>
                 <td>
                   <div className="adm-table-actions">
-                    <a className="adm-btn is-ghost adm-btn-sm" href={adminApiUrl(`admin/quotations/${q.id}/pdf`)}><Download size={12} /> PDF</a>
+                    {isDemoApiMode() ? (
+                      <button type="button" className="adm-btn is-ghost adm-btn-sm" onClick={() => downloadStandaloneDemoPdf(`admin/quotations/${q.id}/pdf`)}><Download size={12} /> PDF</button>
+                    ) : (
+                      <a className="adm-btn is-ghost adm-btn-sm" href={adminApiUrl(`admin/quotations/${q.id}/pdf`)}><Download size={12} /> PDF</a>
+                    )}
                     {canWrite && q.status !== 'accepted' && q.status !== 'cancelled' && (
                       <button type="button" className="adm-btn is-gold adm-btn-sm" onClick={() => publishQuote(q.id)}>Publish link</button>
                     )}
@@ -219,7 +224,11 @@ export function BookingsView({ user }: { user: AdminUser }) {
                     </select>
                   ) : b.booking_status.replaceAll('_', ' ')}
                 </td>
-                <td><a className="adm-btn is-ghost adm-btn-sm" href={adminApiUrl(`admin/bookings/${b.id}/pdf`)}><Download size={12} /></a></td>
+                <td>{isDemoApiMode() ? (
+                  <button type="button" className="adm-btn is-ghost adm-btn-sm" aria-label={`Download booking ${b.reference_number} PDF`} onClick={() => downloadStandaloneDemoPdf(`admin/bookings/${b.id}/pdf`)}><Download size={12} /></button>
+                ) : (
+                  <a className="adm-btn is-ghost adm-btn-sm" href={adminApiUrl(`admin/bookings/${b.id}/pdf`)}><Download size={12} /></a>
+                )}</td>
               </tr>
             )) : <tr><td colSpan={7} className="adm-empty">No bookings created yet. Bookings appear automatically when customers accept quotations.</td></tr>}
           </tbody>
@@ -278,7 +287,11 @@ export function PaymentsView({ user }: { user: AdminUser }) {
                 <td><span className={`adm-status is-${p.status}`}>{p.status.replaceAll('_', ' ')}</span></td>
                 <td>
                   <div className="adm-table-actions">
-                    <a className="adm-btn is-ghost adm-btn-sm" href={adminApiUrl(`admin/payments/${p.id}/receipt.pdf`)}><Download size={12} /> Receipt</a>
+                    {isDemoApiMode() ? (
+                      <button type="button" className="adm-btn is-ghost adm-btn-sm" onClick={() => downloadStandaloneDemoPdf(`admin/payments/${p.id}/receipt.pdf`)}><Download size={12} /> Receipt</button>
+                    ) : (
+                      <a className="adm-btn is-ghost adm-btn-sm" href={adminApiUrl(`admin/payments/${p.id}/receipt.pdf`)}><Download size={12} /> Receipt</a>
+                    )}
                     {canOffline && (p.status === 'captured' || p.status === 'partially_refunded') && p.received_minor > p.refunded_minor && (
                       <button type="button" className="adm-btn is-danger adm-btn-sm" onClick={() => refundFullRemaining(p)}>Refund</button>
                     )}

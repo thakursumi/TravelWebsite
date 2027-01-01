@@ -6,11 +6,17 @@ export interface AdminUser {
   status?: string;
 }
 
+import { standaloneDemoFetch } from '../demo/standaloneDemoProvider';
+
 const base = (import.meta.env.VITE_API_BASE || '').replace(/\/$/, '');
 let apiPrefix = '';
 
 export function setAdminApiPrefix(prefix: '' | 'demo/') {
   apiPrefix = prefix;
+}
+
+export function isDemoApiMode(): boolean {
+  return apiPrefix === 'demo/';
 }
 
 export function adminApiUrl(path: string): string {
@@ -24,6 +30,16 @@ export class ApiError extends Error {
 }
 
 export async function adminFetch<T>(path: string, init?: RequestInit): Promise<T> {
+  // Standalone Demo Mode: 100% browser-local isolated store, zero backend calls.
+  // Production mode (apiPrefix === '') ALWAYS calls the real authenticated API.
+  if (apiPrefix === 'demo/') {
+    try {
+      return await standaloneDemoFetch<T>(path, init);
+    } catch (err) {
+      throw new ApiError(err instanceof Error ? err.message : 'Demo action failed.', 400);
+    }
+  }
+
   const res = await fetch(adminApiUrl(path), {
     credentials: 'include',
     ...init,

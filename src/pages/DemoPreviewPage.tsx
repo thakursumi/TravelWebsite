@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowLeft, Compass, Sparkles } from 'lucide-react';
 import { formatINR } from '../data/travel';
+import { getStandaloneDemoPreview, isStandaloneDemoSessionActive } from '../demo/standaloneDemoProvider';
 import '../styles/admin.css';
 
 interface PreviewData {
@@ -16,8 +17,6 @@ interface PreviewData {
   accommodations: { id: string; name: string; tier: string; room_style: string; nightly_inr: number }[];
   journal: { slug: string; title: string; category: string; reading_time: number; image: string; excerpt: string }[];
 }
-
-const apiBase = (import.meta.env.VITE_API_BASE || '').replace(/\/$/, '');
 
 export default function DemoPreviewPage() {
   const [data, setData] = useState<PreviewData | null>(null);
@@ -34,13 +33,12 @@ export default function DemoPreviewPage() {
     const prev = robots.getAttribute('content');
     robots.setAttribute('content', 'noindex, nofollow');
 
-    fetch(`${apiBase}/api/demo/preview`, { credentials: 'include' })
-      .then(async (r) => {
-        const j = await r.json().catch(() => ({}));
-        if (!r.ok) throw new Error(j.error || 'Demo session missing or expired.');
-        setData(j as PreviewData);
-      })
-      .catch((e) => setError(e instanceof Error ? e.message : 'Unable to load demo preview.'));
+    if (!isStandaloneDemoSessionActive()) {
+      setError('Start a demo session from Demo Login to inspect your isolated preview.');
+    } else {
+      setData(getStandaloneDemoPreview() as unknown as PreviewData);
+    }
+
 
     return () => {
       if (prev) robots?.setAttribute('content', prev);

@@ -1,9 +1,8 @@
 import { useEffect, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { ArrowLeft, ArrowRight, CheckCircle2, ShieldCheck, Sparkles } from 'lucide-react';
+import { startStandaloneDemoSession } from '../demo/standaloneDemoProvider';
 import '../styles/admin.css';
-
-const apiBase = (import.meta.env.VITE_API_BASE || '').replace(/\/$/, '');
 
 const highlights = [
   '20 destinations, 40 packages & visual itinerary builder',
@@ -35,22 +34,11 @@ export default function DemoLoginPage() {
     };
   }, []);
 
-  async function launchDemo() {
+  function launchDemo() {
     setBusy(true);
     setError('');
     try {
-      const res = await fetch(`${apiBase}/api/demo/session`, {
-        method: 'POST',
-        credentials: 'include',
-        headers: { 'Content-Type': 'application/json' },
-      });
-      const json = await res.json().catch(() => ({}));
-      if (!res.ok) {
-        if (res.status === 404 && !apiBase) {
-          throw new Error('The Aurelia API server is not connected on this deployment yet. Connect the backend API to launch an isolated demo session.');
-        }
-        throw new Error(json.error || 'Unable to start demo session.');
-      }
+      startStandaloneDemoSession();
       navigate('/demo-admin');
     } catch (err) {
       setError(err instanceof Error ? err.message : 'Unable to start demo session.');
@@ -103,7 +91,7 @@ export default function DemoLoginPage() {
           </div>
 
           <p className="adm-login-note">
-            All records are fictional synthetic datasets using reserved <code>@example.com</code> addresses. Payments, emails and WhatsApp dispatches are simulated—no real charges or messages occur, and production data is never exposed.
+            Standalone interactive sandbox running locally in your browser via isolated storage—no backend, database, Razorpay, email or WhatsApp connection required. All records use reserved <code>@example.com</code> addresses and production data is never exposed.
           </p>
         </div>
       </div>
