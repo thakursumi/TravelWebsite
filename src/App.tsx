@@ -14,6 +14,8 @@ const Planner = lazy(() => import('./pages/PlannerPage'));
 const Contact = lazy(() => import('./pages/ContactPage'));
 const QuotationPortal = lazy(() => import('./pages/QuotationPortalPage'));
 const AdminApp = lazy(() => import('./pages/admin/AdminApp'));
+const DemoLogin = lazy(() => import('./pages/DemoLoginPage'));
+const DemoPreview = lazy(() => import('./pages/DemoPreviewPage'));
 const Pages = () => import('./pages/Pages');
 const Experiences = lazy(() => Pages().then((x) => ({ default: x.ExperiencesPage })));
 const About = lazy(() => Pages().then((x) => ({ default: x.AboutPage })));
@@ -32,6 +34,48 @@ function Site() {
           <Suspense fallback={<PageSkeleton />}>
             <Routes location={location}>
               <Route path="/q/:token" element={<QuotationPortal />} />
+            </Routes>
+          </Suspense>
+        </ErrorBoundary>
+      </ToastProvider>
+    );
+  }
+  const isDemoLogin = location.pathname === '/demo-login';
+  if (isDemoLogin) {
+    return (
+      <ToastProvider>
+        <ErrorBoundary resetKey="/demo-login">
+          <Suspense fallback={<PageSkeleton />}>
+            <Routes location={location}>
+              <Route path="/demo-login" element={<DemoLogin />} />
+            </Routes>
+          </Suspense>
+        </ErrorBoundary>
+      </ToastProvider>
+    );
+  }
+  const isDemoPreview = location.pathname === '/demo-preview';
+  if (isDemoPreview) {
+    return (
+      <ToastProvider>
+        <ErrorBoundary resetKey="/demo-preview">
+          <Suspense fallback={<PageSkeleton />}>
+            <Routes location={location}>
+              <Route path="/demo-preview" element={<DemoPreview />} />
+            </Routes>
+          </Suspense>
+        </ErrorBoundary>
+      </ToastProvider>
+    );
+  }
+  const isDemoAdmin = location.pathname.startsWith('/demo-admin');
+  if (isDemoAdmin) {
+    return (
+      <ToastProvider>
+        <ErrorBoundary resetKey="/demo-admin">
+          <Suspense fallback={<PageSkeleton />}>
+            <Routes location={location}>
+              <Route path="/demo-admin/*" element={<AdminApp demoMode />} />
             </Routes>
           </Suspense>
         </ErrorBoundary>

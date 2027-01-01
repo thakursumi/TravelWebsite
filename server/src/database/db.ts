@@ -2,16 +2,33 @@ import Database from 'better-sqlite3';
 import { randomBytes } from 'node:crypto';
 import { mkdirSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
+import { getDemoContext } from '../demo/demoContext';
 import { initCrmSchema } from './crmSchema';
 import { initRevenueSchema } from './revenueSchema';
 
 const file = resolve(process.env.DB_PATH || 'server/data/aurelia.sqlite');
 mkdirSync(dirname(file), { recursive: true });
-export const db = new Database(file);
-db.pragma('journal_mode = WAL');
-db.pragma('foreign_keys = ON');
+export const prodDb = new Database(file);
+prodDb.pragma('journal_mode = WAL');
+prodDb.pragma('foreign_keys = ON');
 
-db.exec(`
+/**
+ * Dynamic request-scoped DB facade.
+ * Always resolves to `prodDb` unless executing strictly inside an authenticated
+ * isolated demo session (`demoStorage.run({ sessionId, db: sessionDb }, ...)`).
+ */
+export const db: Database.Database = new Proxy(prodDb, {
+  get(_target, prop) {
+    const active = getDemoContext()?.db ?? prodDb;
+    const value = Reflect.get(active, prop, active);
+    return typeof value === 'function' ? value.bind(active) : value;
+  },
+});
+
+export function initFullSchema(target: Database.Database) {
+  target.pragma('journal_mode = WAL');
+  target.pragma('foreign_keys = ON');
+  target.exec(`
   CREATE TABLE IF NOT EXISTS enquiries (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
     reference_number TEXT NOT NULL UNIQUE,
@@ -219,8 +236,11 @@ db.exec(`
   CREATE INDEX IF NOT EXISTS idx_audit_logs_created ON audit_logs(created_at DESC);
 `);
 
-initCrmSchema(db);
-initRevenueSchema(db);
+  initCrmSchema(target);
+  initRevenueSchema(target);
+}
+
+initFullSchema(prodDb);
 
 export function createReference() {
   const stamp = new Date().toISOString().slice(2, 10).replaceAll('-', '');

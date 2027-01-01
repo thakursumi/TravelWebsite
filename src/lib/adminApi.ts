@@ -7,6 +7,15 @@ export interface AdminUser {
 }
 
 const base = (import.meta.env.VITE_API_BASE || '').replace(/\/$/, '');
+let apiPrefix = '';
+
+export function setAdminApiPrefix(prefix: '' | 'demo/') {
+  apiPrefix = prefix;
+}
+
+export function adminApiUrl(path: string): string {
+  return `${base}/api/${apiPrefix}${path.replace(/^\//, '')}`;
+}
 
 export class ApiError extends Error {
   constructor(message: string, public status: number) {
@@ -15,7 +24,7 @@ export class ApiError extends Error {
 }
 
 export async function adminFetch<T>(path: string, init?: RequestInit): Promise<T> {
-  const res = await fetch(`${base}/api/${path.replace(/^\//, '')}`, {
+  const res = await fetch(adminApiUrl(path), {
     credentials: 'include',
     ...init,
     headers: {

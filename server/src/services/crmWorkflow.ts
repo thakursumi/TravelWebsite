@@ -97,63 +97,65 @@ interface CandidateStaff {
   active_count: number;
 }
 
-const assignImmediateTx = db.transaction((enquiryRef: string, destination: string, travelStyle: string): CandidateStaff | null => {
-  const rule = db
-    .prepare('SELECT id, mode, enabled, config_json, last_assigned_user_id FROM assignment_rules WHERE enabled = 1 ORDER BY id ASC LIMIT 1')
-    .get() as { id: number; mode: string; enabled: number; config_json: string; last_assigned_user_id: number | null } | undefined;
+function runAssignImmediate(enquiryRef: string, destination: string, travelStyle: string): CandidateStaff | null {
+  const tx = db.transaction((ref: string, dest: string, style: string): CandidateStaff | null => {
+    const rule = db
+      .prepare('SELECT id, mode, enabled, config_json, last_assigned_user_id FROM assignment_rules WHERE enabled = 1 ORDER BY id ASC LIMIT 1')
+      .get() as { id: number; mode: string; enabled: number; config_json: string; last_assigned_user_id: number | null } | undefined;
 
-  if (!rule || rule.mode === 'manual') return null;
+    if (!rule || rule.mode === 'manual') return null;
 
-  const candidates = db
-    .prepare(
-      `SELECT u.id, u.email, u.full_name, u.role, u.specializations_json, u.max_active_leads,
-              (SELECT COUNT(*) FROM enquiries e WHERE e.assigned_to_user_id = u.id AND e.status NOT IN ('converted','lost','closed','archived')) AS active_count
-       FROM staff_users u
-       WHERE u.status = 'active'
-         AND u.is_available = 1
-         AND u.role IN ('travel_consultant', 'admin', 'super_admin')
-       ORDER BY u.id ASC`,
-    )
-    .all() as CandidateStaff[];
+    const candidates = db
+      .prepare(
+        `SELECT u.id, u.email, u.full_name, u.role, u.specializations_json, u.max_active_leads,
+                (SELECT COUNT(*) FROM enquiries e WHERE e.assigned_to_user_id = u.id AND e.status NOT IN ('converted','lost','closed','archived')) AS active_count
+         FROM staff_users u
+         WHERE u.status = 'active'
+           AND u.is_available = 1
+           AND u.role IN ('travel_consultant', 'admin', 'super_admin')
+         ORDER BY u.id ASC`,
+      )
+      .all() as CandidateStaff[];
 
-  const eligible = candidates.filter((c) => c.active_count < Math.max(1, c.max_active_leads));
-  if (eligible.length === 0) return null;
+    const eligible = candidates.filter((c) => c.active_count < Math.max(1, c.max_active_leads));
+    if (eligible.length === 0) return null;
 
-  let chosen: CandidateStaff | undefined;
-  const destNorm = destination.trim().toLowerCase();
-  const styleNorm = travelStyle.trim().toLowerCase();
+    let chosen: CandidateStaff | undefined;
+    const destNorm = dest.trim().toLowerCase();
+    const styleNorm = style.trim().toLowerCase();
 
-  if (rule.mode === 'destination' && destNorm) {
-    chosen = eligible.find((c) => {
-      try {
-        const specs = (JSON.parse(c.specializations_json || '[]') as string[]).map((s) => s.toLowerCase());
-        return specs.some((s) => destNorm.includes(s) || s.includes(destNorm));
-      } catch {
-        return false;
-      }
-    });
-  } else if (rule.mode === 'style' && styleNorm) {
-    chosen = eligible.find((c) => {
-      try {
-        const specs = (JSON.parse(c.specializations_json || '[]') as string[]).map((s) => s.toLowerCase());
-        return specs.some((s) => styleNorm.includes(s) || s.includes(styleNorm));
-      } catch {
-        return false;
-      }
-    });
-  }
+    if (rule.mode === 'destination' && destNorm) {
+      chosen = eligible.find((c) => {
+        try {
+          const specs = (JSON.parse(c.specializations_json || '[]') as string[]).map((s) => s.toLowerCase());
+          return specs.some((s) => destNorm.includes(s) || s.includes(destNorm));
+        } catch {
+          return false;
+        }
+      });
+    } else if (rule.mode === 'style' && styleNorm) {
+      chosen = eligible.find((c) => {
+        try {
+          const specs = (JSON.parse(c.specializations_json || '[]') as string[]).map((s) => s.toLowerCase());
+          return specs.some((s) => styleNorm.includes(s) || s.includes(styleNorm));
+        } catch {
+          return false;
+        }
+      });
+    }
 
-  if (!chosen) {
-    // Round-robin strictly among eligible active staff ordered by ID
-    const lastId = rule.last_assigned_user_id ?? 0;
-    chosen = eligible.find((c) => c.id > lastId) || eligible[0];
-  }
+    if (!chosen) {
+      const lastId = rule.last_assigned_user_id ?? 0;
+      chosen = eligible.find((c) => c.id > lastId) || eligible[0];
+    }
 
-  const now = new Date().toISOString();
-  db.prepare('UPDATE enquiries SET assigned_to_user_id = ?, updated_at = ? WHERE reference_number = ?').run(chosen.id, now, enquiryRef);
-  db.prepare('UPDATE assignment_rules SET last_assigned_user_id = ?, updated_at = ? WHERE id = ?').run(chosen.id, now, rule.id);
-  return chosen;
-});
+    const now = new Date().toISOString();
+    db.prepare('UPDATE enquiries SET assigned_to_user_id = ?, updated_at = ? WHERE reference_number = ?').run(chosen.id, now, ref);
+    db.prepare('UPDATE assignment_rules SET last_assigned_user_id = ?, updated_at = ? WHERE id = ?').run(chosen.id, now, rule.id);
+    return chosen;
+  });
+  return tx.immediate(enquiryRef, destination, travelStyle);
+}
 
 export function enqueueJob(params: {
   workflowKey: string;
@@ -210,7 +212,7 @@ export function processNewLeadWorkflow(params: {
     metadata: { source: params.source, packageId: params.packageId || null },
   });
 
-  const assigned = assignImmediateTx.immediate(params.enquiryRef, params.destination, params.travelStyle);
+  const assigned = runAssignImmediate(params.enquiryRef, params.destination, params.travelStyle);
   if (assigned) {
     logLeadActivity({
       enquiryRef: params.enquiryRef,

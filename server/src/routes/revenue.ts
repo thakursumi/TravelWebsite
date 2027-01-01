@@ -1,5 +1,5 @@
 import { randomBytes } from 'node:crypto';
-import { Router } from 'express';
+import { Router, type RequestHandler } from 'express';
 import { z } from 'zod';
 import { createOpaqueToken } from '../auth/crypto';
 import { recordAudit } from '../database/audit';
@@ -11,8 +11,9 @@ import { computeQuotationTotals, LINE_ITEM_CATEGORIES, PRICING_BASES } from '../
 import { createRazorpayRefund, getRazorpayPublicStatus } from '../services/razorpay';
 import { generateBookingDocumentPdf, generatePaymentReceiptPdf, generateQuotationPdf } from '../services/revenuePdf';
 
+export function createRevenueRouter(authMw: RequestHandler = requireAuth) {
 const router = Router();
-router.use(requireAuth);
+router.use(authMw);
 
 const genRef = (prefix: string) => `${prefix}-${new Date().toISOString().slice(2, 10).replaceAll('-', '')}-${randomBytes(3).toString('hex').toUpperCase()}`;
 
@@ -524,18 +525,6 @@ router.post('/refunds', requirePermission('refunds:manage'), async (req, res) =>
   }
 });
 
-export function applyRefundBalances(paymentId: number, bookingId: number, amountMinor: number) {
-  const p = db.prepare('SELECT received_minor, refunded_minor FROM payments WHERE id = ?').get(paymentId) as { received_minor: number; refunded_minor: number };
-  const nextPayRefunded = p.refunded_minor + amountMinor;
-  const nextPayStatus = nextPayRefunded >= p.received_minor ? 'refunded' : 'partially_refunded';
-  db.prepare('UPDATE payments SET refunded_minor = ?, status = ?, updated_at = ? WHERE id = ?').run(nextPayRefunded, nextPayStatus, new Date().toISOString(), paymentId);
-
-  const b = db.prepare('SELECT amount_received_minor, refunded_minor, total_minor FROM bookings WHERE id = ?').get(bookingId) as { amount_received_minor: number; refunded_minor: number; total_minor: number };
-  const nextBookRefunded = b.refunded_minor + amountMinor;
-  const nextPayState = nextBookRefunded >= b.amount_received_minor && b.amount_received_minor > 0 ? 'refunded' : 'partially_refunded';
-  db.prepare('UPDATE bookings SET refunded_minor = ?, payment_status = ?, updated_at = ? WHERE id = ?').run(nextBookRefunded, nextPayState, new Date().toISOString(), bookingId);
-}
-
 // ---- REVENUE ANALYTICS (strictly per currency — never mixes INR & USD!) ----
 router.get('/revenue/analytics', requirePermission('revenue:read'), (_req, res) => {
   const qByCurr = db.prepare("SELECT currency, COUNT(*) AS count, SUM(total_minor) AS quoted_minor FROM quotations WHERE status != 'cancelled' GROUP BY currency").all() as { currency: string; count: number; quoted_minor: number }[];
@@ -561,4 +550,19 @@ router.get('/revenue/analytics', requirePermission('revenue:read'), (_req, res) 
   });
 });
 
-export default router;
+return router;
+}
+
+export function applyRefundBalances(paymentId: number, bookingId: number, amountMinor: number) {
+  const p = db.prepare('SELECT received_minor, refunded_minor FROM payments WHERE id = ?').get(paymentId) as { received_minor: number; refunded_minor: number };
+  const nextPayRefunded = p.refunded_minor + amountMinor;
+  const nextPayStatus = nextPayRefunded >= p.received_minor ? 'refunded' : 'partially_refunded';
+  db.prepare('UPDATE payments SET refunded_minor = ?, status = ?, updated_at = ? WHERE id = ?').run(nextPayRefunded, nextPayStatus, new Date().toISOString(), paymentId);
+
+  const b = db.prepare('SELECT amount_received_minor, refunded_minor, total_minor FROM bookings WHERE id = ?').get(bookingId) as { amount_received_minor: number; refunded_minor: number; total_minor: number };
+  const nextBookRefunded = b.refunded_minor + amountMinor;
+  const nextPayState = nextBookRefunded >= b.amount_received_minor && b.amount_received_minor > 0 ? 'refunded' : 'partially_refunded';
+  db.prepare('UPDATE bookings SET refunded_minor = ?, payment_status = ?, updated_at = ? WHERE id = ?').run(nextBookRefunded, nextPayState, new Date().toISOString(), bookingId);
+}
+
+export default createRevenueRouter();

@@ -146,6 +146,7 @@ export function Header() {
             <NavLink to="/experiences" onMouseEnter={() => setActiveMega(null)}>Experiences</NavLink>
             <NavLink to="/about" onMouseEnter={() => setActiveMega(null)}>Our story</NavLink>
             <NavLink to="/journal" onMouseEnter={() => setActiveMega(null)}>Journal</NavLink>
+            <NavLink to="/demo-login" onMouseEnter={() => setActiveMega(null)}>Admin Demo</NavLink>
           </nav>
           <div className="nav-actions">
             <button type="button" className="header-icon" onClick={() => setSearch(true)} aria-label="Search">
@@ -357,6 +358,7 @@ export function Header() {
                 ['Our story', '/about'],
                 ['Journal', '/journal'],
                 ['Contact', '/contact'],
+                ['Explore Admin Demo', '/demo-login'],
               ].map(([label, href]) => (
                 <Link key={href} className="mobile-flat-link" to={href} onClick={() => setMenu(false)}>
                   {label}

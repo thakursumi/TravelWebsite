@@ -3,4 +3,7 @@ Allow: /
 Disallow: /admin
 Disallow: /q/
 Disallow: /api/
+Disallow: /demo-login
+Disallow: /demo-admin
+Disallow: /demo-preview
 Sitemap: https://travel-website-roan-seven.vercel.app/sitemap.xml

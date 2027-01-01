@@ -2,14 +2,6 @@ import { db, createReference } from './db';
 import { processNewLeadWorkflow } from '../services/crmWorkflow';
 import type { EnquiryInput, ItineraryInput } from '../validation/enquiry';
 
-const insertEnquiry = db.prepare(`INSERT INTO enquiries
-  (reference_number,type,full_name,email,phone,destination,package_id,departure_city,travel_date,adults,children,budget_min,budget_max,travel_style,message,contact_preference,consent_given,source,idempotency_key,whatsapp_opt_in,last_activity_at)
-  VALUES (@referenceNumber,@type,@fullName,@email,@phone,@destination,@packageId,@departureCity,@travelDate,@adults,@children,@budgetMin,@budgetMax,@travelStyle,@message,@contactPreference,@consentGiven,@source,@idempotencyKey,@whatsappOptIn,@now)`);
-
-const insertItineraryRow = db.prepare(`INSERT INTO itinerary_requests
-  (enquiry_id,destinations,date_flexibility,travel_duration,preferences,special_occasion,requirements)
-  VALUES (?,?,?,?,?,?,?)`);
-
 function isUniqueConstraintError(error: unknown): boolean {
   return error instanceof Error && error.message.includes('UNIQUE constraint failed');
 }
@@ -23,7 +15,9 @@ function findByIdempotencyKey(key: string | undefined): { referenceNumber: strin
 }
 
 function insert(data: EnquiryInput, referenceNumber: string) {
-  const result = insertEnquiry.run({
+  const result = db.prepare(`INSERT INTO enquiries
+    (reference_number,type,full_name,email,phone,destination,package_id,departure_city,travel_date,adults,children,budget_min,budget_max,travel_style,message,contact_preference,consent_given,source,idempotency_key,whatsapp_opt_in,last_activity_at)
+    VALUES (@referenceNumber,@type,@fullName,@email,@phone,@destination,@packageId,@departureCity,@travelDate,@adults,@children,@budgetMin,@budgetMax,@travelStyle,@message,@contactPreference,@consentGiven,@source,@idempotencyKey,@whatsappOptIn,@now)`).run({
     type: data.type,
     fullName: data.fullName,
     email: data.email,
@@ -91,23 +85,25 @@ export function saveEnquiry(data: EnquiryInput): { referenceNumber: string; dedu
   throw new Error('Could not allocate unique reference number');
 }
 
-const saveItineraryTx = db.transaction((data: ItineraryInput, referenceNumber: string) => {
-  const enquiryId = insert(data.enquiry, referenceNumber);
-  insertItineraryRow.run(
-    enquiryId,
-    JSON.stringify(data.itinerary.destinations),
-    data.itinerary.dateFlexibility,
-    data.itinerary.travelDuration,
-    JSON.stringify(data.itinerary.preferences),
-    data.itinerary.specialOccasion,
-    data.itinerary.requirements,
-  );
-  return { referenceNumber };
-});
-
 export function saveItineraryRequest(data: ItineraryInput): { referenceNumber: string; deduplicated?: boolean } {
   const dup = findByIdempotencyKey(data.enquiry.idempotencyKey);
   if (dup) return { ...dup, deduplicated: true };
+
+  const saveItineraryTx = db.transaction((payload: ItineraryInput, referenceNumber: string) => {
+    const enquiryId = insert(payload.enquiry, referenceNumber);
+    db.prepare(`INSERT INTO itinerary_requests
+      (enquiry_id,destinations,date_flexibility,travel_duration,preferences,special_occasion,requirements)
+      VALUES (?,?,?,?,?,?,?)`).run(
+      enquiryId,
+      JSON.stringify(payload.itinerary.destinations),
+      payload.itinerary.dateFlexibility,
+      payload.itinerary.travelDuration,
+      JSON.stringify(payload.itinerary.preferences),
+      payload.itinerary.specialOccasion,
+      payload.itinerary.requirements,
+    );
+    return { referenceNumber };
+  });
 
   for (let attempt = 0; attempt < 3; attempt++) {
     const referenceNumber = createReference();

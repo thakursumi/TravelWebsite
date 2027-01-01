@@ -1,0 +1,265 @@
+{
+  "timestamp": "2027-01-01T11:18:57.350Z",
+  "checks": [
+    {
+      "group": "seo",
+      "name": "robots.txt disallows demo routes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "seo",
+      "name": "sitemap.xml excludes demo routes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "headers",
+      "name": "/demo-login has noindex & no-store",
+      "pass": true,
+      "detail": "noindex, nofollow | no-store"
+    },
+    {
+      "group": "headers",
+      "name": "/demo-admin has noindex & no-store",
+      "pass": true,
+      "detail": "noindex, nofollow | no-store"
+    },
+    {
+      "group": "headers",
+      "name": "/demo-admin/destinations has noindex & no-store",
+      "pass": true,
+      "detail": "noindex, nofollow | no-store"
+    },
+    {
+      "group": "headers",
+      "name": "/demo-preview has noindex & no-store",
+      "pass": true,
+      "detail": "noindex, nofollow | no-store"
+    },
+    {
+      "group": "sessions",
+      "name": "Two independent demo sessions created",
+      "pass": true,
+      "detail": "ds_31d72809945a6729 vs ds_845b55481f088ee4"
+    },
+    {
+      "group": "isolation",
+      "name": "Demo cookie/token rejected by all prod admin/auth endpoints (401)",
+      "pass": true,
+      "detail": "401/401/401/401"
+    },
+    {
+      "group": "security",
+      "name": "Cross-origin demo mutation rejected 403",
+      "pass": true,
+      "detail": "403"
+    },
+    {
+      "group": "dataset",
+      "name": "Exact seeded counts (20/40/100/60/35/25)",
+      "pass": true,
+      "detail": "{\"destinations\":20,\"packages\":40,\"customers\":100,\"enquiries\":60,\"quotations\":35,\"bookings\":25,\"journal\":10,\"media\":28,\"experiences\":8,\"accommodations\":12,\"seo\":9,\"tasks\":25}"
+    },
+    {
+      "group": "isolation",
+      "name": "Session A sees edit; Session B & Prod completely untouched",
+      "pass": true,
+      "detail": "A=21 B=20 prod=404"
+    },
+    {
+      "group": "workflows",
+      "name": "Demo Quotation PDF downloaded (%PDF-1.4)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "workflows",
+      "name": "Demo quotation approval simulation creates booking",
+      "pass": true,
+      "detail": "BK-DEMO-18A224"
+    },
+    {
+      "group": "safety",
+      "name": "Payment success/failure strictly demo_simulated & PDF generated",
+      "pass": true,
+      "detail": "provider=demo_simulated"
+    },
+    {
+      "group": "safety",
+      "name": "Demo email & WhatsApp hard-blocked from sentinel live providers",
+      "pass": true,
+      "detail": "email=demo_simulated wa=meta_cloud_api/suppressed"
+    },
+    {
+      "group": "reset",
+      "name": "Reset restores Session A to 20 destinations & default headline",
+      "pass": true,
+      "detail": "count=20"
+    },
+    {
+      "group": "isolation",
+      "name": "Production DB 100% untouched throughout demo ops",
+      "pass": true,
+      "detail": "{\"destinations\":18,\"customers\":0,\"enquiries\":0,\"quotations\":0,\"bookings\":0,\"payments\":0}"
+    },
+    {
+      "group": "ui",
+      "name": "Public header link opens /demo-login (noindex)",
+      "pass": true,
+      "detail": "noindex, nofollow"
+    },
+    {
+      "group": "ui",
+      "name": "One-click enters /demo-admin dashboard with Demo Mode bar",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "ui",
+      "name": "Guided Tour navigates across modules & exits cleanly",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "ui",
+      "name": "Page refresh preserves active demo session",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "responsive",
+      "name": "7 viewports × 3 demo routes zero horizontal overflow",
+      "pass": true,
+      "detail": "0 overflows"
+    },
+    {
+      "group": "ui",
+      "name": "Reset Demo modal + Exit Demo flow verified",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "datasetCounts": {
+    "destinations": 20,
+    "packages": 40,
+    "customers": 100,
+    "enquiries": 60,
+    "quotations": 35,
+    "bookings": 25,
+    "journal": 10,
+    "media": 28,
+    "experiences": 8,
+    "accommodations": 12,
+    "seo": 9,
+    "tasks": 25
+  },
+  "responsive": [
+    {
+      "width": 360,
+      "route": "/demo-login",
+      "overflow": 0
+    },
+    {
+      "width": 360,
+      "route": "/demo-admin",
+      "overflow": 0
+    },
+    {
+      "width": 360,
+      "route": "/demo-preview",
+      "overflow": 0
+    },
+    {
+      "width": 390,
+      "route": "/demo-login",
+      "overflow": 0
+    },
+    {
+      "width": 390,
+      "route": "/demo-admin",
+      "overflow": 0
+    },
+    {
+      "width": 390,
+      "route": "/demo-preview",
+      "overflow": 0
+    },
+    {
+      "width": 768,
+      "route": "/demo-login",
+      "overflow": 0
+    },
+    {
+      "width": 768,
+      "route": "/demo-admin",
+      "overflow": 0
+    },
+    {
+      "width": 768,
+      "route": "/demo-preview",
+      "overflow": 0
+    },
+    {
+      "width": 1024,
+      "route": "/demo-login",
+      "overflow": 0
+    },
+    {
+      "width": 1024,
+      "route": "/demo-admin",
+      "overflow": 0
+    },
+    {
+      "width": 1024,
+      "route": "/demo-preview",
+      "overflow": 0
+    },
+    {
+      "width": 1280,
+      "route": "/demo-login",
+      "overflow": 0
+    },
+    {
+      "width": 1280,
+      "route": "/demo-admin",
+      "overflow": 0
+    },
+    {
+      "width": 1280,
+      "route": "/demo-preview",
+      "overflow": 0
+    },
+    {
+      "width": 1440,
+      "route": "/demo-login",
+      "overflow": 0
+    },
+    {
+      "width": 1440,
+      "route": "/demo-admin",
+      "overflow": 0
+    },
+    {
+      "width": 1440,
+      "route": "/demo-preview",
+      "overflow": 0
+    },
+    {
+      "width": 1920,
+      "route": "/demo-login",
+      "overflow": 0
+    },
+    {
+      "width": 1920,
+      "route": "/demo-admin",
+      "overflow": 0
+    },
+    {
+      "width": 1920,
+      "route": "/demo-preview",
+      "overflow": 0
+    }
+  ],
+  "errors": []
+}

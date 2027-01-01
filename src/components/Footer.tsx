@@ -139,6 +139,7 @@ export function Footer() {
           <Link to="/about">Our story</Link>
           <Link to="/plan-your-trip">Bespoke planning</Link>
           <Link to="/contact">Contact &amp; enquiries</Link>
+          <Link to="/demo-login">Explore Admin Demo</Link>
           <Link to="/privacy">Privacy note</Link>
         </div>
       </div>

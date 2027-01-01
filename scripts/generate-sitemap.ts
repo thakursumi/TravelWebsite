@@ -20,5 +20,5 @@ const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.s
 writeFileSync('public/sitemap.xml', xml);
 writeFileSync(
   'public/robots.txt',
-  `User-agent: *\nAllow: /\nDisallow: /admin\nDisallow: /q/\nDisallow: /api/\nSitemap: ${origin}/sitemap.xml\n`,
+  `User-agent: *\nAllow: /\nDisallow: /admin\nDisallow: /q/\nDisallow: /api/\nDisallow: /demo-login\nDisallow: /demo-admin\nDisallow: /demo-preview\nSitemap: ${origin}/sitemap.xml\n`,
 );

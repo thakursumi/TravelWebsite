@@ -1,10 +1,5 @@
 import { db } from './db';
 
-const insertAudit = db.prepare(`
-  INSERT INTO audit_logs (actor_user_id, actor_email, action, entity_type, entity_id, metadata_json, request_id)
-  VALUES (?, ?, ?, ?, ?, ?, ?)
-`);
-
 export interface AuditActor {
   id: number | null;
   email: string | null;
@@ -19,7 +14,10 @@ export function recordAudit(
   requestId?: string,
 ) {
   try {
-    insertAudit.run(
+    db.prepare(`
+      INSERT INTO audit_logs (actor_user_id, actor_email, action, entity_type, entity_id, metadata_json, request_id)
+      VALUES (?, ?, ?, ?, ?, ?, ?)
+    `).run(
       actor.id,
       actor.email,
       action,

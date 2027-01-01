@@ -1,4 +1,4 @@
-import { Router } from 'express';
+import { Router, type RequestHandler } from 'express';
 import { z } from 'zod';
 import { hashPassword } from '../auth/crypto';
 import { hasPermission, ROLES, type StaffRole } from '../auth/rbac';
@@ -8,8 +8,9 @@ import { db } from '../database/db';
 import { requireAuth, requirePermission } from '../middleware/auth';
 import { logLeadActivity } from '../services/crmWorkflow';
 
+export function createAdminRouter(authMw: RequestHandler = requireAuth) {
 const router = Router();
-router.use(requireAuth);
+router.use(authMw);
 
 // Safe idempotent migration for internal CRM notes on existing DBs
 try {
@@ -754,4 +755,7 @@ router.get('/audit-logs', requirePermission('audit:read'), (req, res) => {
   return res.json({ total, limit, offset, items: rows });
 });
 
-export default router;
+return router;
+}
+
+export default createAdminRouter();

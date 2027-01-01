@@ -1,15 +1,26 @@
 import { createHmac, timingSafeEqual } from 'node:crypto';
+import { isDemoContext } from '../demo/demoContext';
 
 export interface RazorpayConfig {
   configured: boolean;
   dryRun: boolean;
-  mode: 'dry_run' | 'test' | 'live' | 'unconfigured';
+  mode: 'dry_run' | 'demo_simulated' | 'test' | 'live' | 'unconfigured';
   keyId: string;
   keySecret: string;
   webhookSecret: string;
 }
 
 export function getRazorpayConfig(): RazorpayConfig {
+  if (isDemoContext()) {
+    return {
+      configured: true,
+      dryRun: true,
+      mode: 'demo_simulated',
+      keyId: 'rzp_demo_simulated_public',
+      keySecret: '',
+      webhookSecret: '',
+    };
+  }
   const dryRun = process.env.TEST_DRY_RUN === 'true';
   const keyId = (process.env.RAZORPAY_KEY_ID || '').trim();
   const keySecret = (process.env.RAZORPAY_KEY_SECRET || '').trim();
@@ -89,10 +100,10 @@ export async function createRazorpayOrder(params: {
 
   if (cfg.dryRun) {
     return {
-      id: `order_dry_${Date.now()}_${Math.random().toString(36).slice(2, 8)}`,
+      id: `order_${cfg.mode === 'demo_simulated' ? 'demo' : 'dry'}_${Date.now()}_${Math.random().toString(36).slice(2, 8)}`,
       amount: params.amountMinor,
       currency: params.currency,
-      provider: 'dry_run',
+      provider: cfg.mode === 'demo_simulated' ? 'dry_run' : 'dry_run',
     };
   }
 
@@ -145,7 +156,7 @@ export async function createRazorpayRefund(params: {
   if (!cfg.configured) throw new Error('Razorpay credentials are not configured.');
   if (cfg.dryRun) {
     return {
-      id: `rfnd_dry_${Date.now()}_${Math.random().toString(36).slice(2, 8)}`,
+      id: `rfnd_${cfg.mode === 'demo_simulated' ? 'demo' : 'dry'}_${Date.now()}_${Math.random().toString(36).slice(2, 8)}`,
       status: 'processed',
       amount: params.amountMinor,
     };

@@ -830,3 +830,301 @@
     grid-template-columns: 1fr;
   }
 }
+
+/* ==========================================================================
+   Bonus Phase 17: Interactive Super Admin Demo, Preview & Guided Tour
+   ========================================================================== */
+.demo-login-page {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 28px 18px;
+  background: linear-gradient(155deg, #10272b 0%, #1a383d 65%, #23474d 100%);
+}
+.demo-login-shell {
+  width: min(640px, 100%);
+}
+.demo-login-card {
+  background: #f7f3ec;
+  border: 1px solid rgba(200, 164, 119, 0.45);
+  box-shadow: 0 28px 70px rgba(0, 0, 0, 0.34);
+  padding: clamp(24px, 5vw, 44px);
+}
+.demo-login-logo {
+  width: 168px;
+  height: auto;
+  margin-bottom: 18px;
+}
+.demo-login-card h1 {
+  font-family: var(--font-display);
+  font-size: clamp(34px, 5vw, 46px);
+  color: #10272b;
+  margin: 8px 0 10px;
+}
+.demo-login-lead {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #3c4846;
+  margin: 0 0 20px;
+}
+.demo-login-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 10px 16px;
+}
+.demo-login-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: 12.5px;
+  line-height: 1.45;
+  color: #171e20;
+}
+.demo-login-list svg {
+  color: #1a383d;
+  flex: none;
+  margin-top: 2px;
+}
+.demo-cred-box {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  background: #ede6da;
+  border: 1px solid #d7cbb8;
+  padding: 12px 14px;
+  margin-bottom: 18px;
+  font-size: 12px;
+  line-height: 1.5;
+  color: #171e20;
+}
+.demo-cred-box strong {
+  display: block;
+  margin-bottom: 2px;
+}
+.demo-login-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+}
+.demo-launch-btn {
+  min-height: 44px;
+  padding: 0 20px;
+  font-size: 13px;
+}
+.demo-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 16px;
+  background: #10272b;
+  color: #f7f3ec;
+  border-bottom: 2px solid #c8a477;
+  padding: 10px 18px;
+  font-size: 12px;
+}
+.demo-bar strong {
+  color: #f0d6b5;
+  margin-right: 8px;
+}
+.demo-bar span {
+  color: rgba(247, 243, 236, 0.85);
+}
+.demo-bar-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+.demo-bar-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 11px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  background: rgba(255, 255, 255, 0.08);
+  color: #f7f3ec;
+  border: 1px solid rgba(240, 214, 181, 0.42);
+  text-decoration: none;
+  white-space: nowrap;
+}
+.demo-bar-btn:hover {
+  background: rgba(255, 255, 255, 0.16);
+}
+.demo-bar-btn.is-accent {
+  background: #c8a477;
+  color: #10272b;
+  border-color: #c8a477;
+}
+.demo-bar-btn.is-accent:hover {
+  background: #d5b48b;
+}
+.demo-bar-btn.is-exit {
+  color: #f0d6b5;
+  border-color: rgba(240, 214, 181, 0.55);
+}
+.demo-tour-card {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 200;
+  width: min(360px, calc(100vw - 24px));
+  background: #10272b;
+  color: #f7f3ec;
+  border: 1px solid rgba(200, 164, 119, 0.65);
+  box-shadow: 0 18px 46px rgba(0, 0, 0, 0.35);
+  padding: 16px 18px;
+  border-radius: 8px;
+}
+.demo-tour-card small {
+  color: #f0d6b5;
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  font-weight: 700;
+}
+.demo-tour-card h3 {
+  font-family: var(--font-display);
+  font-size: 22px;
+  margin: 4px 0 6px;
+  color: #f7f3ec;
+}
+.demo-tour-card p {
+  font-size: 12.5px;
+  line-height: 1.5;
+  margin: 0 0 12px;
+  color: rgba(247, 243, 236, 0.9);
+}
+.demo-tour-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.demo-modal-scrim {
+  position: fixed;
+  inset: 0;
+  z-index: 220;
+  background: rgba(16, 39, 43, 0.62);
+  display: grid;
+  place-items: center;
+  padding: 16px;
+}
+.demo-modal-box {
+  width: min(420px, 100%);
+  background: #f7f3ec;
+  color: #171e20;
+  padding: 24px;
+  border: 1px solid #d5cab6;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.3);
+}
+.demo-preview-page {
+  min-height: 100vh;
+  background: #f7f3ec;
+  color: #171e20;
+}
+.demo-preview-announcement {
+  background: #ede6da;
+  color: #10272b;
+  text-align: center;
+  font-size: 12px;
+  padding: 8px 16px;
+  border-bottom: 1px solid #ddd5c8;
+}
+.demo-preview-hero {
+  background-size: cover;
+  background-position: center;
+  color: #f7f3ec;
+  padding: clamp(56px, 9vw, 96px) 20px;
+}
+.demo-preview-wrap {
+  max-width: 1240px;
+  margin: 0 auto;
+}
+.demo-preview-hero h1 {
+  font-family: var(--font-display);
+  font-size: clamp(36px, 6vw, 62px);
+  margin: 10px 0 12px;
+  color: #f7f3ec;
+}
+.demo-preview-hero p {
+  font-size: 15px;
+  max-width: 600px;
+  color: #f4efe6;
+  margin: 0 0 12px;
+}
+.demo-preview-body {
+  padding: 40px 20px 64px;
+  display: grid;
+  gap: 44px;
+}
+.demo-preview-body h2 {
+  font-family: var(--font-display);
+  font-size: clamp(26px, 3vw, 34px);
+  color: #10272b;
+  margin: 0 0 16px;
+}
+.demo-preview-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 16px;
+}
+.demo-preview-card {
+  background: #fff;
+  border: 1px solid #ddd5c8;
+  overflow: hidden;
+}
+.demo-preview-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  display: block;
+}
+.demo-preview-card > div {
+  padding: 12px 14px;
+}
+.demo-preview-card small {
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #785936;
+}
+.demo-preview-card h3 {
+  font-family: var(--font-display);
+  font-size: 20px;
+  margin: 4px 0;
+  color: #10272b;
+}
+.demo-preview-card p {
+  font-size: 12px;
+  color: #505b59;
+  margin: 0;
+}
+.demo-preview-two {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 16px;
+}
+.demo-preview-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 8px 0;
+  border-bottom: 1px solid #ece5d8;
+  font-size: 13px;
+}
+.demo-preview-row:last-child {
+  border-bottom: 0;
+}
+@media (max-width: 768px) {
+  .demo-bar { padding: 10px 12px; }
+  .demo-bar-actions .adm-btn-sm { font-size: 11px; padding: 5px 8px; }
+  .demo-tour-card { right: 12px; bottom: 12px; }
+}

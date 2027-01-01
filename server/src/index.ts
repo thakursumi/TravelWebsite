@@ -9,6 +9,8 @@ import { z } from 'zod';
 import { checkDatabaseHealth, closeDatabase } from './database/db';
 import { saveEnquiry, saveItineraryRequest } from './database/enquiries';
 import { runIdempotentSeed } from './database/seed';
+import demoRouter from './demo/demoRouter';
+import { stopDemoCleanup } from './demo/demoSessions';
 import adminRouter from './routes/admin';
 import authRouter from './routes/auth';
 import crmRouter from './routes/crm';
@@ -115,7 +117,7 @@ const noIndex = (_req: express.Request, res: express.Response, next: express.Nex
   res.setHeader('X-Robots-Tag', 'noindex, nofollow');
   next();
 };
-app.use(['/api', '/admin', '/q'], noIndex);
+app.use(['/api', '/admin', '/q', '/demo-login', '/demo-admin', '/demo-preview'], noIndex);
 
 app.get('/api/health', (_req, res) => {
   const dbOk = checkDatabaseHealth();
@@ -159,6 +161,7 @@ const csrfOriginGuard = (req: express.Request, res: express.Response, next: expr
   return res.status(403).json({ error: 'Cross-origin request rejected.' });
 };
 
+app.use('/api/demo', noStore, csrfOriginGuard, demoRouter);
 app.use('/api/webhooks', noStore, webhooksRouter);
 app.use('/api/portal', noStore, portalRouter);
 app.use('/api/auth', noStore, csrfOriginGuard, authRouter);
@@ -231,7 +234,14 @@ if (process.env.NODE_ENV === 'production') {
   );
   app.get('*', (req, res, next) => {
     if (req.path.startsWith('/api')) return next();
-    if (req.path === '/admin' || req.path.startsWith('/admin/') || req.path.startsWith('/q/')) {
+    if (
+      req.path === '/admin' ||
+      req.path.startsWith('/admin/') ||
+      req.path.startsWith('/q/') ||
+      req.path.startsWith('/demo-login') ||
+      req.path.startsWith('/demo-admin') ||
+      req.path.startsWith('/demo-preview')
+    ) {
       res.setHeader('Cache-Control', 'no-store');
       res.setHeader('X-Robots-Tag', 'noindex, nofollow');
     }
@@ -263,6 +273,7 @@ const server = app.listen(port, () => {
 function shutdown(signal: string) {
   console.log(`Received ${signal}; shutting down gracefully.`);
   stopJobRunner();
+  stopDemoCleanup();
   server.close(() => {
     closeDatabase();
     process.exit(0);

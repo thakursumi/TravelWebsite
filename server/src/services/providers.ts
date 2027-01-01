@@ -1,4 +1,5 @@
 import { db } from '../database/db';
+import { isDemoContext } from '../demo/demoContext';
 import { renderEmailTemplate, type EmailTemplateKey } from './emailTemplates';
 
 export type ProviderStatusState =
@@ -22,6 +23,9 @@ export function normalizeE164(phone: string): string | null {
 }
 
 export function getEmailProviderConfig() {
+  if (isDemoContext()) {
+    return { provider: 'demo_simulated' as const, configured: true, from: 'demo@example.com', replyTo: '', key: '' };
+  }
   const provider = (process.env.EMAIL_PROVIDER || '').trim().toLowerCase();
   const from = (process.env.EMAIL_FROM || '').trim();
   const replyTo = (process.env.EMAIL_REPLY_TO || '').trim();
@@ -48,6 +52,18 @@ export function getEmailProviderConfig() {
 }
 
 export function getWhatsAppConfig() {
+  if (isDemoContext()) {
+    return {
+      configured: true,
+      dryRun: true,
+      phoneNumberId: 'demo-simulated',
+      businessAccountId: 'demo-simulated',
+      accessToken: '',
+      appSecret: '',
+      verifyToken: '',
+      apiVersion: 'v21.0',
+    };
+  }
   const dryRun = process.env.TEST_DRY_RUN === 'true';
   const phoneNumberId = (process.env.WHATSAPP_PHONE_NUMBER_ID || '').trim();
   const businessAccountId = (process.env.WHATSAPP_BUSINESS_ACCOUNT_ID || '').trim();
@@ -197,10 +213,11 @@ export async function dispatchEmail(params: {
     return { ok: false, provider: cfg.provider, providerMessageId: null, status: 'skipped_unconfigured', errorMessage: msg, messageId: id, subject: rendered.subject };
   }
 
-  if (cfg.provider === 'dry_run') {
-    const fakeId = `dryrun-${Date.now()}-${Math.random().toString(36).slice(2, 8)}`;
-    const id = recordMessageRow(params, rendered.subject, rendered.text.slice(0, 400), 'dry_run', fakeId, 'sent', '');
-    return { ok: true, provider: 'dry_run', providerMessageId: fakeId, status: 'sent', errorMessage: '', messageId: id, subject: rendered.subject };
+  if (cfg.provider === 'dry_run' || cfg.provider === 'demo_simulated') {
+    const isDemo = cfg.provider === 'demo_simulated';
+    const fakeId = `${isDemo ? 'demo' : 'dryrun'}-${Date.now()}-${Math.random().toString(36).slice(2, 8)}`;
+    const id = recordMessageRow(params, rendered.subject, rendered.text.slice(0, 400), cfg.provider, fakeId, 'sent', isDemo ? 'Simulated in Demo Mode — no real email sent.' : '');
+    return { ok: true, provider: cfg.provider, providerMessageId: fakeId, status: 'sent', errorMessage: isDemo ? 'Simulated in Demo Mode — no real email sent.' : '', messageId: id, subject: rendered.subject };
   }
 
   try {
@@ -292,9 +309,11 @@ export async function dispatchWhatsAppTemplate(params: {
   }
 
   if (cfg.dryRun) {
-    const wamid = `wamid.dryrun-${Date.now()}-${Math.random().toString(36).slice(2, 8)}`;
-    const id = recordWaRow(params, e164, preview, 'dry_run', wamid, 'sent', '');
-    return { ok: true, provider: 'dry_run', providerMessageId: wamid, status: 'sent', errorMessage: '', messageId: id };
+    const isDemo = isDemoContext();
+    const prov = isDemo ? 'demo_simulated' : 'dry_run';
+    const wamid = `wamid.${isDemo ? 'demo' : 'dryrun'}-${Date.now()}-${Math.random().toString(36).slice(2, 8)}`;
+    const id = recordWaRow(params, e164, preview, prov, wamid, 'sent', isDemo ? 'Simulated in Demo Mode — no real WhatsApp message sent.' : '');
+    return { ok: true, provider: prov, providerMessageId: wamid, status: 'sent', errorMessage: isDemo ? 'Simulated in Demo Mode — no real WhatsApp message sent.' : '', messageId: id };
   }
 
   try {

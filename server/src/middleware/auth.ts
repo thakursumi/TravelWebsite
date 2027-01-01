@@ -1,7 +1,7 @@
 import type { NextFunction, Request, Response } from 'express';
 import { sha256 } from '../auth/crypto';
 import { hasPermission, type Permission, type StaffRole } from '../auth/rbac';
-import { db } from '../database/db';
+import { prodDb } from '../database/db';
 
 export const SESSION_COOKIE_NAME = 'aurelia_session';
 
@@ -51,7 +51,8 @@ export function extractSessionToken(req: Request): string | null {
   return token && token.length >= 16 ? token : null;
 }
 
-const findSession = db.prepare(`
+// Strictly bound to prodDb — demo session cookies/tokens can never pass production auth.
+const findSession = prodDb.prepare(`
   SELECT
     s.id AS session_id,
     s.expires_at,

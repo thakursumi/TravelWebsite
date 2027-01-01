@@ -1,4 +1,4 @@
-import { Router } from 'express';
+import { Router, type RequestHandler } from 'express';
 import { z } from 'zod';
 import { recordAudit } from '../database/audit';
 import { LEAD_PRIORITIES, LEAD_SOURCES, LEAD_STATUSES, normalizeLeadStatus } from '../database/crmSchema';
@@ -11,8 +11,9 @@ import { runDueJobs } from '../services/jobRunner';
 import { dispatchEmail, dispatchWhatsAppTemplate, getIntegrationsStatus } from '../services/providers';
 import { getRazorpayPublicStatus } from '../services/razorpay';
 
+export function createCrmRouter(authMw: RequestHandler = requireAuth) {
 const router = Router();
-router.use(requireAuth);
+router.use(authMw);
 
 const TASK_TYPES = [
   'contact_customer',
@@ -823,4 +824,7 @@ router.get('/analytics', requirePermission('analytics:read'), (req, res) => {
   });
 });
 
-export default router;
+return router;
+}
+
+export default createCrmRouter();
